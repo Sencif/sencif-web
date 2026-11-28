@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 75 240 240" role="img" aria-label="Sencif"><defs>
+<linearGradient id="top" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#0754be"/><stop offset="0.56" stop-color="#0098ec"/><stop offset="1" stop-color="#00d9ef"/></linearGradient>
+<linearGradient id="fold" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#052e70"/><stop offset="1" stop-color="#00a9e2"/></linearGradient>
+<linearGradient id="bottom" x1="0.2" y1="1" x2="0.8" y2="0"><stop stop-color="#2448e7"/><stop offset="0.6" stop-color="#06378c"/><stop offset="1" stop-color="#0864cb"/></linearGradient>
+<linearGradient id="track" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+</defs><g>
+<path fill="url(#fold)" d="M 133,165 C 119,172 115,185 127,199 C 142,216 164,216 184,207 L 213,196 Q 221,193 213,186 L 180,170 Q 170,165 177,156 Z"/>
+<path fill="url(#track)" d="M 178,156 L 217,144 Q 230,140 242,149 L 278,174 Q 303,193 285,215 Q 279,224 264,232 L 174,278 L 120,253 L 219,211 Q 235,203 219,193 L 180,171 Q 169,164 178,156 Z"/>
+<path fill="url(#bottom)" d="M 286,184 C 301,195 311,215 308,236 Q 304,267 272,283 L 203,308 Q 188,314 171,307 L 148,294 Q 137,285 156,274 L 265,230 Q 290,217 290,199 Q 290,190 286,184 Z"/>
+<path fill="url(#top)" d="M 115,177 C 108,148 128,119 161,106 L 237,85 Q 254,80 269,88 L 316,111 Q 322,114 316,117 L 150,166 Q 124,174 124,189 Q 124,195 128,200 Q 117,192 115,177 Z"/>
+<path fill="#43d9ef" d="M 202,161 L 219,154 Q 225,152 230,155 L 246,163 Q 251,166 244,170 L 226,178 Q 222,180 216,177 L 202,170 Q 197,166 202,161 Z"/>
+<path fill="#2bcaf1" d="M 232,179 L 250,171 Q 255,169 260,172 L 276,180 Q 282,183 276,187 L 258,195 Q 254,197 249,194 L 232,187 Q 228,183 232,179 Z"/>
+<path fill="#3ca8f5" d="M 212,208 L 233,199 Q 238,197 244,200 L 262,209 Q 268,212 262,216 L 240,227 Q 235,229 229,226 L 212,217 Q 206,213 212,208 Z"/>
+<path fill="#2b6df3" d="M 161,231 L 185,220 Q 191,217 197,220 L 220,232 Q 226,235 220,240 L 195,252 Q 189,255 183,252 L 160,240 Q 154,236 161,231 Z"/>
+<path fill="#363fe8" d="M 104,252 L 129,242 Q 135,239 142,243 L 176,261 Q 184,266 176,271 L 149,285 Q 145,288 148,294 L 105,271 Q 96,265 104,252 Z"/>
+</g></svg>

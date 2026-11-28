@@ -28,11 +28,13 @@ La página principal permitirá acceder directamente a las explicaciones de func
 
 Explicar el ciclo de trabajo de Sencif, desde la definición del proyecto, la selección de la intención y la configuración de la iteración hasta la planificación, implementación, pruebas, validación y actualización del mapa de código, incluyendo la reutilización de código identificado en el mapa existente.
 
+Representar `project-definition.md` como documento normativo transversal que orienta todas las intenciones e iteraciones, no como una fase del ciclo. Distinguir sus directrices de proyecto de las instrucciones operativas de `index.md`.
+
 Mostrar los dos modos de ejecución: con revisión y aprobación previa del plan (`first-work-plan=true`) y ejecución continua (`first-work-plan=false`). Explicar el papel de `approved-plan`, que controla el usuario en el modo de aprobación previa, sin presentar la aprobación como obligatoria en ambos modos. Utilizar diagramas y ejemplos documentales para explicar el proceso y distinguir el trabajo del agente de las decisiones del usuario.
 
 ### REQ-003 — Descarga, instalación y primeros pasos
 
-Facilitar el acceso al repositorio oficial de Sencif y a sus paquetes de distribución publicados en GitHub.
+Facilitar el acceso al repositorio oficial de Sencif y, cuando estén publicados, a sus paquetes de distribución en GitHub Releases. Las direcciones oficiales y la secuencia de publicación se establecen en el apartado 8.
 
 Explicar cómo incorporar el framework a un proyecto nuevo o existente, conservando el repositorio Git del proyecto, y cómo comenzar la primera iteración. Identificar los prerrequisitos reales y las herramientas opcionales. Explicar la conservación de la licencia y la política de marca de Sencif, la adaptación o retirada de sus ejemplos y la configuración de la primera intención e iteración. Diferenciar las dependencias del proyecto de las herramientas necesarias para ejecutar el procedimiento de Sencif.
 
@@ -120,20 +122,30 @@ Si en el futuro el volumen de contenido justifica un generador estático o un si
 - Publicar exclusivamente los recursos web contenidos en `../docs/`, manteniendo los documentos internos de Sencif, las herramientas y las pruebas fuera de esa raíz de publicación.
 - La entrada inglesa estará en `../docs/index.html` y la española en `../docs/es/index.html`. Los recursos compartidos se localizarán en `../docs/assets/`. Los enlaces y referencias a recursos deberán funcionar tanto en local como bajo el prefijo de ruta del proyecto en GitHub Pages.
 - Los recursos de diseño y especificación visual se conservarán en `./resources/` (dentro de `.agents`), separados de los recursos de implementación de `../docs/assets/`. No formarán parte de la publicación web.
-- Los artefactos de Sencif que se deseen mostrar al visitante se enlazarán desde GitHub o se publicarán explícitamente como contenido seleccionado; no se expondrá automáticamente toda la carpeta `.agents` en el sitio.
+- El repositorio de Sencif Web contendrá el código fuente del sitio y la carpeta `.agents` completa, incluidos todos los documentos y artefactos desarrollados mediante Sencif. Los artefactos que se deseen mostrar al visitante se enlazarán desde GitHub o se publicarán explícitamente como contenido seleccionado; no se expondrá automáticamente toda la carpeta `.agents` en la raíz de publicación del sitio.
 - No crear capas, servicios, interfaces ni estructuras propias de una aplicación empresarial cuando no exista una responsabilidad real que los justifique. Crear únicamente los archivos necesarios en cada incremento.
 - La arquitectura de ejemplo SimpleCalc incluida en la distribución (`./arch.puml` y `./arch.svg`) no es aplicable al sitio: retirarla al adaptar la plantilla. No se exige un diagrama global adicional para esta arquitectura estática; esto no exime de generar los diagramas por tarea requeridos por Sencif.
 
+### Organización de las páginas
+
+Organizar el sitio en documentos HTML independientes, agrupados por responsabilidad funcional y contenido.
+
+La página principal (`index.html`) presentará el framework y ofrecerá acceso a las páginas especializadas. No concentrar toda la documentación y las funcionalidades del sitio en un único documento HTML.
+
+Mantener una estructura de páginas equivalente para los idiomas inglés y español, compartiendo estilos, scripts y recursos gráficos independientes del idioma. Mantener coherentes la navegación, la cabecera y el pie de página. Inicialmente se admite la duplicación del marcado común para no introducir dependencias ni mecanismos de carga dinámica innecesarios.
+
+Crear nuevas páginas únicamente cuando el contenido y la responsabilidad funcional lo justifiquen. No generar anticipadamente páginas vacías correspondientes a requisitos todavía no implementados.
+
 ### Recursos de referencia visual
 
-Se han preparado los siguientes mockups propuestos de la página principal, pendientes de aprobación e incorporación al repositorio:
+El responsable del proyecto ha aprobado el 28 de noviembre de 2026 la reconstrucción vectorial del logotipo de Sencif y los dos mockups actualizados de la página principal. Estas son las únicas referencias visuales definitivas de implementación; descartar todas las variantes anteriores:
 
 - `./resources/landing-desktop.png`: diseño de referencia para escritorio.
 - `./resources/landing-mobile.png`: diseño de referencia para dispositivos móviles.
 
-[PENDING: aprobar los mockups y confirmar la identidad visual y el logotipo oficial antes de utilizarlos como referencias normativas o publicarlos como marca oficial.]
+La identidad visual se basa en el logotipo aprobado (una S continua con cinco elementos interiores). Los recursos vectoriales y la guía de marca se encuentran en `./resources/brand/`: [brand.md](./resources/brand/brand.md), `sencif-logo.svg`, `sencif-logo-dark.svg`, `sencif-icon.svg` y `favicon.ico`. Utilizar estos recursos como fuente de la marca y copiar únicamente los necesarios a `../docs/assets/` durante la implementación, sin redibujarlos ni generar variantes por iniciativa del agente. Los recursos de marca y los mockups de referencia tienen responsabilidades diferentes.
 
-El diseño deberá incluir el selector de idioma en escritorio y móvil y representar correctamente el idioma activo. El diagrama resumido del mockup es conceptual; la explicación detallada del flujo deberá satisfacer REQ-002, incluyendo ambos modos de ejecución. La composición propuesta no sustituye la revisión de accesibilidad.
+El diseño deberá incluir el selector de idioma en escritorio y móvil y representar correctamente el idioma activo. El diagrama resumido del mockup es conceptual: `project-definition.md` deberá aparecer como referencia transversal de todo el ciclo y no como una fase más. En móvil, las conexiones deberán expresar inequívocamente esa misma relación transversal, sin confundirse con el retorno de la iteración. La explicación detallada del flujo deberá satisfacer REQ-002, incluyendo ambos modos de ejecución. La composición propuesta no sustituye la revisión de accesibilidad.
 
 Los mockups aprobados y referenciados en este documento deberán consultarse al planificar, implementar y validar las intenciones que afecten a la interfaz correspondiente. Servirán de referencia para la composición, jerarquía visual, navegación, tipografía, colores y distribución de los elementos.
 
@@ -163,7 +175,15 @@ El sitio se alojará inicialmente en GitHub Pages desde el repositorio independi
 
 Cada incremento deberá poder ejecutarse localmente mediante un servidor HTTP estático sencillo. La web deberá funcionar tanto bajo una ruta de proyecto de GitHub Pages como bajo un dominio propio si se configura posteriormente.
 
-La publicación inicial y las actualizaciones públicas requerirán autorización expresa del responsable del proyecto. No se inventarán URLs de repositorios, versiones ni dominios; los enlaces definitivos se incorporarán cuando estén confirmados.
+### Repositorios oficiales
 
-[PENDING: confirmar las URLs públicas del repositorio del framework, sus releases y el repositorio de la web antes de habilitar los enlaces definitivos.]
+- **Sencif:** `https://github.com/arpafer/Sencif.git` (URL Git); página del repositorio: `https://github.com/arpafer/Sencif`. El repositorio es actualmente privado y se hará público por decisión del responsable.
+- **Sencif Web:** `https://github.com/arpafer/sencif-web.git` (URL Git); página del repositorio: `https://github.com/arpafer/sencif-web`. Contendrá el código fuente del sitio y toda la documentación y los artefactos generados con Sencif en `.agents`.
+- **Releases de Sencif:** se utilizará la sección de GitHub Releases del repositorio oficial (`https://github.com/arpafer/Sencif/releases`). Esta ruta identifica la sección prevista, no una versión ya publicada.
+
+### Secuencia de publicación
+
+La primera release de Sencif se creará después de terminar el desarrollo de Sencif Web. La inexistencia de esa release no bloquea el desarrollo ni la validación local del sitio. Los enlaces a versiones o paquetes concretos se incorporarán y verificarán cuando estén disponibles; mientras tanto, no se presentará ninguna descarga como operativa. Los enlaces a repositorios todavía privados no se presentarán como accesibles públicamente.
+
+La publicación inicial y las actualizaciones públicas requerirán autorización expresa del responsable del proyecto. Antes de la publicación se verificará la disponibilidad efectiva de los repositorios, los enlaces de descarga que se anuncien y los recursos públicos. No se inventarán URLs de versiones ni dominios.
 
