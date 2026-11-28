@@ -1,4 +1,4 @@
-# Sencif-Web
+# Sencif Web
 
 **Official website of Sencif — built using Sencif itself.**
 
