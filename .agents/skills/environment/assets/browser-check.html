@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser check</title>
+</head>
+<body>
+  <main>
+    <h1>Browser check</h1>
+    <label for="probe-input">Test text</label>
+    <input id="probe-input" type="text" autocomplete="off">
+    <button id="probe-button" type="button">Check</button>
+    <p id="probe-result" role="status" aria-live="polite">Pending</p>
+  </main>
+  <script>
+    const input = document.getElementById('probe-input');
+    const button = document.getElementById('probe-button');
+    const result = document.getElementById('probe-result');
+    button.addEventListener('click', () => {
+      result.textContent = `Result: ${input.value}`;
+    });
+  </script>
+</body>
+</html>

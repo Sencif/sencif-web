@@ -1,0 +1,169 @@
+# [Sencif Web] — Definición global del proyecto
+
+Este documento establece las normas transversales del proyecto. Las iteraciones deben respetarlo. Las rutas indicadas son relativas al directorio de este archivo, salvo indicación contraria.
+
+## 1. Propósito
+
+Desarrollar el sitio web oficial de Sencif, un framework ligero de desarrollo de software dirigido por intenciones, con agentes de IA y trazabilidad basada en documentos versionados. No es una biblioteca de programación, un generador de aplicaciones ni una herramienta CLI; no añade dependencias al código de la aplicación ni impone una arquitectura, lenguaje o proveedor de IA.
+
+El sitio tendrá como finalidad presentar el framework, explicar su filosofía y funcionamiento, facilitar su descarga e instalación y proporcionar ejemplos prácticos de utilización. Estará dirigido principalmente a desarrolladores de software y equipos de ingeniería interesados en incorporar agentes de IA a sus procesos de desarrollo.
+
+El propio sitio se desarrollará utilizando Sencif, de modo que constituya también un ejemplo real de aplicación del framework.
+
+Será un sitio público, estático, responsive y disponible íntegramente en inglés y español. Partirá de un proyecto nuevo, en un repositorio independiente del repositorio del framework.
+
+Quedan fuera del alcance inicial la autenticación, las cuentas de usuario, las bases de datos, los servicios backend, los formularios que requieran procesamiento en servidor y la gestión dinámica de contenidos.
+
+## 2. Requisitos funcionales
+
+Los requisitos describen el alcance objetivo; pueden completarse mediante varias iteraciones.
+
+### REQ-001 — Presentación de Sencif
+
+Presentar de manera clara y visual qué es Sencif, qué problemas pretende resolver, a quién está dirigido y cuáles son sus principios fundamentales: sencillez, desarrollo dirigido por intenciones, participación humana, trabajo incremental, validación y trazabilidad.
+
+La página principal permitirá acceder directamente a las explicaciones de funcionamiento, instalación y repositorio del framework.
+
+### REQ-002 — Funcionamiento del framework
+
+Explicar el ciclo de trabajo de Sencif, desde la definición del proyecto, la selección de la intención y la configuración de la iteración hasta la planificación, implementación, pruebas, validación y actualización del mapa de código, incluyendo la reutilización de código identificado en el mapa existente.
+
+Mostrar los dos modos de ejecución: con revisión y aprobación previa del plan (`first-work-plan=true`) y ejecución continua (`first-work-plan=false`). Explicar el papel de `approved-plan`, que controla el usuario en el modo de aprobación previa, sin presentar la aprobación como obligatoria en ambos modos. Utilizar diagramas y ejemplos documentales para explicar el proceso y distinguir el trabajo del agente de las decisiones del usuario.
+
+### REQ-003 — Descarga, instalación y primeros pasos
+
+Facilitar el acceso al repositorio oficial de Sencif y a sus paquetes de distribución publicados en GitHub.
+
+Explicar cómo incorporar el framework a un proyecto nuevo o existente, conservando el repositorio Git del proyecto, y cómo comenzar la primera iteración. Identificar los prerrequisitos reales y las herramientas opcionales. Explicar la conservación de la licencia y la política de marca de Sencif, la adaptación o retirada de sus ejemplos y la configuración de la primera intención e iteración. Diferenciar las dependencias del proyecto de las herramientas necesarias para ejecutar el procedimiento de Sencif.
+
+No duplicar los paquetes de distribución en el repositorio web ni presentar enlaces ficticios como operativos.
+
+### REQ-004 — Estructura documental
+
+Explicar la finalidad de `AGENTS.md`, `.agents`, la definición del proyecto, el catálogo de intenciones, la configuración y documentación de las iteraciones y el mapa de código, de acuerdo con la versión de Sencif que se documente.
+
+Mostrar ejemplos representativos de los documentos y sus relaciones, incluyendo `*.plan.md`, `*.tasks.md`, `*.validation.md`, `artifacts/` y `code-map.md`. Explicar la jerarquía de trazabilidad requisito (`REQ-XXX`) → caso de uso (`UC-XXX`) → tarea (`T-XXX`) → código asociado, los enlaces navegables y la función de los diagramas de componentes y secuencia asociados a cada tarea completada. Evitar reproducir innecesariamente la documentación normativa completa.
+
+### REQ-005 — Skills de apoyo
+
+Presentar las skills disponibles en Sencif, explicar su propósito, cuándo utilizarlas y cómo invocarlas cuando proceda.
+
+La versión de referencia suministrada incluye `project-definition`, `environment`, `intention`, `documentation` y `trace`. Explicar que las skills son opcionales y que su forma de invocación depende del agente: sus nombres funcionales no son comandos de terminal registrados automáticamente. Diferenciar la exportación documental de `documentation` de la consulta de trazabilidad de solo lectura de `trace`.
+
+Distinguir las capacidades efectivamente disponibles de las previstas para futuras versiones.
+
+### REQ-006 — Ejemplos prácticos
+
+Mostrar ejemplos de utilización de Sencif que permitan comprender la relación entre una intención, su planificación, las tareas técnicas, las pruebas y el código implementado.
+
+Incluir un ejemplo real basado en el propio desarrollo del sitio web, con acceso a sus artefactos públicos relevantes en GitHub. Distinguir los ejemplos ilustrativos de los resultados efectivamente implementados y verificados.
+
+### REQ-007 — Internacionalización
+
+Ofrecer todo el contenido propio del sitio en inglés y español, incluyendo la navegación, los textos, los mensajes, las ayudas, los diagramas que contengan texto explicativo y los metadatos descriptivos.
+
+El visitante podrá cambiar de idioma en cualquier momento mediante un selector visible y accesible. Cada versión tendrá una URL propia y enlazará con su equivalente en el otro idioma; cuando sea viable, se conservará la sección que se está consultando.
+
+El inglés será el idioma predeterminado de la página principal. Ambas versiones deberán mantener equivalencia funcional y semántica. No se exigirá traducir los identificadores técnicos, los nombres de archivos ni los fragmentos de código cuando ello altere su significado.
+
+### REQ-008 — Navegación y acceso a recursos oficiales
+
+Permitir acceder a las diferentes secciones del sitio, al repositorio oficial del framework, a sus versiones publicadas y a la documentación de referencia mediante enlaces claramente identificados.
+
+La navegación principal estará disponible en escritorio y dispositivos móviles. Los recursos que aún no estén publicados se identificarán como pendientes o se omitirán hasta que estén disponibles.
+
+## 3. Conceptos principales
+
+- **Sencif:** framework que gobierna el desarrollo de software mediante intenciones e iteraciones asistidas por agentes de IA.
+- **Definición del proyecto:** documento transversal que establece el propósito, los requisitos y las directrices del proyecto.
+- **Intención:** unidad documental que describe la funcionalidad o el resultado que se desea alcanzar.
+- **Iteración:** unidad de trabajo mediante la que se desarrolla y valida un incremento.
+- **Mapa de código:** documento de trazabilidad que relaciona requisitos, casos de uso, tareas y código implementado, según las reglas del framework.
+- **Skill:** procedimiento de apoyo para realizar una actividad concreta siguiendo instrucciones especializadas.
+- **Visitante:** persona que consulta el sitio sin necesidad de registro o autenticación.
+
+El sitio no sustituye los documentos normativos del framework. Las explicaciones publicadas deberán contrastarse con `AGENTS.md`, `.agents/index.md`, las plantillas, las skills, el README y las políticas de licencia y marca de la versión de Sencif que describan. No atribuir al README una autoridad normativa superior a `index.md`.
+
+## 4. Calidad y seguridad
+
+- **Sencillez:** evitar dependencias, abstracciones y procesos de construcción que no aporten un beneficio concreto.
+- **Diseño visual:** imagen profesional, moderna y minimalista, orientada a un público técnico. Mantener una identidad visual coherente en ambas lenguas y respetar la política de marca de Sencif (`TRADEMARK.md` de la distribución). El nombre y el logotipo no se presentarán como marca registrada sin evidencia.
+- **Adaptabilidad:** garantizar una presentación y navegación adecuadas en móviles, tabletas y ordenadores, sin desplazamiento horizontal involuntario.
+- **Accesibilidad:** utilizar HTML semántico, navegación por teclado, foco visible, contraste adecuado, textos alternativos y etiquetas de idioma. Adoptar WCAG 2.2 AA como objetivo verificable.
+- **Rendimiento:** minimizar el peso de los recursos y las solicitudes de red; preferir SVG y recursos locales optimizados. El contenido esencial debe estar disponible sin ejecutar JavaScript.
+- **Compatibilidad:** comprobar el funcionamiento en navegadores modernos basados en Chromium, Firefox y WebKit, cuando los entornos de prueba estén disponibles.
+- **SEO:** proporcionar títulos, descripciones, encabezados semánticos y enlaces alternativos `hreflang` adecuados a cada idioma. Incorporar URLs canónicas propias de cada versión y un sitemap cuando se conozca la URL pública definitiva.
+- **Privacidad y seguridad:** no incluir secretos, rastreadores, cookies no necesarias ni servicios de terceros que recopilen datos de visitantes sin una decisión expresa. Publicar mediante HTTPS.
+- **Mantenibilidad:** separar contenido, presentación y comportamiento; compartir estilos y recursos entre idiomas. Mantener sincronizados los cambios de contenido y comprobar los enlaces internos y los recursos publicados.
+- **Exactitud documental:** no atribuir a Sencif funcionalidades inexistentes ni presentar como realizadas pruebas, implementaciones o publicaciones pendientes. Revisar el contenido contra los documentos oficiales de la versión correspondiente.
+
+## 5. Tecnología
+
+- HTML5 para la estructura semántica y el contenido.
+- CSS3 nativo, incluyendo Flexbox, Grid, media queries y propiedades personalizadas cuando resulten útiles.
+- JavaScript nativo exclusivamente para interacciones que no puedan resolverse adecuadamente mediante HTML y CSS.
+- SVG para iconos, logotipos y diagramas vectoriales. PlantUML operativo, con generación de SVG, como herramienta de desarrollo requerida por Sencif para los artefactos de cada tarea completada. Los diagramas divulgativos de la web podrán utilizar PlantUML u otros recursos gráficos adecuados.
+- Playwright CLI (`playwright-cli`) o una invocación local compatible para las comprobaciones de navegador. Verificar su funcionamiento mediante la skill `environment` antes de confiar en sus resultados. Podrán utilizarse herramientas auxiliares de validación de HTML, accesibilidad y enlaces si aportan valor verificable.
+- Git y GitHub para el control de versiones y la publicación del código fuente.
+- GitHub Pages como plataforma inicial de alojamiento estático.
+
+No utilizar frameworks de frontend como React, Angular, Vue o Blazor, ni frameworks CSS como Bootstrap o Tailwind. No incorporar backend, base de datos, gestor de contenidos ni pipeline de compilación para publicar el sitio. Las herramientas de desarrollo y pruebas podrán tener sus propias dependencias, sin incorporarlas a los archivos públicos ni convertirlas en requisitos de ejecución de la web.
+
+Si en el futuro el volumen de contenido justifica un generador estático o un sistema de plantillas, su adopción requerirá revisar expresamente esta definición.
+
+## 6. Arquitectura
+
+- Arquitectura de sitio web estático: documentos HTML y recursos servidos por el alojamiento y ejecutados o interpretados directamente por el navegador.
+- Separar los contenidos HTML de los estilos CSS y del comportamiento JavaScript. Evitar estilos y scripts embebidos cuando puedan mantenerse como recursos independientes.
+- Utilizar una identidad visual y una hoja de estilos común a las dos versiones lingüísticas. Compartir imágenes, iconos y demás recursos independientes del idioma.
+- Mantener documentos HTML independientes para inglés y español. No cargar ni traducir el contenido principal dinámicamente en el navegador.
+- Publicar exclusivamente los recursos web contenidos en `../docs/`, manteniendo los documentos internos de Sencif, las herramientas y las pruebas fuera de esa raíz de publicación.
+- La entrada inglesa estará en `../docs/index.html` y la española en `../docs/es/index.html`. Los recursos compartidos se localizarán en `../docs/assets/`. Los enlaces y referencias a recursos deberán funcionar tanto en local como bajo el prefijo de ruta del proyecto en GitHub Pages.
+- Los recursos de diseño y especificación visual se conservarán en `./resources/` (dentro de `.agents`), separados de los recursos de implementación de `../docs/assets/`. No formarán parte de la publicación web.
+- Los artefactos de Sencif que se deseen mostrar al visitante se enlazarán desde GitHub o se publicarán explícitamente como contenido seleccionado; no se expondrá automáticamente toda la carpeta `.agents` en el sitio.
+- No crear capas, servicios, interfaces ni estructuras propias de una aplicación empresarial cuando no exista una responsabilidad real que los justifique. Crear únicamente los archivos necesarios en cada incremento.
+- La arquitectura de ejemplo SimpleCalc incluida en la distribución (`./arch.puml` y `./arch.svg`) no es aplicable al sitio: retirarla al adaptar la plantilla. No se exige un diagrama global adicional para esta arquitectura estática; esto no exime de generar los diagramas por tarea requeridos por Sencif.
+
+### Recursos de referencia visual
+
+Se han preparado los siguientes mockups propuestos de la página principal, pendientes de aprobación e incorporación al repositorio:
+
+- `./resources/landing-desktop.png`: diseño de referencia para escritorio.
+- `./resources/landing-mobile.png`: diseño de referencia para dispositivos móviles.
+
+[PENDING: aprobar los mockups y confirmar la identidad visual y el logotipo oficial antes de utilizarlos como referencias normativas o publicarlos como marca oficial.]
+
+El diseño deberá incluir el selector de idioma en escritorio y móvil y representar correctamente el idioma activo. El diagrama resumido del mockup es conceptual; la explicación detallada del flujo deberá satisfacer REQ-002, incluyendo ambos modos de ejecución. La composición propuesta no sustituye la revisión de accesibilidad.
+
+Los mockups aprobados y referenciados en este documento deberán consultarse al planificar, implementar y validar las intenciones que afecten a la interfaz correspondiente. Servirán de referencia para la composición, jerarquía visual, navegación, tipografía, colores y distribución de los elementos.
+
+El diseño será común a las versiones inglesa y española y deberá adaptarse a las diferencias de longitud de sus textos. Los mockups no sustituyen los requisitos funcionales ni obligan a implementar elementos ajenos al alcance de la intención en curso.
+
+Si un recurso todavía no existe, no se considerará aprobado ni se inventará su contenido. Si una intención requiere un recurso visual pendiente, se identificará esta circunstancia durante la planificación. Las discrepancias relevantes entre los mockups aprobados y los requisitos deberán comunicarse antes de modificar el diseño de referencia.
+
+## 7. Desarrollo incremental
+
+El desarrollo se realizará utilizando Sencif mediante incrementos funcionales verticales asociados a los requisitos, conforme al procedimiento normativo de [index.md](./index.md).
+
+La documentación interna de este proyecto se redactará en español, sin que ello obligue a traducir los archivos normativos del framework ni a duplicar los documentos de trabajo. La web pública será bilingüe conforme a REQ-007. Se mantendrán los identificadores técnicos, nombres de archivos, rutas y claves de configuración establecidos por Sencif.
+
+En las tareas sobre HTML, CSS y otros recursos estáticos, los enlaces de trazabilidad y los diagramas de componentes y secuencia representarán los elementos reales y las interacciones efectivas del navegador o de las herramientas de desarrollo y pruebas. No se inventarán clases, métodos, servicios ni llamadas para satisfacer los diagramas. Se aplicarán las obligaciones de generación y verificación de PlantUML y SVG definidas en `index.md`.
+
+Cada incremento deberá entregar una versión navegable y verificable del sitio. Las funcionalidades y contenidos visibles que se incorporen deberán estar disponibles en ambos idiomas antes de considerarlos completos.
+
+Se realizarán las comprobaciones correspondientes a los cambios introducidos y las pruebas de regresión necesarias sobre las funcionalidades existentes. Las pruebas abarcarán, cuando corresponda, la navegación, el cambio de idioma, la presencia de contenidos equivalentes, los enlaces, la carga de recursos, la adaptabilidad y la accesibilidad.
+
+Cuando una iteración afecte a la interfaz web, utilizar Playwright CLI o su invocación local compatible. Ejecutar las comprobaciones de navegación e interacción y obtener snapshots o capturas cuando aporten evidencia. Si alguna comprobación no es viable, registrar su limitación sin declararla superada.
+
+La identidad visual, la navegación y los contenidos evolucionarán incrementalmente. No será necesario implementar todos los apartados para disponer de una primera versión funcional.
+
+## 8. Despliegue
+
+El sitio se alojará inicialmente en GitHub Pages desde el repositorio independiente de Sencif Web, utilizando la carpeta `docs` de la rama de publicación configurada. No se requerirá un servidor de aplicaciones ni la compilación del código fuente. La publicación no dependerá de Jekyll; se utilizará `.nojekyll` en la raíz de publicación cuando corresponda.
+
+Cada incremento deberá poder ejecutarse localmente mediante un servidor HTTP estático sencillo. La web deberá funcionar tanto bajo una ruta de proyecto de GitHub Pages como bajo un dominio propio si se configura posteriormente.
+
+La publicación inicial y las actualizaciones públicas requerirán autorización expresa del responsable del proyecto. No se inventarán URLs de repositorios, versiones ni dominios; los enlaces definitivos se incorporarán cuando estén confirmados.
+
+[PENDING: confirmar las URLs públicas del repositorio del framework, sus releases y el repositorio de la web antes de habilitar los enlaces definitivos.]
+

@@ -1,0 +1,14 @@
+interface:
+  display_name: Environment
+  short_description: Prepare and verify the development environment
+  default_prompt: Use $environment to check the environment and suggest the tools
+    this project needs.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

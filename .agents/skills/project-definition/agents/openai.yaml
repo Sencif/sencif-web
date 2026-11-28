@@ -1,0 +1,14 @@
+interface:
+  display_name: Project Definition
+  short_description: Define your project through guided questions
+  default_prompt: Use $project-definition to create or review my project definition
+    through questions, following its template.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

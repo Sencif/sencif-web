@@ -1,0 +1,5 @@
+@startuml
+class "Source" as EnvironmentSource [[./plantuml-check.puml]]
+class "Result" as EnvironmentResult
+EnvironmentSource --> EnvironmentResult : SVG
+@enduml

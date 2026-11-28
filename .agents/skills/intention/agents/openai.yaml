@@ -1,0 +1,14 @@
+interface:
+  display_name: Intention
+  short_description: Recommend and define project intentions
+  default_prompt: Use $intention to recommend how to continue the project if I do not
+    specify an intention, or help me define the one I choose.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

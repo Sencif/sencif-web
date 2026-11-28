@@ -1,0 +1,14 @@
+interface:
+  display_name: documentation
+  short_description: Requirements and traceability in Markdown, CSV and PDF
+  default_prompt: Use $documentation to export the requirements and traceability matrix
+    of this project in Markdown, CSV and PDF.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
