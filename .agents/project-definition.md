@@ -177,9 +177,11 @@ Cada incremento deberá poder ejecutarse localmente mediante un servidor HTTP es
 
 ### Repositorios oficiales
 
-- **Sencif:** `https://github.com/arpafer/Sencif.git` (URL Git); página del repositorio: `https://github.com/arpafer/Sencif`. El repositorio es actualmente privado y se hará público por decisión del responsable.
-- **Sencif Web:** `https://github.com/arpafer/sencif-web.git` (URL Git); página del repositorio: `https://github.com/arpafer/sencif-web`. Contendrá el código fuente del sitio y toda la documentación y los artefactos generados con Sencif en `.agents`.
-- **Releases de Sencif:** se utilizará la sección de GitHub Releases del repositorio oficial (`https://github.com/arpafer/Sencif/releases`). Esta ruta identifica la sección prevista, no una versión ya publicada.
+- **Sencif:** `https://github.com/Sencif/Sencif.git` (URL Git); página del repositorio: `https://github.com/Sencif/Sencif`. El repositorio es actualmente privado y se hará público por decisión del responsable.
+- **Sencif Web:** `https://github.com/Sencif/sencif-web.git` (URL Git); página del repositorio: `https://github.com/Sencif/sencif-web`. Contendrá el código fuente del sitio y toda la documentación y los artefactos generados con Sencif en `.agents`.
+- **Releases de Sencif:** se utilizará la sección de GitHub Releases del repositorio oficial (`https://github.com/Sencif/Sencif/releases`). Esta ruta identifica la sección prevista, no una versión ya publicada.
+
+La URL inicial prevista del sitio es `https://sencif.github.io/sencif-web/`, una vez configurado GitHub Pages y efectuada la publicación autorizada. No se presupone que esté disponible actualmente.
 
 ### Secuencia de publicación
 
