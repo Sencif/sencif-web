@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081b36">
   <title>Cómo se relacionan los documentos de Sencif | Sencif</title>
-  <meta name="description" content="Conoce los documentos de proyecto, los registros de iteración y la trazabilidad de Sencif desde el requisito hasta el código.">
+  <meta name="description" content="Conoce los documentos de Sencif, su trazabilidad y cómo las sesiones independientes recuperan contexto versionado pertinente.">
   <link rel="canonical" href="https://sencif.github.io/sencif-web/es/estructura.html">
   <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/structure.html">
   <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/estructura.html">
@@ -266,6 +266,101 @@
           </article>
         </div>
         <p class="guide-normative-note">Para un proyecto concreto, sigue su propio <code>AGENTS.md</code>, sus instrucciones operativas y su definición. Esta guía describe los documentos disponibles en la revisión de Sencif Web indicada.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="context-independence" aria-labelledby="context-independence-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Tu proyecto, no tu conversación</p>
+          <h2 id="context-independence-heading">Continúa con el contexto versionado pertinente</h2>
+          <p>Una sesión nueva puede continuar el trabajo sin recuperar una conversación anterior: consulta los registros y el código que necesita la tarea actual. Es independencia del historial conversacional, no del contexto.</p>
+        </div>
+
+        <div class="context-independence-notes">
+          <article>
+            <h3>Recupera solo lo que necesita la tarea</h3>
+            <p>Empieza por la definición del proyecto y la intención activa. Lee el plan pertinente y el estado de las tareas, y consulta la validación, el mapa de código, el código fuente y las pruebas o evidencias disponibles que ayuden a entender la situación actual.</p>
+          </article>
+          <article>
+            <h3>Lo que no está documentado sigue siendo desconocido</h3>
+            <p>Los registros versionados permiten consultar las decisiones documentadas entre sesiones. Un agente nuevo no recupera automáticamente una decisión o un hecho que nunca se registró y no debe tratar una inferencia como evidencia.</p>
+          </article>
+        </div>
+
+        <figure class="context-recovery-figure" aria-labelledby="context-recovery-caption">
+          <ol class="context-recovery-flow">
+            <li class="context-session-card">
+              <span class="flow-card-kicker">Sesión A · ilustrativa</span>
+              <h3>El trabajo queda registrado</h3>
+              <p>La tarea, el código y el estado de validación se guardan con el proyecto.</p>
+            </li>
+            <li class="context-repository-card">
+              <span class="flow-card-kicker">Contexto versionado del proyecto</span>
+              <h3>Los registros pertinentes permanecen junto al código</h3>
+              <ul class="context-artifact-list">
+                <li>Definición del proyecto</li>
+                <li>Intención activa</li>
+                <li>Plan y estado de las tareas</li>
+                <li>Validación y mapa de código</li>
+                <li>Código fuente</li>
+                <li>Pruebas o evidencias pertinentes</li>
+              </ul>
+            </li>
+            <li class="context-session-card">
+              <span class="flow-card-kicker">Sesión B · ilustrativa</span>
+              <h3>El trabajo continúa con evidencias</h3>
+              <p>El siguiente agente selecciona los registros necesarios para la actividad.</p>
+            </li>
+          </ol>
+          <figcaption id="context-recovery-caption">Continuidad ilustrativa entre sesiones independientes. La fuente compartida de conocimiento es el proyecto versionado; una conversación anterior no forma parte de estos registros.</figcaption>
+        </figure>
+
+        <section class="selected-continuity-trace" aria-labelledby="continuity-trace-heading">
+          <div class="guide-section-heading">
+            <p class="section-kicker">Registros reales seleccionados de Sencif Web</p>
+            <h3 id="continuity-trace-heading">Una traza que podría seguir una sesión nueva</h3>
+            <p>Los registros siguientes son reales. El escenario en el que una sesión nueva los consulta es ilustrativo; los registros no documentan un relevo real.</p>
+          </div>
+          <ol class="continuity-trace-list">
+            <li><a href="#continuity-record-req-004">REQ-004</a><span>Definición del proyecto: explicar la estructura documental de Sencif.</span></li>
+            <li><a href="#continuity-record-uc-001">UC-001</a><span>Plan de la iteración 3: comprender la función de cada documento.</span></li>
+            <li><a href="#continuity-record-t-001">T-001</a><span>Tarea de la iteración 3: crear la guía documental bilingüe.</span></li>
+            <li><a href="#continuity-record-validation">Validación y mapa de código</a><span>Evidencia de la tarea completada y su traza hasta la implementación.</span></li>
+            <li><a href="#continuity-record-code">Páginas fuente</a><span><a href="#context-independence">docs/structure.html</a> y <a href="../structure.html#context-independence">docs/es/estructura.html</a>.</span></li>
+          </ol>
+
+          <div class="continuity-record-excerpts">
+            <article class="continuity-record" id="continuity-record-req-004">
+              <h4>Definición del proyecto · REQ-004</h4>
+              <p class="source-path">Fuente: <code>.agents/project-definition.md#req-004</code></p>
+              <p>Explica la finalidad de los documentos de proyecto e iteración del framework y cómo la traza conecta los requisitos con el código.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-uc-001">
+              <h4>Caso de uso · UC-001</h4>
+              <p class="source-path">Fuente: <code>.agents/iterations/iteration-3/estructura-documental-sencif.plan.md#uc-001</code></p>
+              <p>Describe cómo una persona visitante entiende la función de la definición del proyecto, las instrucciones operativas, las intenciones y los registros de iteración.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-t-001">
+              <h4>Tarea · T-001</h4>
+              <p class="source-path">Fuente: <code>.agents/iterations/iteration-3/estructura-documental-sencif.tasks.md#t-001</code></p>
+              <p>Registra la implementación de las dos guías, sus ejemplos seleccionados y sus diagramas de tarea.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-validation">
+              <h4>Validación y mapa de código</h4>
+              <p class="source-path">Fuentes: <code>.agents/iterations/iteration-3/estructura-documental-sencif.validation.md</code>, <code>.agents/iterations/iteration-3/artifacts/browser-validation.json</code> y <code>.agents/iterations/code-map.md</code>.</p>
+              <p>El informe resume las comprobaciones de navegador y el mapa conecta REQ-004, UC-001 y T-001 con las guías y los recursos compartidos. Estos registros aportan evidencias de validación; el ejemplo no afirma que exista una suite de pruebas automatizadas separada.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-code">
+              <h4>Páginas fuente implementadas</h4>
+              <p class="source-path">Fuentes: <code>docs/structure.html</code> y <code>docs/es/estructura.html</code>.</p>
+              <p>Las páginas muestran la guía bilingüe implementada. Una sesión nueva puede revisar su código actual y los estilos compartidos antes de proponer otro cambio.</p>
+            </article>
+          </div>
+          <p class="source-access-note">Son extractos y rutas seleccionados, no una publicación completa de <code>.agents/</code>. Los registros originales requieren acceso al repositorio fuente de Sencif Web.</p>
+        </section>
+
+        <p class="guide-normative-note">Para consultar el principio diferenciado de elección entre agentes de IA, lee la <a href="../how-it-works.html#agent-independence">independencia del agente</a>.</p>
       </div>
     </section>
   </main>

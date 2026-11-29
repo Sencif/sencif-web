@@ -1,0 +1,59 @@
+@startuml
+title T-001 — Acceso desde las portadas a los principios especializados
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Portada inglesa\n[docs/index.html]" as HomeEN [[../../../../docs/index.html]]
+participant "Estilos compartidos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector de idioma\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Guía del ciclo inglesa\n[docs/how-it-works.html]" as HowEN [[../../../../docs/how-it-works.html]]
+participant "Guía documental inglesa\n[docs/structure.html]" as StructureEN [[../../../../docs/structure.html]]
+participant "Guía del ciclo española\n[docs/es/como-funciona.html]" as HowES [[../../../../docs/es/como-funciona.html]]
+participant "Guía documental española\n[docs/es/estructura.html]" as StructureES [[../../../../docs/es/estructura.html]]
+
+Visitor -> Browser : abre la portada inglesa
+Browser -> Host : GET /
+Host -> HomeEN : lee el documento estático
+HomeEN --> Host : HTML con cinco principios y escenario ilustrativo
+Host --> Browser : 200 HTML en inglés
+Browser -> Host : GET site.css y language-switcher.js
+Host --> Browser : recursos estáticos
+Browser -> CSS : presenta las tarjetas y el escenario
+Browser -> JS : ejecuta script defer y registra listener
+
+alt activa «Agent-independent»
+  Visitor -> Browser : sigue el enlace al principio del agente
+  Browser -> Host : GET /how-it-works.html#agent-independence
+  Host -> HowEN : lee la guía existente
+  HowEN --> Host : HTML con sección y diagrama
+  Host --> Browser : 200 HTML con fragmento
+  Visitor -> Browser : elige ES en la sección
+  Browser -> JS : evento click en data-language-link
+  JS -> Browser : conserva #agent-independence en href
+  Browser -> Host : GET /es/como-funciona.html#agent-independence
+  Host -> HowES : lee la guía española
+  HowES --> Host : HTML lang=es con ancla equivalente
+  Host --> Browser : 200 HTML en español
+else activa «Context-independent»
+  Visitor -> Browser : sigue el enlace a la independencia del contexto
+  Browser -> Host : GET /structure.html#context-independence
+  Host -> StructureEN : lee la guía existente
+  StructureEN --> Host : HTML con sección y diagrama
+  Host --> Browser : 200 HTML con fragmento
+  Visitor -> Browser : elige ES en la sección
+  Browser -> JS : evento click en data-language-link
+  JS -> Browser : conserva #context-independence en href
+  Browser -> Host : GET /es/estructura.html#context-independence
+  Host -> StructureES : lee la guía española
+  StructureES --> Host : HTML lang=es con ancla equivalente
+  Host --> Browser : 200 HTML en español
+end
+
+opt no existe fragmento al pulsar el selector
+  Browser -> JS : listener lee window.location.hash vacío
+  JS --> Browser : retorna sin modificar href
+end
+@enduml

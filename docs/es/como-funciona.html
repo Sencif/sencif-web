@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081b36">
   <title>Cómo funciona Sencif | Sencif</title>
-  <meta name="description" content="Recorre el flujo de Sencif desde la orientación del proyecto y la intención hasta la implementación, la validación y la trazabilidad del código.">
+  <meta name="description" content="Recorre el flujo de Sencif y cómo puede continuar un proyecto con agentes de IA distintos que tengan las capacidades necesarias.">
   <link rel="canonical" href="https://sencif.github.io/sencif-web/es/como-funciona.html">
   <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/how-it-works.html">
   <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/como-funciona.html">
@@ -226,6 +226,49 @@ approved-plan=false</code></pre>
           </article>
         </div>
         <p class="guide-normative-note">Esta página es una guía explicativa. Las instrucciones aplicables a cada proyecto son las que figuran en su <code>AGENTS.md</code> y en los documentos operativos de Sencif.</p>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="agent-independence" aria-labelledby="agent-independence-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">El proyecto conserva la dirección</p>
+          <h2 id="agent-independence-heading">Elige un agente con capacidad para realizar el trabajo</h2>
+          <p>El mismo proyecto puede continuar con otro agente, modelo o proveedor de IA si puede interpretar sus instrucciones y realizar el trabajo y las comprobaciones que requiere la tarea seleccionada.</p>
+        </div>
+
+        <figure class="agent-independence-figure" aria-labelledby="agent-independence-caption">
+          <ol class="agent-independence-flow">
+            <li>
+              <span class="flow-card-kicker">01 · Proyecto</span>
+              <h3>Dirección documentada</h3>
+              <p>La definición, la intención activa y la tarea describen el objetivo y sus límites.</p>
+            </li>
+            <li>
+              <span class="flow-card-kicker">02 · Capacidades</span>
+              <h3>Comprueba lo necesario</h3>
+              <p>El agente debe poder seguir las instrucciones y utilizar las herramientas que requiere la tarea.</p>
+            </li>
+            <li>
+              <span class="flow-card-kicker">03 · Agente</span>
+              <h3>Continúa el trabajo</h3>
+              <p>Un agente con las capacidades necesarias puede trabajar con el mismo contexto versionado mientras las personas conservan las decisiones del proyecto.</p>
+            </li>
+          </ol>
+          <figcaption id="agent-independence-caption">Selección ilustrativa de un agente para una tarea del proyecto; no es evidencia de un relevo probado ni de compatibilidad entre agentes.</figcaption>
+        </figure>
+
+        <div class="agent-independence-notes">
+          <article class="agent-independence-note">
+            <h3>Qué significa la independencia</h3>
+            <p>Se refiere al agente, modelo o proveedor de IA que ayuda durante el desarrollo. Es distinto de la tecnología utilizada para implementar el proyecto, como su lenguaje de programación o plataforma web.</p>
+          </article>
+          <article class="agent-independence-note">
+            <h3>Qué no garantiza</h3>
+            <p>Los agentes pueden tener capacidades y producir resultados diferentes. Sencif no promete compatibilidad universal, capacidades equivalentes ni resultados idénticos.</p>
+          </article>
+        </div>
+        <p class="guide-normative-note">Para conocer cómo una sesión nueva recupera el contexto pertinente del proyecto, consulta la <a href="estructura.html#context-independence">independencia del contexto conversacional</a>.</p>
       </div>
     </section>
   </main>

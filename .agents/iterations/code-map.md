@@ -122,3 +122,40 @@
       - [docs/es/index.html](../../docs/es/index.html) — recursos y enlaces comprobados; sin operaciones públicas.
       - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) — recurso gráfico de marca utilizado.
       - [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recurso gráfico de marca utilizado.
+
+- [REQ-009](../project-definition.md#req-009)
+  - [UC-001](iteration-4/independencia-agente-contexto.plan.md#uc-001)
+    - [T-001](iteration-4/independencia-agente-contexto.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — principios destacados, escenario de sesiones ilustrativo y acceso a las guías; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de las tarjetas y el escenario; sin operaciones públicas.
+    - [T-003](iteration-4/independencia-agente-contexto.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — enlaces, metadatos, anclas y adaptación comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — distribución adaptable de la portada comprobada; sin operaciones públicas.
+  - [UC-002](iteration-4/independencia-agente-contexto.plan.md#uc-002)
+    - [T-002](iteration-4/independencia-agente-contexto.tasks.md#t-002)
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — condiciones y límites de independencia del agente; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de la explicación y el diagrama; sin operaciones públicas.
+    - [T-003](iteration-4/independencia-agente-contexto.tasks.md#t-003)
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — equivalencia de contenido, anclas, metadatos y navegación comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de las guías comprobada; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma y conservación del fragmento comprobados; no exporta operaciones públicas.
+  - [UC-003](iteration-4/independencia-agente-contexto.plan.md#uc-003)
+    - [T-002](iteration-4/independencia-agente-contexto.tasks.md#t-002)
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — recuperación selectiva del contexto, traza real e ilustración de continuidad; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de los flujos y extractos; sin operaciones públicas.
+    - [T-003](iteration-4/independencia-agente-contexto.tasks.md#t-003)
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — evidencia, referencias, anclas e idioma comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de la traza y diagramas comprobada; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio bidireccional de idioma con fragmento conservado; listener interno, sin operaciones exportadas.
+  - [UC-004](iteration-4/independencia-agente-contexto.plan.md#uc-004)
+    - [T-001](iteration-4/independencia-agente-contexto.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — enlaces bilingües desde las portadas; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — diseño adaptable de la nueva sección; sin operaciones públicas.
+    - [T-002](iteration-4/independencia-agente-contexto.tasks.md#t-002)
+      - [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — explicaciones y diagramas equivalentes con enlaces mutuos; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de las dos guías; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno del selector que conserva la sección actual; no exporta operaciones públicas.
+    - [T-003](iteration-4/independencia-agente-contexto.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — rutas, teclado, enlaces, fragmentos y diez anchuras comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — distribución adaptable comprobada; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma y conservación de fragmentos comprobados; no exporta operaciones públicas.

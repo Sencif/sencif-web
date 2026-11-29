@@ -1,0 +1,55 @@
+@startuml
+title T-002 — Leer las explicaciones y cambiar de idioma conservando la sección
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Guía del ciclo inglesa\n[docs/how-it-works.html]" as HowEN [[../../../../docs/how-it-works.html]]
+participant "Guía del ciclo española\n[docs/es/como-funciona.html]" as HowES [[../../../../docs/es/como-funciona.html]]
+participant "Guía documental inglesa\n[docs/structure.html]" as StructureEN [[../../../../docs/structure.html]]
+participant "Guía documental española\n[docs/es/estructura.html]" as StructureES [[../../../../docs/es/estructura.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+
+Visitor -> Browser : abre how-it-works.html#agent-independence
+Browser -> Host : GET /how-it-works.html#agent-independence
+Host -> HowEN : lee el documento estático
+HowEN --> Host : HTML con sección, diagrama y nota de límites
+Host --> Browser : 200 HTML inglés
+Browser -> Host : GET de CSS y script
+Host --> Browser : recursos compartidos
+Browser -> CSS : presenta los pasos y las advertencias
+Browser -> JS : registra listener de idioma
+
+Visitor -> Browser : activa ES en la sección del agente
+Browser -> JS : evento click en data-language-link
+JS -> Browser : conserva #agent-independence en href
+Browser -> Host : GET /es/como-funciona.html#agent-independence
+Host -> HowES : lee el documento estático
+HowES --> Host : HTML lang=es con ancla y diagrama equivalente
+Host --> Browser : 200 HTML español
+
+Visitor -> Browser : sigue el enlace de contexto conversacional
+Browser -> Host : GET /structure.html#context-independence
+Host -> StructureEN : lee el documento estático
+StructureEN --> Host : HTML con diagrama de recuperación y traza
+Host --> Browser : 200 HTML inglés
+Visitor -> Browser : sigue #continuity-record-uc-001
+Browser --> Visitor : desplaza al extracto real seleccionado
+Visitor -> Browser : activa ES
+Browser -> JS : evento click en data-language-link
+JS -> Browser : conserva #continuity-record-uc-001 en href
+Browser -> Host : GET /es/estructura.html#continuity-record-uc-001
+Host -> StructureES : lee el documento estático
+StructureES --> Host : HTML lang=es con el mismo id
+Host --> Browser : 200 HTML español
+Browser --> Visitor : muestra el extracto equivalente
+
+alt existe fragmento actual
+  JS -> Browser : conserva window.location.hash al preparar href
+else no existe fragmento
+  JS --> Browser : retorna sin modificar href
+end
+@enduml

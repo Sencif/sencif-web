@@ -1,0 +1,47 @@
+@startuml
+title T-003 — Validación de las guías bilingües y trazabilidad
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Agente de implementación" as Agent
+component "Playwright CLI 0.1.25" as CLI
+component "Chromium headless" as Browser
+component "Servidor HTTP estático\nPython 2.7 SimpleHTTPServer" as Host
+component "Portadas inglesa y española\n[docs/index.html; docs/es/index.html]" as Home [[../../../../docs/index.html]]
+component "Guías del ciclo\n[docs/how-it-works.html; docs/es/como-funciona.html]" as How [[../../../../docs/how-it-works.html]]
+component "Guías documentales\n[docs/structure.html; docs/es/estructura.html]" as Structure [[../../../../docs/structure.html]]
+component "Estilos compartidos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\nIIFE; listener click; sin operaciones exportadas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "PlantUML 1.2024.3\nJava 21.0.1; Graphviz 2.44.1" as PlantUML
+component "Fuentes y SVG de las tareas\n[artifacts/T-001…T-003]" as Diagrams [[./T-003-components.puml]]
+component "Evidencia de navegador\n[artifacts/browser-validation.json]" as Evidence [[./browser-validation.json]]
+component "Informe de validación\n[*.validation.md]" as Report [[../independencia-agente-contexto.validation.md]]
+component "Mapa acumulado\n[iterations/code-map.md]" as Map [[../../code-map.md]]
+
+Agent --> Host : inicia servidor local en loopback
+Agent --> CLI : abre rutas y ejecuta interacciones
+CLI --> Browser : solicita navegador automatizado
+Browser --> Host : GET de páginas y recursos
+Host ..> Home : sirve las dos portadas
+Host ..> How : sirve las dos guías del ciclo
+Host ..> Structure : sirve las dos guías documentales
+Home ..> CSS : referencia stylesheet
+How ..> CSS : referencia stylesheet
+Structure ..> CSS : referencia stylesheet
+Home ..> JS : carga script defer
+How ..> JS : carga script defer
+Structure ..> JS : carga script defer
+Browser --> JS : activa enlaces de cambio de idioma
+Agent --> PlantUML : genera SVG desde fuentes .puml
+PlantUML --> Diagrams : escribe representaciones SVG
+Agent --> Evidence : registra rutas, anclas, idioma y anchuras
+Agent --> Report : relaciona criterios con resultados
+Agent --> Map : actualiza trazabilidad REQ → UC → tarea → código
+
+note bottom of CLI
+  Las herramientas son externas al código de la web.
+  Un fallo al iniciar el navegador deja esas comprobaciones pendientes.
+end note
+@enduml

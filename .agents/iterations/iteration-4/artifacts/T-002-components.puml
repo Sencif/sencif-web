@@ -1,0 +1,52 @@
+@startuml
+title T-002 — Explicaciones bilingües en las guías existentes
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+component "Navegador" as Browser
+component "Alojamiento estático\nraíz docs/" as Host
+component "Guía del ciclo inglesa\n[docs/how-it-works.html]\n----\n#agent-independence; condiciones y límites\nDiagrama de selección ilustrativo\nOperaciones públicas: ninguna" as HowEN [[../../../../docs/how-it-works.html]]
+component "Guía del ciclo española\n[docs/es/como-funciona.html]\n----\n#agent-independence; contenido equivalente\nOperaciones públicas: ninguna" as HowES [[../../../../docs/es/como-funciona.html]]
+component "Guía documental inglesa\n[docs/structure.html]\n----\n#context-independence; consulta selectiva\ntraza REQ-004/UC-001/T-001\nOperaciones públicas: ninguna" as StructureEN [[../../../../docs/structure.html]]
+component "Guía documental española\n[docs/es/estructura.html]\n----\n#context-independence; contenido equivalente\nOperaciones públicas: ninguna" as StructureES [[../../../../docs/es/estructura.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\n.agent-independence-*; .context-recovery-*\n.continuity-record-*; operaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nIIFE; listener click en [data-language-link]\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+
+Visitor --> Browser : consulta una explicación
+Browser --> Host : GET de página y recursos
+Host ..> HowEN : sirve página inglesa del ciclo
+Host ..> HowES : sirve página española del ciclo
+Host ..> StructureEN : sirve página inglesa documental
+Host ..> StructureES : sirve página española documental
+HowEN ..> CSS : referencia stylesheet
+HowES ..> CSS : referencia stylesheet
+StructureEN ..> CSS : referencia stylesheet
+StructureES ..> CSS : referencia stylesheet
+HowEN ..> StructureEN : enlace href al contexto conversacional
+StructureEN ..> HowEN : enlace href a independencia del agente
+HowES ..> StructureES : enlace href a la sección equivalente
+StructureES ..> HowES : enlace href a la sección equivalente
+HowEN ..> JS : carga script defer
+HowES ..> JS : carga script defer
+StructureEN ..> JS : carga script defer
+StructureES ..> JS : carga script defer
+HowEN ..> Logo : referencia img
+HowES ..> Logo : referencia img
+StructureEN ..> Logo : referencia img
+StructureES ..> Logo : referencia img
+HowEN ..> Icon : referencia favicon
+HowES ..> Icon : referencia favicon
+StructureEN ..> Icon : referencia favicon
+StructureES ..> Icon : referencia favicon
+Browser --> JS : evento click invoca listener interno
+
+note bottom of StructureEN
+  La traza real seleccionada enlaza los documentos y la página implementada.
+  El relevo entre sesiones que consulta esa traza es ilustrativo.
+end note
+@enduml

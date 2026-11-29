@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081b36">
   <title>How Sencif documents fit together | Sencif</title>
-  <meta name="description" content="Understand Sencif's project documents, iteration records and traceability from requirement to code.">
+  <meta name="description" content="Understand Sencif's project documents, traceability and how independent sessions recover relevant versioned context.">
   <link rel="canonical" href="https://sencif.github.io/sencif-web/structure.html">
   <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/structure.html">
   <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/estructura.html">
@@ -266,6 +266,101 @@
           </article>
         </div>
         <p class="guide-normative-note">For a particular project, follow its own <code>AGENTS.md</code>, operational instructions and project definition. This guide describes the documents available in the referenced Sencif Web revision.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="context-independence" aria-labelledby="context-independence-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Your project, not your conversation</p>
+          <h2 id="context-independence-heading">Continue from relevant versioned context</h2>
+          <p>A new session can continue work without recovering an old conversation by reading the project records and source that matter to the current task. This is independence from conversational history, not independence from context.</p>
+        </div>
+
+        <div class="context-independence-notes">
+          <article>
+            <h3>Recover only what the task needs</h3>
+            <p>Start with the project definition and active intention. Read the relevant plan and task status, then use the validation, code map, source code and available tests or evidence that help explain the current state.</p>
+          </article>
+          <article>
+            <h3>Undocumented information stays unknown</h3>
+            <p>Versioned records make documented decisions available across sessions. A new agent cannot automatically recover a decision or fact that was never recorded, and it must not treat an inference as evidence.</p>
+          </article>
+        </div>
+
+        <figure class="context-recovery-figure" aria-labelledby="context-recovery-caption">
+          <ol class="context-recovery-flow">
+            <li class="context-session-card">
+              <span class="flow-card-kicker">Session A · illustrative</span>
+              <h3>Work is recorded</h3>
+              <p>The task, code and validation status are saved with the project.</p>
+            </li>
+            <li class="context-repository-card">
+              <span class="flow-card-kicker">Versioned project context</span>
+              <h3>Relevant records stay with the code</h3>
+              <ul class="context-artifact-list">
+                <li>Project definition</li>
+                <li>Active intention</li>
+                <li>Plan and task status</li>
+                <li>Validation and code map</li>
+                <li>Source code</li>
+                <li>Relevant tests or evidence</li>
+              </ul>
+            </li>
+            <li class="context-session-card">
+              <span class="flow-card-kicker">Session B · illustrative</span>
+              <h3>Work resumes from evidence</h3>
+              <p>The next agent selects the records needed for the next activity.</p>
+            </li>
+          </ol>
+          <figcaption id="context-recovery-caption">Illustrative continuation across independent sessions. The shared source of project knowledge is the versioned project; a previous conversation is not part of this record.</figcaption>
+        </figure>
+
+        <section class="selected-continuity-trace" aria-labelledby="continuity-trace-heading">
+          <div class="guide-section-heading">
+            <p class="section-kicker">Selected real records from Sencif Web</p>
+            <h3 id="continuity-trace-heading">A trace a new session could follow</h3>
+            <p>The records below are real. The scenario in which a new session consults them is illustrative; the source records do not document an actual handoff.</p>
+          </div>
+          <ol class="continuity-trace-list">
+            <li><a href="#continuity-record-req-004">REQ-004</a><span>Project definition: explain Sencif's document structure.</span></li>
+            <li><a href="#continuity-record-uc-001">UC-001</a><span>Iteration 3 plan: understand each document's role.</span></li>
+            <li><a href="#continuity-record-t-001">T-001</a><span>Iteration 3 task: create the bilingual document guide.</span></li>
+            <li><a href="#continuity-record-validation">Validation and code map</a><span>Evidence for the completed task and its trace to the implementation.</span></li>
+            <li><a href="#continuity-record-code">Source pages</a><span><a href="#context-independence">docs/structure.html</a> and <a href="es/estructura.html#context-independence">docs/es/estructura.html</a>.</span></li>
+          </ol>
+
+          <div class="continuity-record-excerpts">
+            <article class="continuity-record" id="continuity-record-req-004">
+              <h4>Project definition · REQ-004</h4>
+              <p class="source-path">Source: <code>.agents/project-definition.md#req-004</code></p>
+              <p>Explains the purpose of the framework's project and iteration documents and how the trace links requirements to code.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-uc-001">
+              <h4>Use case · UC-001</h4>
+              <p class="source-path">Source: <code>.agents/iterations/iteration-3/estructura-documental-sencif.plan.md#uc-001</code></p>
+              <p>Describes how a visitor understands the roles of the project definition, operational instructions, intentions and iteration records.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-t-001">
+              <h4>Task · T-001</h4>
+              <p class="source-path">Source: <code>.agents/iterations/iteration-3/estructura-documental-sencif.tasks.md#t-001</code></p>
+              <p>Records the implementation of both guide pages, their selected examples and their task diagrams.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-validation">
+              <h4>Validation and code map</h4>
+              <p class="source-path">Sources: <code>.agents/iterations/iteration-3/estructura-documental-sencif.validation.md</code>, <code>.agents/iterations/iteration-3/artifacts/browser-validation.json</code> and <code>.agents/iterations/code-map.md</code>.</p>
+              <p>The validation record summarizes browser checks, and the code map links REQ-004, UC-001 and T-001 to the guide pages and shared resources. These records provide validation evidence; this example does not claim a separate automated test suite.</p>
+            </article>
+            <article class="continuity-record" id="continuity-record-code">
+              <h4>Implemented source pages</h4>
+              <p class="source-path">Sources: <code>docs/structure.html</code> and <code>docs/es/estructura.html</code>.</p>
+              <p>The pages show the implemented bilingual guide. A new session can inspect their current source and the shared styles before proposing another change.</p>
+            </article>
+          </div>
+          <p class="source-access-note">These are selected excerpts and paths, not a publication of the complete <code>.agents/</code> directory. The original project records require access to the Sencif Web source repository.</p>
+        </section>
+
+        <p class="guide-normative-note">For the separate principle of choosing among AI agents, see <a href="how-it-works.html#agent-independence">agent independence</a>.</p>
       </div>
     </section>
   </main>

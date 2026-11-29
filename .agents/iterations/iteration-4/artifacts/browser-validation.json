@@ -1,0 +1,69 @@
+{
+  "runDate": "2026-11-29",
+  "target": "http://127.0.0.1:8790/",
+  "tool": {
+    "name": "Playwright CLI",
+    "version": "0.1.25",
+    "browser": "HeadlessChrome/158.0.0.0"
+  },
+  "routes": {
+    "checked": 6,
+    "paths": [
+      "/",
+      "/es/",
+      "/how-it-works.html",
+      "/es/como-funciona.html",
+      "/structure.html",
+      "/es/estructura.html"
+    ],
+    "httpStatus": 200,
+    "languageMetadataHeadingsAndAlternates": "passed",
+    "uniqueIdsAndAriaTargets": "passed",
+    "imageAltText": "passed",
+    "bilingualAnchorParity": "passed"
+  },
+  "responsive": {
+    "widthsPx": [320, 390, 640, 720, 768, 940, 941, 1024, 1120, 1440],
+    "viewportChecks": 60,
+    "horizontalOverflow": false,
+    "mobileSessionDiagram": {
+      "viewportPx": 390,
+      "sessionCards": 3,
+      "computedColumns": ["117.734px", "117.734px", "117.75px"],
+      "connectors": 3,
+      "leftToRightCardBoundsPx": [
+        {"x": 12, "width": 118},
+        {"x": 136, "width": 118},
+        {"x": 260, "width": 118}
+      ]
+    }
+  },
+  "linksAndResources": {
+    "internalLinksChecked": 124,
+    "localResourcesChecked": 24,
+    "targetPagesAndFragments": "passed"
+  },
+  "interactions": {
+    "englishToSpanish": "http://127.0.0.1:8790/es/como-funciona.html#agent-independence",
+    "spanishToEnglish": "http://127.0.0.1:8790/structure.html#continuity-record-uc-001",
+    "homeAgentPrincipleLink": "passed",
+    "homeContextPrincipleLink": "passed",
+    "firstKeyboardFocus": "skip-link",
+    "mobileMenuOpensWithEnter": true
+  },
+  "diagnostics": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "checkErrors": []
+  },
+  "screenshots": [
+    "home-desktop-en.png",
+    "home-mobile-es.png"
+  ],
+  "limitations": [
+    "Solo se comprobó Chromium headless 158; no se ejecutaron Firefox ni WebKit.",
+    "No se realizó una auditoría WCAG completa ni una prueba con lector de pantalla.",
+    "La comprobación se ejecutó en servidor local; no se evaluó la publicación en red."
+  ]
+}

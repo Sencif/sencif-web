@@ -1,0 +1,45 @@
+@startuml
+title T-001 — Portadas con independencia del agente y del contexto
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+component "Navegador" as Browser
+component "Alojamiento estático\nraíz docs/" as Host
+component "Portada inglesa\n[docs/index.html]\n----\nlang=en; cinco principios; #project-continuity\nEnlaces a how-it-works.html#agent-independence\ny structure.html#context-independence\nOperaciones públicas: ninguna" as HomeEN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\n----\nlang=es; cinco principios; #project-continuity\nEnlaces a las secciones equivalentes\nOperaciones públicas: ninguna" as HomeES [[../../../../docs/es/index.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\n.hero-bridge; .hero-principles; .hero-principle-expanded\n.continuity-session-grid; .continuity-connector-grid\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nIIFE; listener click en [data-language-link]\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+component "Guía del ciclo inglés\n[docs/how-it-works.html]" as HowEN [[../../../../docs/how-it-works.html]]
+component "Guía del ciclo española\n[docs/es/como-funciona.html]" as HowES [[../../../../docs/es/como-funciona.html]]
+component "Guía documental inglesa\n[docs/structure.html]" as StructureEN [[../../../../docs/structure.html]]
+component "Guía documental española\n[docs/es/estructura.html]" as StructureES [[../../../../docs/es/estructura.html]]
+
+Visitor --> Browser : abre la portada
+Browser --> Host : GET del HTML y recursos
+Host ..> HomeEN : sirve según la ruta en inglés
+Host ..> HomeES : sirve según la ruta en español
+HomeEN ..> CSS : referencia stylesheet
+HomeES ..> CSS : referencia stylesheet
+HomeEN ..> JS : carga script defer
+HomeES ..> JS : carga script defer
+HomeEN ..> Logo : referencia img
+HomeES ..> Logo : referencia img
+HomeEN ..> Icon : referencia favicon
+HomeES ..> Icon : referencia favicon
+HomeEN ..> HowEN : enlace href a independencia del agente
+HomeEN ..> StructureEN : enlace href a independencia del contexto
+HomeES ..> HowES : enlace href al principio del agente
+HomeES ..> StructureES : enlace href al principio del contexto
+Browser --> JS : el listener conserva el fragmento al cambiar idioma
+
+note bottom of HomeEN
+  La sección de sesiones y repositorio es HTML estático ilustrativo.
+  Las tarjetas de principios enlazan con las guías existentes.
+  Las páginas HTML no exportan operaciones públicas.
+end note
+@enduml

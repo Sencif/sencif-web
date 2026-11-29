@@ -1,0 +1,71 @@
+@startuml
+title T-003 — Comprobar páginas, interacción, SVG y trazabilidad
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Agente de implementación" as Agent
+participant "Servidor HTTP estático\nPython 2.7" as Host
+participant "Playwright CLI 0.1.25" as CLI
+participant "Chromium headless" as Browser
+participant "Portada inglesa\n[docs/index.html]" as Home [[../../../../docs/index.html]]
+participant "Portada española\n[docs/es/index.html]" as HomeES [[../../../../docs/es/index.html]]
+participant "Guía del ciclo inglesa\n[docs/how-it-works.html]" as HowEN [[../../../../docs/how-it-works.html]]
+participant "Guía del ciclo española\n[docs/es/como-funciona.html]" as HowES [[../../../../docs/es/como-funciona.html]]
+participant "Guía documental inglesa\n[docs/structure.html]" as StructureEN [[../../../../docs/structure.html]]
+participant "Guía documental española\n[docs/es/estructura.html]" as StructureES [[../../../../docs/es/estructura.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "PlantUML 1.2024.3" as PlantUML
+participant "Informe de validación\n[*.validation.md]" as Report [[../independencia-agente-contexto.validation.md]]
+participant "Mapa acumulado\n[iterations/code-map.md]" as Map [[../../code-map.md]]
+
+Agent -> Host : inicia servidor con raíz docs/
+Host --> Agent : sirve HTTP local en loopback
+Agent -> CLI : open ruta inglesa con sesión aislada
+
+alt el navegador inicia
+  CLI -> Browser : lanza Chromium
+  loop las seis rutas en inglés y español
+    Agent -> CLI : abre portada o guía de la ruta seleccionada
+    CLI -> Browser : navega a la ruta local
+    Browser -> Host : GET página y recursos compartidos
+    Host --> Browser : HTML 200 con idioma y anclas
+    Browser --> Agent : metadatos, enlaces y estructura disponibles
+  end
+  Browser -> Host : GET / y recursos compartidos
+  Host -> Home : devuelve HTML inglés y enlaces
+  Browser --> Agent : snapshot con cinco principios
+  Browser -> Host : GET /es/
+  Host -> HomeES : devuelve portada en español
+  HomeES --> Host : HTML lang=es con los principios
+  Host --> Browser : portada española
+  Browser -> Host : GET /es/como-funciona.html
+  Host -> HowES : devuelve guía española del ciclo
+  HowES --> Host : HTML lang=es con el ancla equivalente
+  Host --> Browser : guía española
+  Agent -> CLI : navega a #agent-independence
+  CLI -> Browser : sigue enlace de la portada
+  Browser -> Host : GET how-it-works.html#agent-independence
+  Host -> HowEN : devuelve explicación y diagrama
+  Agent -> CLI : sigue a #context-independence y selecciona ES
+  CLI -> Browser : activa enlace de guía y selector
+  Browser -> JS : evento click en data-language-link
+  JS --> Browser : conserva el fragmento actual
+  Browser -> Host : GET /es/estructura.html#context-independence
+  Host -> StructureES : devuelve HTML español equivalente
+  Browser -> CSS : comprueba presentación y anchuras
+  Browser --> Agent : enlaces, anclas, recursos e interacción observados
+else el navegador no inicia
+  CLI --> Agent : devuelve error de inicio del navegador
+  Agent -> Report : registra las comprobaciones de navegador como no ejecutadas
+end
+
+loop cada fuente PlantUML de T-001 a T-003
+  Agent -> PlantUML : java -jar plantuml.jar -tsvg archivo.puml
+  PlantUML --> Agent : escribe SVG junto a la fuente
+  Agent -> Agent : analiza XML, texto de error y enlaces relativos
+end
+
+Agent -> Report : relaciona criterios, comprobaciones y límites
+Agent -> Map : actualiza referencias a código verificado
+@enduml

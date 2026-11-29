@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081b36">
   <title>Sencif — Desarrollo de software dirigido por intenciones</title>
-  <meta name="description" content="Sencif es un framework ligero para el desarrollo de software con agentes de IA, dirigido por personas, iterativo y trazable.">
+  <meta name="description" content="Sencif es un framework ligero para desarrollar software de forma dirigida, iterativa y trazable con agentes compatibles y conocimiento versionado del proyecto.">
   <link rel="canonical" href="https://sencif.github.io/sencif-web/es/">
   <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/">
   <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/">
@@ -62,6 +62,7 @@
         <p class="eyebrow">Sencillez por diseño</p>
         <h1 id="hero-title">De la intención a la implementación.</h1>
         <p class="hero-lede">Un framework ligero para desarrollar software con agentes de IA. Dirigido por personas. Iterativo. Trazable. Independiente de la tecnología.</p>
+        <p class="hero-bridge">Cambia de agente. Empieza nuevas sesiones. Conserva el conocimiento de tu proyecto.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#about">Conoce Sencif</a>
           <a class="button button-secondary" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">Repositorio en GitHub</a>
@@ -95,7 +96,7 @@
         </section>
 
         <section class="hero-principles" aria-labelledby="hero-principles-title">
-          <h2 class="sr-only" id="hero-principles-title">Tres principios de Sencif</h2>
+          <h2 class="sr-only" id="hero-principles-title">Cinco principios de Sencif</h2>
           <article class="hero-principle">
             <span class="principle-mark" aria-hidden="true">01</span>
             <div><h3>Basado en documentos</h3><p>Las directrices del proyecto guían cada intención.</p></div>
@@ -107,6 +108,14 @@
           <article class="hero-principle">
             <span class="principle-mark" aria-hidden="true">03</span>
             <div><h3>Trazable</h3><p>Conecta requisitos, validación y código.</p></div>
+          </article>
+          <article class="hero-principle hero-principle-expanded">
+            <span class="principle-mark" aria-hidden="true">04</span>
+            <div><h3><a class="hero-principle-link" href="../how-it-works.html#agent-independence">Independiente del agente</a></h3><p>Permite continuar con distintos agentes, modelos o proveedores de IA compatibles.</p></div>
+          </article>
+          <article class="hero-principle hero-principle-expanded">
+            <span class="principle-mark" aria-hidden="true">05</span>
+            <div><h3><a class="hero-principle-link" href="estructura.html#context-independence">Independiente del contexto</a></h3><p>Recupera el conocimiento del proyecto de artefactos versionados, no de conversaciones anteriores.</p></div>
           </article>
         </section>
       </div>
@@ -124,6 +133,60 @@
           <h3>Las personas dirigen. Los agentes ayudan.</h3>
           <p>Para desarrolladores y equipos de ingeniería que quieren un trabajo asistido por IA comprensible, dirigido y trazable.</p>
         </aside>
+      </div>
+    </section>
+
+    <section class="content-section continuity-highlight-section" id="project-continuity" aria-labelledby="continuity-title">
+      <div class="shell">
+        <div class="continuity-highlight-heading">
+          <p class="section-kicker">Tu proyecto, tu elección</p>
+          <h2 id="continuity-title">Los agentes cambian. Las sesiones terminan. El conocimiento permanece.</h2>
+          <p>Agentes de IA compatibles y sesiones independientes pueden continuar el mismo proyecto consultando sus artefactos versionados.</p>
+        </div>
+
+        <figure class="continuity-overview" aria-labelledby="continuity-overview-caption">
+          <div class="continuity-session-grid" aria-label="Sesiones ilustrativas con distintos agentes">
+            <article class="continuity-session">
+              <p>Sesión A · Iteración 1</p>
+              <h3>Agente A</h3>
+            </article>
+            <article class="continuity-session">
+              <p>Sesión B · Iteración 2</p>
+              <h3>Agente B</h3>
+            </article>
+            <article class="continuity-session">
+              <p>Sesión C · Iteración 3</p>
+              <h3>Agente C</h3>
+            </article>
+          </div>
+          <div class="continuity-connector-grid" aria-hidden="true"><span>↕</span><span>↕</span><span>↕</span></div>
+          <div class="continuity-repository">
+            <p class="continuity-repository-label">Un repositorio versionado</p>
+            <h3>Conocimiento persistente del proyecto</h3>
+            <ul class="continuity-artifact-grid">
+              <li>Definición del proyecto</li>
+              <li>Intenciones</li>
+              <li>Planes</li>
+              <li>Tareas</li>
+              <li>Validaciones</li>
+              <li>Mapa de código</li>
+              <li>Código fuente</li>
+              <li>Pruebas pertinentes</li>
+            </ul>
+          </div>
+          <figcaption id="continuity-overview-caption">Escenario ilustrativo; no documenta una compatibilidad probada ni un relevo real de agente. Cada agente necesita las capacidades requeridas para el trabajo seleccionado y debe recuperar evidencias documentadas pertinentes.</figcaption>
+        </figure>
+
+        <div class="continuity-guide-links">
+          <article>
+            <h3><a href="../how-it-works.html#agent-independence">Independencia del agente</a></h3>
+            <p>Conoce las capacidades necesarias para continuar el trabajo y lo que este principio no garantiza.</p>
+          </article>
+          <article>
+            <h3><a href="estructura.html#context-independence">Independencia del contexto conversacional</a></h3>
+            <p>Consulta cómo una sesión nueva puede recuperar documentos, código y evidencias versionadas pertinentes.</p>
+          </article>
+        </div>
       </div>
     </section>
 
