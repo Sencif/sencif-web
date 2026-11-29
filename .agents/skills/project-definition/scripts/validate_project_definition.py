@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Validate document structure and requirement identifiers, using only stdlib."""
+"""Validate document structure, requirement identifiers and anchors, using only stdlib."""
 
 import argparse
 from collections import Counter
+from html.parser import HTMLParser
 from pathlib import Path
 import re
 import sys
 
 
-def headings(text):
-    """Return ATX headings outside fenced code blocks, with line indexes."""
-    result = []
+def unfenced_lines(text):
+    """Yield line indexes and text outside fenced code blocks."""
     fence = None
     for index, line in enumerate(text.splitlines()):
         marker = re.match(r"^\s{0,3}(`{3,}|~{3,})(.*)$", line)
@@ -21,10 +21,39 @@ def headings(text):
             elif token[0] == fence[0] and len(token) >= len(fence) and not rest.strip():
                 fence = None
             continue
+        if fence is None:
+            yield index, line
+
+
+def headings(text):
+    """Return ATX headings outside fenced code blocks, with line indexes."""
+    result = []
+    for index, line in unfenced_lines(text):
         match = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
-        if match and fence is None:
+        if match:
             result.append((len(match[1]), match[2], index))
     return result
+
+
+class HtmlIds(HTMLParser):
+    """Collect explicit HTML IDs, ignoring HTML comments."""
+
+    def __init__(self):
+        super().__init__()
+        self.ids = Counter()
+
+    def handle_starttag(self, tag, attrs):
+        self.ids.update(value for name, value in attrs if name == "id" and value)
+
+
+def explicit_ids(text):
+    parser = HtmlIds()
+    content = "\n".join(line for _, line in unfenced_lines(text))
+    # Ignore inline Markdown code examples as well as fenced examples.
+    content = re.sub(r"(`+)([^\n]*?)\1", "", content)
+    parser.feed(content)
+    parser.close()
+    return parser.ids
 
 
 def section_id(text):
@@ -60,6 +89,7 @@ def validate(document, template, draft):
             errors.append(f"Empty section: {title}.")
 
     identifiers = []
+    ids = explicit_ids(document)
     section = None
     for position, (depth, text, line) in enumerate(outline):
         if depth == 2:
@@ -72,10 +102,19 @@ def validate(document, template, draft):
             continue
         identifier = f"REQ-{int(match[1]):03d}"
         identifiers.append(identifier)
+        anchor = f"req-{match[1]}"
+        expected_anchor = f'<a id="{anchor}"></a>'
+        if line == 0 or lines[line - 1].rstrip() != expected_anchor or not ids[anchor]:
+            errors.append(f'{identifier} requires {expected_anchor} immediately before its heading (line {line + 1}).')
+        if ids[anchor] > 1:
+            errors.append(f"Duplicate anchor: {anchor}.")
         if section_id(section or "") != 2:
             errors.append(f"{identifier} is outside the Functional requirements section.")
         end = outline[position + 1][2] if position + 1 < len(outline) else len(lines)
-        if not "\n".join(lines[line + 1:end]).strip():
+        # The next requirement's anchor is not a description of this one.
+        description = "\n".join(lines[line + 1:end])
+        description = re.sub(r'^\s*<a id="req-[0-9]{3,}"></a>\s*$', '', description, flags=re.MULTILINE)
+        if not description.strip():
             errors.append(f"{identifier} has no description.")
     for identifier, count in Counter(identifiers).items():
         if count > 1:

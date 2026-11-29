@@ -10,6 +10,8 @@ This document establishes the cross-cutting rules of the project. Iterations mus
 
 Requirements describe the target scope; they may be completed across several iterations.
 
+Each requirement must have a unique identifier `REQ-XXX` (three digits) and an explicit, unique HTML anchor `<a id="req-xxx"></a>` on the line immediately preceding its `### REQ-XXX — Title` heading. For example, `REQ-001` uses `<a id="req-001"></a>`. Preserve the anchor when the title changes.
+
 {{functional_requirements}}
 
 ## 3. Key Concepts

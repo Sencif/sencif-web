@@ -10,6 +10,7 @@ This document establishes the cross-cutting rules of the project. Iterations mus
 
 Requirements describe the target scope; they may be completed across several iterations.
 
+<!-- Requirement format (remove this comment when creating the document): <a id="req-001"></a> on the line immediately before ### REQ-001 — Meaningful name. Use the matching lowercase ID for each requirement. -->
 {{functional_requirements}}
 
 ## 3. Key Concepts

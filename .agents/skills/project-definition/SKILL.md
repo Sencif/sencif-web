@@ -20,7 +20,7 @@ Obtain a global project definition through brief questions and save the answers 
 ### If the file does not exist
 
 - Create the destination directory and `project-definition.md` from the selected template, translating its human-readable text into the resolved documentation language, **before starting the questions**. In a repository, use `.agents/project-definition.md` unless instructed otherwise. Without a repository, create a deliverable file and save it through the environment's available persistent mechanism.
-- Replace all `{{...}}` placeholders: use known information and, for unknowns, the stable marker `[PENDING: specific issue]`, describing the issue in the project language (see section 5). Do not invent requirements to fill the document.
+- Remove the included template's requirement-format comment when instantiating it. Replace all `{{...}}` placeholders: use known information and, for unknowns, the stable marker `[PENDING: specific issue]`, describing the issue in the project language (see section 5). Do not invent requirements to fill the document.
 - Briefly report that the draft has been started and ask for the first missing essential detail, normally the purpose and intended users. Use any initial description from the user.
 
 ### If the file exists
@@ -58,6 +58,14 @@ For new documents using the included template, preserve the title, introductory 
 
 - Put included scope and agreed exclusions within the purpose, without adding a ninth section. Preserve the numbering and hierarchy of a different normative template if supplied by the user.
 - Write requirements as `### REQ-001 — Meaningful name`, followed by observable behavior. In new files, number from `REQ-001`; allow as many requirements as needed, without adopting the sample's count.
+- Immediately precede each requirement heading with a standalone HTML anchor `<a id="req-001"></a>`, using the exact requirement identifier in lowercase, independently of the documentation language or heading title. For example:
+
+  ```markdown
+  <a id="req-001"></a>
+  ### REQ-001 — Meaningful name
+  ```
+
+- Whenever creating or saving an authorized modification to a definition, ensure that **all** requirements have their corresponding unique explicit anchors, including unchanged requirements and those in drafts. Add missing anchors as a technical correction without changing requirement content or identifiers. Preserve valid existing anchors; report any conflicting or duplicated anchors and resolve them without breaking existing links. If resolution would require changing an established identifier or link target, obtain the user's decision first. Do not modify a file during a read-only consultation; report missing or invalid anchors instead.
 - Preserve existing identifiers even when there are gaps. For a new one, use the next number above the current maximum; do not reuse retired identifiers found in consulted documentation. Do not renumber or remove requirements outside the requested change.
 - Separate functional results from technical mechanisms. Describe relevant conditions, rules and results without anticipating tasks, use cases, classes or code to be specified in iterations.
 - Define in Key Concepts the terms needed to understand the project. Do not automatically turn every screen or capability into a persistent entity.
@@ -70,13 +78,13 @@ For new documents using the included template, preserve the title, introductory 
 ## 5. Review, save and deliver
 
 1. Check that answers are reflected, terms are consistent and requirements do not contradict or duplicate each other. Ensure decisions outside the scope of the change have not been lost.
-2. Check structure and identifiers with the included validator if Python is available:
+2. Check structure, identifiers and requirement anchors with the included validator if Python is available:
 
    ```bash
    python3 <skill-path>/scripts/validate_project_definition.py <document-path>
    ```
 
-   The validator checks numbering, order, heading levels, title format, nonempty sections, requirement IDs and their placement in section 2, unresolved placeholders and pending markers. It does not compare heading wording or require a translated template. The agent must verify that the title and each heading convey the meaning of the selected template and that the content is coherent, in any language. Use `[PENDING: ...]` for new unresolved decisions, with the description in the project language; also recognize existing pending markers and unresolved decisions semantically. Add `--draft` if decisions remain pending. For another compatible numbered template, pass `--template <template-path>`. If Python is unavailable or the project uses a different structure, check it manually against its normative template. Do not treat structural validation as semantic approval.
+   The validator checks numbering, order, heading levels, title format, nonempty sections, requirement IDs and their placement in section 2, the presence, exact correspondence, placement and uniqueness of explicit requirement anchors (also in draft mode), unresolved placeholders and pending markers. It does not compare heading wording or require a translated template. The agent must verify that the title and each heading convey the meaning of the selected template and that the content is coherent, in any language. Use `[PENDING: ...]` for new unresolved decisions, with the description in the project language; also recognize existing pending markers and unresolved decisions semantically. Add `--draft` if decisions remain pending. For another compatible numbered template, pass `--template <template-path>`. If Python is unavailable or the project uses a different structure, check it manually against its normative template, including all requirement anchors. Do not treat structural validation as semantic approval.
 
 3. Provide a brief summary of the result and pending issues. If a substantive decision remains open, ask the next question; if the user requested a stop, deliver the draft and identify it as such. Do not call a definition complete with pending decisions.
 4. Save authorized decisions without a routine second approval. Request a decision only when necessary information is missing, contradictions exist or an applicable rule requires approval; in that case, first present the specific change to review.

@@ -14,7 +14,9 @@ Paths in this document are relative to the directory containing this `index.md`,
 
 1. Read `./iterations/current.conf` and obtain the values of `iteration-name`, `intention-name`, `first-work-plan` and `approved-plan`.
 
-2. Read the intention `./intention-catalog/<intention-name>/<intention-name>.md`.
+2. Read `./project-definition.md` and the intention `./intention-catalog/<intention-name>/<intention-name>.md`.
+   - Verify that every requirement in the project definition has a unique `REQ-XXX` identifier (three digits) and a unique explicit anchor `<a id="req-xxx"></a>` immediately before its heading, matching the identifier in lowercase.
+   - Verify that the requirements referenced by the intention exist in the project definition. If any requirement identifier or anchor is missing, duplicated or inconsistent, stop before planning, report the problem and request correction of the project definition (for example, through the `project-definition` skill). Do not modify the project definition during iteration execution.
 
 3. Retrieve the existing code map before planning:
    - If `./iterations/code-map.md` exists, read it as the cumulative map.
@@ -63,4 +65,5 @@ Paths in this document are relative to the directory containing this `index.md`,
 - If a task cannot be completed, leave it unchecked and explain why.
 - Do not declare implementation complete while there are pending tasks, failed tests or unverified success criteria.
 - If a component, implementation element or public operation is renamed or moved, update its references and links in previous `*.tasks.md` files, `code-map.md` and affected existing diagrams, regenerating their SVGs. If it is deleted, record this in historical tasks and remove it from the current map, avoiding broken links. Internal changes that do not affect traceability or diagrams do not require updating them.
+- **Requirement links:** all references to `REQ-XXX` identifiers in plans, tasks, validation reports and the cumulative code map that are created or updated must be relative Markdown links pointing directly to the corresponding explicit anchor in `./project-definition.md` (for example, `../../project-definition.md#req-001` from a plan in an iteration directory). Check that the links are navigable. Preserve requirement identifiers and anchors; do not rewrite historical documents solely to normalize requirement links.
 - **Use case links:** all references to `UC-XXX` identifiers in `*.tasks.md` and `code-map.md` must be relative Markdown links pointing directly to the corresponding use case in its `*.plan.md` file. Each use case must have a stable anchor `<a id="uc-xxx"></a>`, independent of its title. Check that the links are navigable.

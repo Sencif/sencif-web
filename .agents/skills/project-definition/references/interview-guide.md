@@ -18,7 +18,7 @@ Use these questions as adaptable guidance. Do not ask all of them or repeat know
 
 - **Scope:** distinguish the global objective from the first delivery. Do not cut global requirements down to what is implemented first or turn the conversation into an iteration plan.
 - **Requirements:** request a concrete example if the capability is ambiguous. Clarify actors, conditions, result, alternatives and errors only as far as needed to delimit global scope. Group related capabilities without losing distinct behaviors.
-- **Identifiers:** preserve those already assigned. If a requirement's meaning changes, explain the change; do not reuse an identifier for an unrelated feature.
+- **Identifiers:** preserve those already assigned. If a requirement's meaning changes, explain the change; do not reuse an identifier for an unrelated feature. Preserve the matching explicit lowercase anchors and add any missing ones when saving an authorized revision, as specified in SKILL.md.
 - **Concepts:** use the user's terminology. Ask about ambiguous words or differing meanings; do not impose a data model before understanding the domain.
 - **Quality:** turn “fast,” “secure” or “easy” into verifiable conditions where relevant. If the user cannot specify them yet, record the pending issue; do not invent thresholds or mandatory standards.
 - **Technology:** distinguish obligations from preferences. If a decision is missing, offer options and explain their impact; document only the selected option or pending status.
