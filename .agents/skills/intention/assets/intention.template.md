@@ -2,7 +2,7 @@
 
 ## 1. Intent
 
-*Describe what you want to achieve, why you need it and who will benefit from the result.*
+*Describe what you want to achieve, why you need it and who will benefit from the result. Identify the existing global requirements addressed, distinguishing full and partial coverage. Use relative Markdown links to their explicit anchors (for example, `[REQ-001](../../project-definition.md#req-001)` in the default project layout); verify the actual path and anchor. Do not invent requirements or links.*
 
 ## 2. Domain Context
 

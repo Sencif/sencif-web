@@ -10,7 +10,7 @@ Clarify the desired change, its reason and the people or systems benefiting.
 - “What problem does it solve or need does it address?”
 - If scope is ambiguous: “What part do you want to resolve now, and what is deferred?”
 
-If the user has already described the objective, draft an initial version in their words and ask only about boundaries that change the result. Relate it to existing global requirements without assuming full coverage.
+If the user has already described the objective, draft an initial version in their words and ask only about boundaries that change the result. Relate it to existing global requirements using the verified relative links to their explicit anchors, as specified in SKILL.md, without assuming full coverage.
 
 ## 2. Domain Context
 

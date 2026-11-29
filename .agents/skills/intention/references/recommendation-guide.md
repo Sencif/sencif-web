@@ -30,7 +30,7 @@ Explain in a few sentences what has been done and what is missing, linking relev
 
 - Name and action: resume an existing intention or create a new one.
 - Objective and boundaries of the increment.
-- Related requirements or pending items, preserving actual identifiers.
+- Related requirements or pending items, preserving actual identifiers and linking to verified requirement anchors when available. Report unresolved references without inventing links or editing the project definition.
 - Reason for priority and dependencies or blockers.
 - Sources supporting the status and any relevant uncertainty.
 
