@@ -1,0 +1,73 @@
+@startuml
+title T-003 — Escenarios de navegador y evidencia
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Validador" as Tester
+participant "Python 3 http.server" as Host
+participant "Playwright CLI" as CLI
+participant "Microsoft Edge" as Browser
+participant "Portada inglesa\n[docs/index.html]" as EN [[../../../../docs/index.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Portada española\n[docs/es/index.html]" as ES [[../../../../docs/es/index.html]]
+
+Tester -> Host : py -3 -m http.server --bind 127.0.0.1
+Tester -> CLI : open http://127.0.0.1:<puerto>/docs/
+CLI -> Browser : abre la ruta local
+Browser -> Host : GET /docs/
+Host -> EN : lee el archivo estático
+EN --> Host : HTML inglés
+Host --> Browser : 200 HTML
+Browser -> Host : GET site.css, script y logo
+Host -> CSS : lee site.css
+CSS --> Host : reglas compartidas
+Host -> JS : lee language-switcher.js
+JS --> Host : comportamiento del selector
+Host --> Browser : recursos locales
+Tester -> CLI : run-code: metadatos, recursos y anclas
+CLI -> Browser : inspecciona ambas portadas y respuestas HTTP
+Browser --> CLI : lang=en; anclas completas; sin overflow
+
+loop Dos idiomas y once anchuras entre 320 y 1440 px
+  CLI -> Browser : ajusta viewport y mide documento y rótulos
+  Browser --> CLI : sin desbordamiento horizontal ni texto fuera de las fases
+end
+
+Tester -> CLI : resize 390x844; abre /docs/es/#principles
+CLI -> Browser : cambia viewport y navega
+Browser -> Host : GET /docs/es/
+Host -> ES : lee el archivo estático
+ES --> Host : HTML español
+Host --> Browser : 200 HTML
+Tester -> CLI : click EN
+CLI -> Browser : pulsa el selector visible
+Browser -> JS : evento click
+JS --> Browser : actualiza href EN conservando #principles
+Browser -> Host : GET /docs/
+Host --> Browser : 200 HTML inglés
+Browser -> Browser : aplica #principles localmente
+Tester -> CLI : run-code: capturas y eventos de consola/red
+CLI --> Tester : cuatro capturas; sin errores ni solicitudes fallidas
+
+alt JavaScript desactivado
+  Tester -> CLI : open con context javaScriptEnabled=false
+  CLI -> Browser : carga /docs/
+  Browser -> Host : GET /docs/
+  Host --> Browser : 200 HTML y contenido
+  Tester -> CLI : pulsa summary del menú móvil
+  CLI -> Browser : interacción nativa con details/summary
+  Browser --> Tester : menú desplegado y contenido disponible
+  Tester -> CLI : activa el enlace nativo de idioma
+  CLI -> Browser : abre la portada equivalente sin JavaScript
+end
+
+Tester -> Host : inicia segundo servidor con raíz docs/
+Tester -> CLI : run-code: abre / y /es/ sin prefijo
+CLI -> Browser : carga logotipo y activa enlaces de idioma
+Browser --> CLI : rutas y selector correctos desde la raíz HTTP
+
+Tester -> CLI : close
+Tester -> Host : detiene servidor local
+@enduml
+

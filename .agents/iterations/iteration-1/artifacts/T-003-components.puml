@@ -1,0 +1,45 @@
+﻿@startuml
+title T-003 — Verificación local de las portadas
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Validador" as Tester
+component "Playwright CLI" as CLI
+component "Microsoft Edge" as Browser
+component "Python 3 http.server" as Host
+component "Portada inglesa\n[docs/index.html]\n----\nlang=en; metadatos y anclas\nContenido, selector y menú nativo\nOperaciones públicas: ninguna" as EN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\n----\nlang=es; contenido equivalente\nSelector y menú nativo\nOperaciones públicas: ninguna" as ES [[../../../../docs/es/index.html]]
+component "Estilos\n[docs/assets/site.css]\n----\nConexiones del ciclo\nFoco y contraste\nOnce anchuras comprobadas\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector\n[docs/assets/language-switcher.js]\n----\nListener interno de click\nConservación de location.hash\nOperaciones públicas: ninguna" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+
+Tester --> Host : inicia servidor en loopback
+Tester --> CLI : open, fill, click, snapshot y run-code
+CLI --> Browser : navega y controla la página
+CLI --> Browser : click, eval, console y screenshot
+Browser --> Host : GET de páginas y recursos
+Host ..> EN : sirve docs/index.html
+Host ..> ES : sirve docs/es/index.html
+EN ..> CSS : dependencia de presentación
+ES ..> CSS : dependencia de presentación
+EN ..> JS : dependencia de interacción
+ES ..> JS : dependencia de interacción
+EN ..> Logo : recurso local
+ES ..> Logo : recurso local
+
+note right of CLI
+  Comandos comprobados:
+  open, goto, resize, snapshot,
+  click, eval, console, screenshot, close.
+end note
+
+note right of Browser
+  Microsoft Edge (canal msedge).
+  Escenarios: inglés y español;
+  once anchuras; con y sin JavaScript;
+  raíz HTTP y prefijo /docs/.
+end note
+@enduml
+

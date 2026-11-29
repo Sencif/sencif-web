@@ -1,0 +1,48 @@
+@startuml
+title T-002 — Carga visual y cambio de idioma
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Portada inglesa\n[docs/index.html]" as EN [[../../../../docs/index.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+participant "Portada española\n[docs/es/index.html]" as ES [[../../../../docs/es/index.html]]
+
+Visitor -> Browser : abre /docs/
+Browser -> Host : GET /docs/
+Host -> EN : lee el documento
+EN --> Host : HTML con enlaces relativos
+Host --> Browser : 200 HTML inglés
+Browser -> Host : GET site.css, script y logo
+Host -> CSS : lee la hoja compartida
+CSS --> Host : reglas CSS y conexiones del ciclo
+Host -> JS : lee el script
+JS --> Host : listener interno de idioma
+Host -> Logo : lee el recurso aprobado
+Logo --> Host : SVG de marca
+Host --> Browser : recursos estáticos
+Browser -> Browser : aplica estilos y conexiones según viewport
+Browser -> JS : ejecuta script defer
+JS --> Browser : registra listener de click
+
+alt JavaScript activo y fragmento #principles
+  Visitor -> Browser : pulsa ES desde #principles
+  Browser -> JS : evento click en data-language-link
+  JS -> Browser : actualiza href ES conservando #principles
+else Sin fragmento o sin JavaScript
+  Visitor -> Browser : pulsa ES
+  Browser -> Browser : sigue href es/ sin fragmento
+end
+Browser -> Host : GET /docs/es/
+Host -> ES : lee el documento español
+ES --> Host : HTML con lang=es
+Host --> Browser : 200 HTML español
+Browser -> Browser : aplica el fragmento si está presente
+Browser -> Browser : reutiliza estilos compartidos
+Browser --> Visitor : muestra la sección equivalente
+@enduml
+

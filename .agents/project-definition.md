@@ -18,6 +18,7 @@ Quedan fuera del alcance inicial la autenticación, las cuentas de usuario, las 
 
 Los requisitos describen el alcance objetivo; pueden completarse mediante varias iteraciones.
 
+<a id="req-001"></a>
 ### REQ-001 — Presentación de Sencif
 
 Presentar de manera clara y visual qué es Sencif, qué problemas pretende resolver, a quién está dirigido y cuáles son sus principios fundamentales: sencillez, desarrollo dirigido por intenciones, participación humana, trabajo incremental, validación y trazabilidad.
@@ -60,6 +61,7 @@ Mostrar ejemplos de utilización de Sencif que permitan comprender la relación 
 
 Incluir un ejemplo real basado en el propio desarrollo del sitio web, con acceso a sus artefactos públicos relevantes en GitHub. Distinguir los ejemplos ilustrativos de los resultados efectivamente implementados y verificados.
 
+<a id="req-007"></a>
 ### REQ-007 — Internacionalización
 
 Ofrecer todo el contenido propio del sitio en inglés y español, incluyendo la navegación, los textos, los mensajes, las ayudas, los diagramas que contengan texto explicativo y los metadatos descriptivos.
@@ -68,6 +70,7 @@ El visitante podrá cambiar de idioma en cualquier momento mediante un selector 
 
 El inglés será el idioma predeterminado de la página principal. Ambas versiones deberán mantener equivalencia funcional y semántica. No se exigirá traducir los identificadores técnicos, los nombres de archivos ni los fragmentos de código cuando ello altere su significado.
 
+<a id="req-008"></a>
 ### REQ-008 — Navegación y acceso a recursos oficiales
 
 Permitir acceder a las diferentes secciones del sitio, al repositorio oficial del framework, a sus versiones publicadas y a la documentación de referencia mediante enlaces claramente identificados.

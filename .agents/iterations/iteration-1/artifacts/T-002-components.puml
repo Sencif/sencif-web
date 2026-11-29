@@ -1,0 +1,45 @@
+﻿@startuml
+title T-002 — Presentación, recursos y selector de idioma
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+component "Navegador" as Browser
+component "Alojamiento estático" as Host
+component "Portada inglesa\n[docs/index.html]\n----\nSelector data-language-link\nMenú details/summary\n.workflow-steps y .workflow-loop\nOperaciones públicas: ninguna" as EN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\n----\nSelector y menú equivalentes\n.workflow-steps y .workflow-loop\nOperaciones públicas: ninguna" as ES [[../../../../docs/es/index.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\n--text-blue: #0067cc\nGuía transversal: conexiones continuas\n.workflow-loop: retorno discontinuo\nFoco visible y reglas adaptables\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nListener interno de click\nDatos utilizados: href y location.hash\nOperaciones públicas: ninguna" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo aprobado\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+
+EN ..> CSS : link rel=stylesheet
+ES ..> CSS : link rel=stylesheet
+EN ..> JS : script defer
+ES ..> JS : script defer
+EN ..> Logo : img src relativo
+ES ..> Logo : img src relativo
+EN ..> Icon : link rel=icon
+ES ..> Icon : link rel=icon
+Browser --> Host : solicita documentos y recursos
+Browser --> JS : evento click en data-language-link
+JS --> Browser : actualiza href para conservar location.hash
+Browser --> CSS : aplica reglas y media queries
+
+note right of CSS
+  Reglas adaptables en 1120, 940,
+  720 y 390 px; ajuste del texto
+  del ciclo entre 721 y 940 px.
+  En móvil: guía a la izquierda
+  y retorno a la derecha.
+end note
+
+note right of JS
+  Comportamiento interno:
+  escucha click en enlaces de idioma,
+  copia el fragmento actual al destino.
+  Sin fragmento: navegación normal.
+end note
+@enduml
+

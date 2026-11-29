@@ -1,0 +1,60 @@
+﻿# Mapa acumulado de código
+
+- [REQ-001](../project-definition.md#req-001)
+  - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
+    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) — portada inglesa y presentación de Sencif; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — portada española equivalente; sin operaciones públicas.
+    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
+      - [docs/assets/site.css](../../docs/assets/site.css) — estilos, composición adaptable y conexiones del ciclo; sin operaciones públicas.
+    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) — contenido, destinatarios y principios verificados; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — contenido equivalente verificado; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — adaptación visual verificada; sin operaciones públicas.
+  - [UC-003](iteration-1/portada-bilingue.plan.md#uc-003)
+    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) — secciones próximas y acceso restringido; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — secciones próximas y acceso restringido; sin operaciones públicas.
+    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
+
+- [REQ-007](../project-definition.md#req-007)
+  - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
+    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) — contenido y metadatos en inglés; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — contenido y metadatos en español; sin operaciones públicas.
+    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
+      - [docs/assets/site.css](../../docs/assets/site.css) — composición y conexiones del ciclo adaptadas a ambas lenguas; sin operaciones públicas.
+    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) — idioma, metadatos y equivalencia comprobados; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — idioma, metadatos y equivalencia comprobados; sin operaciones públicas.
+  - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
+    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — selector y menú nativo; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — selector visible y navegación adaptable; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de click que conserva el fragmento; no exporta funciones públicas.
+    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — navegación e idioma comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — foco, contraste y presentación en once anchuras comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma con fragmento comprobado; no exporta funciones públicas.
+
+- [REQ-008](../project-definition.md#req-008)
+  - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
+    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — navegación de escritorio y móvil; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — disposición adaptable de la navegación; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno del selector; no exporta funciones públicas.
+    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — recorridos y destinos comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — anchuras y foco comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — interacción del idioma comprobada; no exporta funciones públicas.
+  - [UC-003](iteration-1/portada-bilingue.plan.md#uc-003)
+    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) — destinos existentes, secciones próximas y repositorio; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — destinos existentes, secciones próximas y repositorio; sin operaciones públicas.
+    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) — recursos y enlaces comprobados; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html) — recursos y enlaces comprobados; sin operaciones públicas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) — recurso gráfico de marca utilizado.
+      - [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recurso gráfico de marca utilizado.

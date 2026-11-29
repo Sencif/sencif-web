@@ -1,0 +1,183 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Sencif — Desarrollo de software dirigido por intenciones</title>
+  <meta name="description" content="Sencif es un framework ligero para el desarrollo de software con agentes de IA, dirigido por personas, iterativo y trazable.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/es/">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/">
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Inicio de Sencif">
+        <img src="../assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#about">¿Qué es Sencif?</a>
+        <span class="nav-pending"><span>Cómo funciona</span><small>Próximamente</small></span>
+        <span class="nav-pending"><span>Estructura</span><small>Próximamente</small></span>
+        <span class="nav-pending"><span>Skills</span><small>Próximamente</small></span>
+        <span class="nav-pending"><span>Ejemplos</span><small>Próximamente</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Privado</span></a>
+      </nav>
+
+      <nav class="language-switcher desktop-language" aria-label="Idioma">
+        <span lang="es" aria-current="page">ES</span>
+        <a href="../" lang="en" hreflang="en" data-language-link>EN</a>
+      </nav>
+
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Abrir menú de navegación</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Navegación móvil">
+            <a href="#about">¿Qué es Sencif?</a>
+            <span class="nav-pending"><span>Cómo funciona</span><small>Próximamente</small></span>
+            <span class="nav-pending"><span>Estructura</span><small>Próximamente</small></span>
+            <span class="nav-pending"><span>Skills</span><small>Próximamente</small></span>
+            <span class="nav-pending"><span>Ejemplos</span><small>Próximamente</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Privado</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-content">
+        <p class="eyebrow">Sencillez por diseño</p>
+        <h1 id="hero-title">De la intención a la implementación.</h1>
+        <p class="hero-lede">Un framework ligero para desarrollar software con agentes de IA. Dirigido por personas. Iterativo. Trazable. Independiente de la tecnología.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Conoce Sencif</a>
+          <a class="button button-secondary" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">Repositorio en GitHub</a>
+        </div>
+        <p class="repository-status" id="repository-status"><strong>Repositorio privado.</strong> El acceso está restringido por ahora.</p>
+
+        <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+          <h2 class="sr-only" id="workflow-title">Resumen del ciclo de Sencif</h2>
+          <aside class="guidance-card">
+            <svg class="guidance-icon" viewBox="0 0 40 48" aria-hidden="true" focusable="false">
+              <path d="M8 2h16l10 10v32H8zM24 2v11h10M14 23h14M14 30h14M14 37h9" />
+            </svg>
+            <div>
+              <p class="guidance-label">Directrices globales del proyecto</p>
+              <h3>project-definition.md</h3>
+              <p>Guía todas las intenciones y las iteraciones.</p>
+            </div>
+          </aside>
+
+          <ol class="workflow-steps" aria-label="Fases del trabajo">
+            <li><span class="step-number" aria-hidden="true">01</span><strong>Intención</strong><span class="flow-arrow flow-arrow-wide" aria-hidden="true">→</span><span class="flow-arrow flow-arrow-tall" aria-hidden="true">↓</span></li>
+            <li><span class="step-number" aria-hidden="true">02</span><strong>Plan</strong><span class="flow-arrow flow-arrow-wide" aria-hidden="true">→</span><span class="flow-arrow flow-arrow-tall" aria-hidden="true">↓</span></li>
+            <li><span class="step-number" aria-hidden="true">03</span><strong>Implementación</strong><span class="flow-arrow flow-arrow-wide" aria-hidden="true">→</span><span class="flow-arrow flow-arrow-tall" aria-hidden="true">↓</span></li>
+            <li><span class="step-number" aria-hidden="true">04</span><strong>Validación</strong><span class="workflow-loop" aria-hidden="true"></span></li>
+          </ol>
+
+          <div class="workflow-return">
+            <span class="return-symbol" aria-hidden="true">↶</span>
+            <p><strong>La validación orienta la siguiente intención.</strong><span>Cada incremento aclara el punto de partida del siguiente ciclo.</span></p>
+          </div>
+        </section>
+
+        <section class="hero-principles" aria-labelledby="hero-principles-title">
+          <h2 class="sr-only" id="hero-principles-title">Tres principios de Sencif</h2>
+          <article class="hero-principle">
+            <span class="principle-mark" aria-hidden="true">01</span>
+            <div><h3>Basado en documentos</h3><p>Las directrices del proyecto guían cada intención.</p></div>
+          </article>
+          <article class="hero-principle">
+            <span class="principle-mark" aria-hidden="true">02</span>
+            <div><h3>Iterativo</h3><p>Desarrolla un incremento útil cada vez.</p></div>
+          </article>
+          <article class="hero-principle">
+            <span class="principle-mark" aria-hidden="true">03</span>
+            <div><h3>Trazable</h3><p>Conecta requisitos, validación y código.</p></div>
+          </article>
+        </section>
+      </div>
+    </section>
+
+    <section class="content-section about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <div>
+          <p class="section-kicker">Un framework para desarrollar con criterio</p>
+          <h2 id="about-title">¿Qué es Sencif?</h2>
+          <p class="about-copy">Sencif es un framework ligero para el desarrollo de software con agentes de IA, dirigido por intenciones. Ayuda a convertir un objetivo claro en incrementos pequeños y revisables, y mantiene conectados los requisitos, la implementación y la validación mediante documentos versionados del proyecto.</p>
+        </div>
+        <aside class="audience-card">
+          <p class="card-label">Para equipos</p>
+          <h3>Las personas dirigen. Los agentes ayudan.</h3>
+          <p>Para desarrolladores y equipos de ingeniería que quieren un trabajo asistido por IA comprensible, dirigido y trazable.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section principles-section" id="principles" aria-labelledby="principles-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-kicker">Nuestra forma de trabajar</p>
+          <h2 id="principles-title">Sencillo por diseño. Humano por decisión.</h2>
+        </div>
+        <div class="principle-grid">
+          <article class="principle-card">
+            <span class="principle-symbol" aria-hidden="true">S</span>
+            <div><h3>Sencillez</h3><p>Mantén el proceso claro, ligero y enfocado en el resultado deseado.</p></div>
+          </article>
+          <article class="principle-card">
+            <span class="principle-symbol" aria-hidden="true">H</span>
+            <div><h3>Dirección humana</h3><p>Las personas definen el objetivo, marcan los límites y guían el trabajo.</p></div>
+          </article>
+          <article class="principle-card">
+            <span class="principle-symbol" aria-hidden="true">V</span>
+            <div><h3>Validación</h3><p>Comprueba cada incremento en sus escenarios reales y registra la evidencia.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section coming-section" id="more" aria-labelledby="more-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-kicker">Más por descubrir</p>
+          <h2 id="more-title">Un primer paso hacia Sencif</h2>
+          <p>Las guías detalladas y los ejemplos estarán disponibles a medida que crezca el sitio.</p>
+        </div>
+        <div class="upcoming-grid">
+          <article class="upcoming-card"><h3>Cómo funciona</h3><span class="coming-badge">Próximamente</span></article>
+          <article class="upcoming-card"><h3>Estructura documental</h3><span class="coming-badge">Próximamente</span></article>
+          <article class="upcoming-card"><h3>Skills de apoyo</h3><span class="coming-badge">Próximamente</span></article>
+          <article class="upcoming-card"><h3>Ejemplos prácticos</h3><span class="coming-badge">Próximamente</span></article>
+          <article class="upcoming-card"><h3>Instalación y primeros pasos</h3><span class="coming-badge">Próximamente</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="#top">Sencif</a>
+      <p>Sencillez · Iteración · Trazabilidad</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Repositorio oficial</a>
+      <span id="footer-repository-status" class="sr-only">Repositorio privado; el acceso está restringido.</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+

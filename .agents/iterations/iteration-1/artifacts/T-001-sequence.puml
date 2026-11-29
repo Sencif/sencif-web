@@ -1,0 +1,26 @@
+﻿@startuml
+title T-001 — Visita y cambio entre portadas
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Portada inglesa\n[docs/index.html]" as EN [[../../../../docs/index.html]]
+participant "Portada española\n[docs/es/index.html]" as ES [[../../../../docs/es/index.html]]
+
+Visitor -> Browser : abre la portada inglesa
+Browser -> Host : GET /docs/
+Host -> EN : lee docs/index.html
+EN --> Host : documento HTML con lang=en
+Host --> Browser : 200 HTML inglés
+Browser -> Browser : muestra contenido semántico y enlaces
+
+Visitor -> Browser : elige ES
+Browser -> Host : GET /docs/es/
+Host -> ES : lee docs/es/index.html
+ES --> Host : documento HTML con lang=es
+Host --> Browser : 200 HTML español
+Browser -> Browser : muestra la portada equivalente
+@enduml
+

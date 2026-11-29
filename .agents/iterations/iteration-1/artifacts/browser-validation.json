@@ -1,0 +1,297 @@
+{
+  "date": "2026-11-29",
+  "browser": "158.0.4370.45",
+  "base": "http://127.0.0.1:3572/docs/",
+  "pages": [
+    {
+      "language": "en",
+      "lang": "en",
+      "doctype": "html",
+      "title": "Sencif — Intention-driven software development",
+      "description": "Sencif is a lightweight framework for human-directed, iterative and traceable software development with AI agents.",
+      "alternatives": [
+        "en",
+        "es",
+        "x-default"
+      ],
+      "ids": [
+        "mobile-panel",
+        "main",
+        "top",
+        "hero-title",
+        "repository-status",
+        "workflow",
+        "workflow-title",
+        "hero-principles-title",
+        "about",
+        "about-title",
+        "principles",
+        "principles-title",
+        "more",
+        "more-title",
+        "footer-repository-status"
+      ],
+      "brokenFragments": [],
+      "pending": 5,
+      "pendingLinks": 0,
+      "phases": 4,
+      "guidanceOutsidePhases": true,
+      "logoLoaded": true,
+      "assets": 4,
+      "repoLinks": [
+        {
+          "description": "Private repository. Access is currently restricted."
+        },
+        {
+          "description": "Private repository. Access is currently restricted."
+        },
+        {
+          "description": "Private repository. Access is currently restricted."
+        },
+        {
+          "description": "Private repository; access is restricted."
+        }
+      ],
+      "activeLanguage": "EN"
+    },
+    {
+      "language": "es",
+      "lang": "es",
+      "doctype": "html",
+      "title": "Sencif — Desarrollo de software dirigido por intenciones",
+      "description": "Sencif es un framework ligero para el desarrollo de software con agentes de IA, dirigido por personas, iterativo y trazable.",
+      "alternatives": [
+        "en",
+        "es",
+        "x-default"
+      ],
+      "ids": [
+        "mobile-panel",
+        "main",
+        "top",
+        "hero-title",
+        "repository-status",
+        "workflow",
+        "workflow-title",
+        "hero-principles-title",
+        "about",
+        "about-title",
+        "principles",
+        "principles-title",
+        "more",
+        "more-title",
+        "footer-repository-status"
+      ],
+      "brokenFragments": [],
+      "pending": 5,
+      "pendingLinks": 0,
+      "phases": 4,
+      "guidanceOutsidePhases": true,
+      "logoLoaded": true,
+      "assets": 4,
+      "repoLinks": [
+        {
+          "description": "Repositorio privado. El acceso está restringido por ahora."
+        },
+        {
+          "description": "Repositorio privado. El acceso está restringido por ahora."
+        },
+        {
+          "description": "Repositorio privado. El acceso está restringido por ahora."
+        },
+        {
+          "description": "Repositorio privado; el acceso está restringido."
+        }
+      ],
+      "activeLanguage": "ES"
+    }
+  ],
+  "layouts": [
+    {
+      "language": "en",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 640,
+      "scrollWidth": 640,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 720,
+      "scrollWidth": 720,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 940,
+      "scrollWidth": 940,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 941,
+      "scrollWidth": 941,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 1120,
+      "scrollWidth": 1120,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 1121,
+      "scrollWidth": 1121,
+      "overflowingLabels": []
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 640,
+      "scrollWidth": 640,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 720,
+      "scrollWidth": 720,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 940,
+      "scrollWidth": 940,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 941,
+      "scrollWidth": 941,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 1120,
+      "scrollWidth": 1120,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 1121,
+      "scrollWidth": 1121,
+      "overflowingLabels": []
+    },
+    {
+      "language": "es",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflowingLabels": []
+    }
+  ],
+  "interactions": [
+    {
+      "language": "en",
+      "size": "desktop",
+      "languageSwitch": "passed",
+      "hash": "#principles"
+    },
+    {
+      "language": "en",
+      "size": "mobile",
+      "languageSwitch": "passed",
+      "hash": "#principles"
+    },
+    {
+      "language": "en",
+      "keyboardSkipAndMenu": "passed"
+    },
+    {
+      "language": "es",
+      "size": "desktop",
+      "languageSwitch": "passed",
+      "hash": "#principles"
+    },
+    {
+      "language": "es",
+      "size": "mobile",
+      "languageSwitch": "passed",
+      "hash": "#principles"
+    },
+    {
+      "language": "es",
+      "keyboardSkipAndMenu": "passed"
+    },
+    {
+      "language": "en",
+      "withoutJavaScript": "passed"
+    },
+    {
+      "language": "es",
+      "withoutJavaScript": "passed"
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "rootPaths": [
+    {
+      "language": "en",
+      "resourcesAndLanguageSwitch": "passed"
+    },
+    {
+      "language": "es",
+      "resourcesAndLanguageSwitch": "passed"
+    }
+  ]
+}
