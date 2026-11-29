@@ -28,8 +28,9 @@ Paths in this document are relative to the directory containing this `index.md`,
    - If `first-work-plan=true`:
      - If the plan does not exist, create it, save it and stop, even if `approved-plan=true`.
      - If it exists and `approved-plan=false`, check its consistency with the intention, update it if necessary, save it and stop for the user to review and approve it.
-     - If it exists and `approved-plan=true`, check that it covers the intention and continue without modifying its content, except to normalize Markdown links and anchors. If functional changes are needed, stop and indicate that the user must set `approved-plan=false` to review and approve it again.
+     - If it exists and `approved-plan=true`, check that it covers the intention and continue without modifying its content, except to normalize Markdown links and anchors or update the participation metadata described below. If functional changes are needed, stop and indicate that the user must set `approved-plan=false` to review and approve it again.
    - When creating or updating the plan, identify the use cases and the requirements each covers, assign `UC-XXX` and `T-XXX` identifiers to use cases and tasks, and consider reusable code. Preserve existing identifiers.
+   - Record actual planning or plan review contributions in an `AI Agent Participation` section at the end of the plan, following the identification and preservation rules in step 7. Save this metadata before stopping at this step so another agent can recover it later. Participation metadata does not change the plan's functional content or approval status.
    - If you stop at this step, do not create or modify tasks, code or validations. Do not change `approved-plan`: its value is set by the user.
 
 5. Create or update `./iterations/<iteration-name>/<intention-name>.tasks.md` with the tasks from the plan:
@@ -47,6 +48,10 @@ Paths in this document are relative to the directory containing this `index.md`,
 6. Run the necessary tests and validations, including regression tests. Check that the implemented mechanisms are actually active in the execution scenarios required by the intention; their mere presence in code or configuration does not demonstrate that they work.
 
 7. Generate or update `./iterations/<iteration-name>/<intention-name>.validation.md`, relating each success criterion to its checks and results. Explicitly identify failed or unexecuted tests; do not declare them passed.
+   - Maintain an **AI Agent Participation** section at the end of the validation document, in the project documentation language. Use a Markdown table with the columns Agent, Provider, Model, Activities and Date (YYYY-MM-DD). Include only activities actually performed in the selected iteration; optionally record the reasoning level when reliably known.
+   - Consolidate the participation recorded in the plan with existing entries in the validation document and the current agent's contributions. Preserve previous entries; merge activities for the same reliably identified agent, provider, model and date, and avoid duplicate entries without conflating unidentified agents.
+   - Record only identification and date information reliably available from the execution environment, the user's explicit information or existing participation records. Mark unavailable fields as unknown; do not infer identities from the code, the framework language or the agent's apparent behavior. This record is informational, not independent proof of identity, and missing identification data must not prevent iteration completion.
+   - If execution stops after the planning step but before this report is generated, save actual participation and the partial validation status in the validation document when possible. Do not record unexecuted checks as passed. Before finishing the iteration, update participation with any further activities actually performed, including the code map update in step 8. Do not modify previous iterations solely to add participation records.
 
 8. Update `./iterations/code-map.md`:
    - The map must be organized as a **Markdown tree of nested lists: requirement (`REQ-XXX`) → use case (`UC-XXX`) → task (`T-XXX`) → associated code**. Do not create groupings by feature or subsystem. If the map has another format, convert it without losing current traceability.
