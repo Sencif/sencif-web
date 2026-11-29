@@ -1,0 +1,44 @@
+@startuml
+actor Reviewer
+participant "Local static HTTP server" as Server
+participant Browser
+participant "English skills guide" as English [[../../../../docs/skills.html]]
+participant "Spanish skills guide" as Spanish [[../../../../docs/es/skills.html]]
+participant "Shared stylesheet" as Styles [[../../../../docs/assets/site.css]]
+participant "Playwright CLI 0.1.25" as CLI
+participant "PlantUML 1.2024.3" as PlantUML
+participant "T-001 component source" as T1C [[T-001-components.puml]]
+participant "T-001 sequence source" as T1S [[T-001-sequence.puml]]
+participant "T-002 component source" as T2C [[T-002-components.puml]]
+participant "T-002 sequence source" as T2S [[T-002-sequence.puml]]
+participant "T-003 component source" as T3C [[T-003-components.puml]]
+participant "T-003 sequence source" as T3S [[T-003-sequence.puml]]
+participant "Generated SVG files" as SVG
+
+Reviewer -> Server : Serve docs over loopback HTTP
+Reviewer -> CLI : Open English guide in browser session
+CLI -> Browser : Navigate to /skills.html
+Browser -> English : GET /skills.html
+English --> Browser : HTML response
+Browser -> Styles : Request stylesheet
+Styles --> Browser : CSS response
+Browser --> CLI : Rendered English page and accessibility snapshot
+
+Reviewer -> CLI : Check labels, links, keyboard and mobile viewport
+CLI -> Browser : Resize, navigate and inspect page state
+Browser -> Spanish : GET /es/skills.html
+Spanish --> Browser : Spanish HTML response
+Browser --> CLI : Rendered Spanish page and accessibility snapshot
+CLI --> Reviewer : Observed browser results
+
+Reviewer -> PlantUML : Generate SVG from task sources
+PlantUML -> T1C : Read
+PlantUML -> T1S : Read
+PlantUML -> T2C : Read
+PlantUML -> T2S : Read
+PlantUML -> T3C : Read
+PlantUML -> T3S : Read
+PlantUML -> SVG : Write six SVG representations with relative links
+Reviewer -> SVG : Check XML root, diagram labels and relative href values
+SVG --> Reviewer : Valid SVG outputs or detected errors
+@enduml

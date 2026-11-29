@@ -1,0 +1,32 @@
+@startuml
+actor Visitor
+participant Browser
+participant "English home page" as Home [[../../../../docs/index.html]]
+participant "English skills guide" as SkillsEN [[../../../../docs/skills.html]]
+participant "Language-switcher click listener" as Switcher [[../../../../docs/assets/language-switcher.js]]
+participant "Spanish skills guide" as SkillsES [[../../../../docs/es/skills.html]]
+
+Visitor -> Browser : Open the English home page
+Browser -> Home : GET /
+Home --> Browser : HTML with Skills navigation and guide-card links
+Visitor -> Browser : Activate Skills link
+Browser -> SkillsEN : GET /skills.html
+SkillsEN --> Browser : English guide HTML
+Browser --> Visitor : Render English guide
+
+Visitor -> Browser : Activate ES language link
+Browser -> Switcher : Dispatch click event
+alt Current page has a fragment
+  note over Switcher
+    The private click listener reads window.location.hash
+    and adds it to the destination URL.
+  end note
+else No fragment
+  note over Switcher
+    The private click listener leaves the href unchanged.
+  end note
+end
+Browser -> SkillsES : GET /es/skills.html
+SkillsES --> Browser : Spanish guide HTML
+Browser --> Visitor : Render Spanish guide
+@enduml

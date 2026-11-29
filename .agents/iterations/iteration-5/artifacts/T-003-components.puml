@@ -1,0 +1,82 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Published site under review" {
+  component "English skills guide" as English [[../../../../docs/skills.html]]
+  component "Guía de skills en español" as Spanish [[../../../../docs/es/skills.html]]
+  component "Shared stylesheet" as Styles [[../../../../docs/assets/site.css]]
+  component "Language-switcher script" as Switcher [[../../../../docs/assets/language-switcher.js]]
+}
+
+package "Reference skill sources" {
+  component "project-definition skill" as Definition [[../../../skills/project-definition/SKILL.md]]
+  component "environment skill" as Environment [[../../../skills/environment/SKILL.md]]
+  component "intention skill" as Intention [[../../../skills/intention/SKILL.md]]
+  component "documentation skill" as Documentation [[../../../skills/documentation/SKILL.md]]
+  component "trace skill" as Trace [[../../../skills/trace/SKILL.md]]
+}
+
+component "Playwright CLI 0.1.25 and Chromium" as BrowserCheck
+component "PlantUML 1.2024.3" as DiagramCheck
+artifact "T-001 components source" as T1Components [[T-001-components.puml]]
+artifact "T-001 sequence source" as T1Sequence [[T-001-sequence.puml]]
+artifact "T-002 components source" as T2Components [[T-002-components.puml]]
+artifact "T-002 sequence source" as T2Sequence [[T-002-sequence.puml]]
+artifact "T-003 components source" as T3Components [[T-003-components.puml]]
+artifact "T-003 sequence source" as T3Sequence [[T-003-sequence.puml]]
+artifact "T-001 components SVG" as T1ComponentsSvg [[T-001-components.svg]]
+artifact "T-001 sequence SVG" as T1SequenceSvg [[T-001-sequence.svg]]
+artifact "T-002 components SVG" as T2ComponentsSvg [[T-002-components.svg]]
+artifact "T-002 sequence SVG" as T2SequenceSvg [[T-002-sequence.svg]]
+artifact "T-003 components SVG" as T3ComponentsSvg [[T-003-components.svg]]
+artifact "T-003 sequence SVG" as T3SequenceSvg [[T-003-sequence.svg]]
+
+English ..> Styles : stylesheet dependency
+Spanish ..> Styles : stylesheet dependency
+English ..> Switcher : script dependency
+Spanish ..> Switcher : script dependency
+English ..> Spanish : alternate-language href
+Spanish ..> English : alternate-language href
+
+English ..> Definition : content compared with source
+English ..> Environment : content compared with source
+English ..> Intention : content compared with source
+English ..> Documentation : content compared with source
+English ..> Trace : content compared with source
+Spanish ..> English : semantic parity review
+BrowserCheck ..> English : browser navigation and layout check
+BrowserCheck ..> Spanish : browser navigation and layout check
+DiagramCheck ..> T1Components : reads to generate SVG
+DiagramCheck ..> T1Sequence : reads to generate SVG
+DiagramCheck ..> T2Components : reads to generate SVG
+DiagramCheck ..> T2Sequence : reads to generate SVG
+DiagramCheck ..> T3Components : reads to generate SVG
+DiagramCheck ..> T3Sequence : reads to generate SVG
+DiagramCheck ..> T1ComponentsSvg : writes SVG with relative links
+DiagramCheck ..> T1SequenceSvg : writes SVG with relative links
+DiagramCheck ..> T2ComponentsSvg : writes SVG with relative links
+DiagramCheck ..> T2SequenceSvg : writes SVG with relative links
+DiagramCheck ..> T3ComponentsSvg : writes SVG with relative links
+DiagramCheck ..> T3SequenceSvg : writes SVG with relative links
+
+note bottom of BrowserCheck
+  Browser and HTTP server are validation tools,
+  not runtime dependencies of the published site.
+end note
+note bottom of English
+  Content sections: skills, invocation,
+  documentation-vs-trace and reference-version.
+  Static page; no public operations.
+end note
+note bottom of Styles
+  Responsive .skills-grid and .skill-card selectors.
+  Public operations: none.
+end note
+note bottom of Switcher
+  Internal click listener reads location.hash
+  and updates the selected language href.
+  No public operations are exported.
+end note
+@enduml

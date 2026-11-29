@@ -903,6 +903,50 @@ summary:focus-visible {
   font-size: 1.06rem;
 }
 
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skill-card {
+  min-width: 0;
+  padding: clamp(1.2rem, 2.5vw, 1.7rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--cyan);
+  border-radius: var(--card-radius);
+  box-shadow: 0 14px 36px rgba(23, 59, 103, 0.055);
+}
+
+.skill-card h3 {
+  margin: 0.15rem 0 0;
+  color: var(--ink);
+  font-size: 1.22rem;
+  line-height: 1.3;
+}
+
+.skill-card h3 code {
+  overflow-wrap: anywhere;
+}
+
+.skill-card p:last-child {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+}
+
+@media (max-width: 940px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .guide-reference-grid,
 .mode-grid,
 .responsibility-grid {
@@ -946,6 +990,7 @@ summary:focus-visible {
 .guide-reference-card code,
 .mode-card code,
 .config-example code,
+.skill-card code,
 .responsibility-card code,
 .workflow-diagram code {
   overflow-wrap: anywhere;

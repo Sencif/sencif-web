@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Public guide pages" {
+  component "English skills guide" as English [[../../../../docs/skills.html]]
+  component "Guía de skills en español" as Spanish [[../../../../docs/es/skills.html]]
+}
+
+component "Shared site stylesheet" as Styles [[../../../../docs/assets/site.css]]
+component "Language-switcher script" as Switcher [[../../../../docs/assets/language-switcher.js]]
+
+English ..> Styles : external stylesheet dependency
+Spanish ..> Styles : external stylesheet dependency
+English ..> Switcher : deferred script dependency
+Spanish ..> Switcher : deferred script dependency
+English ..> Spanish : alternate-language href
+Spanish ..> English : alternate-language href
+
+note bottom of English
+  Sections exposed: #skills, #invocation,
+  #documentation-vs-trace, #reference-version.
+  Public operations: none.
+end note
+note bottom of Spanish
+  Sections exposed: #skills, #invocation,
+  #documentation-vs-trace, #reference-version.
+  Public operations: none.
+end note
+note right of Styles
+  Responsive grid selectors:
+  .skills-grid and .skill-card.
+  Public operations: none.
+end note
+note bottom of Switcher
+  An internal click listener preserves the current fragment.
+  No public operations are exported.
+end note
+@enduml

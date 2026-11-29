@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Supporting skills for Sencif | Sencif</title>
+  <meta name="description" content="Learn when to use Sencif's five optional supporting skills and how their capabilities differ.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/skills.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/skills.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/skills.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/skills.html">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Sencif home">
+        <img src="assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#about">What is Sencif</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="structure.html">Structure</a>
+        <a href="skills.html" aria-current="page">Skills</a>
+        <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+      </nav>
+      <nav class="language-switcher desktop-language" aria-label="Language">
+        <span lang="en" aria-current="page">EN</span>
+        <a href="es/skills.html" lang="es" hreflang="es" data-language-link>ES</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Mobile navigation">
+            <a href="index.html#about">What is Sencif</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="structure.html">Structure</a>
+            <a href="skills.html" aria-current="page">Skills</a>
+            <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">Private repository; access is currently restricted.</span>
+
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title">
+      <div class="shell guide-hero-content">
+        <p class="guide-eyebrow">A field guide to REQ-005</p>
+        <h1 id="guide-title">Supporting skills for focused work</h1>
+        <p class="guide-lede">Five optional guides support specific activities in a Sencif project. Their value depends on the task and on what your AI agent can use.</p>
+        <div class="guide-hero-actions">
+          <a class="button button-primary" href="#skills">Explore the skills</a>
+          <a class="button button-secondary" href="#invocation">How to use them</a>
+        </div>
+        <p class="guide-reference">This guide describes the five skill directories included in this project's reference copy. It is not a Sencif release and does not promise that a particular agent supports skills.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="skills" aria-labelledby="skills-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Choose by activity</p>
+          <h2 id="skills-heading">Five skills, five kinds of support</h2>
+          <p>Use a skill when its guidance fits the work in front of you. The project can still be worked on without invoking a skill.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <p class="card-label">Project direction</p>
+            <h3><code>project-definition</code></h3>
+            <p>Use it to create, consult, complete or modify the global project definition. It helps shape agreed purpose, requirements and constraints while preserving the document's structure.</p>
+          </article>
+          <article class="skill-card">
+            <p class="card-label">Development setup</p>
+            <h3><code>environment</code></h3>
+            <p>Use it to identify the development context and check the tools relevant to the project. It verifies capabilities such as PlantUML SVG output and browser automation when the project requires them.</p>
+          </article>
+          <article class="skill-card">
+            <p class="card-label">Intended outcomes</p>
+            <h3><code>intention</code></h3>
+            <p>Use it to recommend a next intention from documented progress, or to create, consult, complete or modify an intention. It helps state the outcome, context, success criteria, validation and boundaries.</p>
+          </article>
+          <article class="skill-card">
+            <p class="card-label">Requirements reporting</p>
+            <h3><code>documentation</code></h3>
+            <p>Use it when you need an export of the requirements catalog and traceability matrix in Markdown, CSV and PDF. It reports what project records contain; it does not run the project's tests.</p>
+          </article>
+          <article class="skill-card">
+            <p class="card-label">Project knowledge</p>
+            <h3><code>trace</code></h3>
+            <p>Use it to ask how intentions, requirements, use cases, tasks, code, tests and validation relate. It answers from recorded project knowledge in read-only mode and does not change project files.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="invocation" aria-labelledby="invocation-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Your agent sets the mechanism</p>
+          <h2 id="invocation-heading">Skills are optional and agent-dependent</h2>
+          <p>Not every agent supports skills, and agents may expose them in different ways.</p>
+        </div>
+        <aside class="guide-callout skill-invocation">
+          <strong>Check the instructions for your agent</strong>
+          <p>If your agent offers a skill mechanism, consult its own documentation for the accepted skill names and invocation syntax. The names shown on this page identify bundled guidance; they are not terminal commands that become available automatically.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section" id="documentation-vs-trace" aria-labelledby="difference-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Two different outputs</p>
+          <h2 id="difference-heading">Export a report or ask a trace question</h2>
+          <p>Both skills use project records, but they serve different purposes.</p>
+        </div>
+        <div class="responsibility-grid skill-difference-grid">
+          <article class="responsibility-card">
+            <p class="card-label">Documentation export</p>
+            <h3><code>documentation</code></h3>
+            <p>Produces files that summarize requirements and their recorded traceability. The report reflects the available evidence; it does not independently verify implementation or run tests.</p>
+          </article>
+          <article class="responsibility-card">
+            <p class="card-label">Read-only query</p>
+            <h3><code>trace</code></h3>
+            <p>Answers a question about how project records connect. It does not export the requirements matrix or modify the records it consults.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="reference-version" aria-labelledby="version-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Know what is included</p>
+          <h2 id="version-heading">Current skills and future capabilities</h2>
+          <p>The reference copy described here includes the five skills on this page. The sources consulted do not specify additional future skills or capabilities, so this guide makes no predictions about them. Check the documentation supplied with a different Sencif version for its contents.</p>
+        </div>
+        <p class="guide-normative-note">This page is an explanatory guide. The project's own instructions and the documentation shipped with each Sencif version define its actual procedures.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Simplicity · Iteration · Traceability</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
+      <span id="footer-repository-status" class="sr-only">Private repository; access is restricted.</span>
+    </div>
+  </footer>
+</body>
+</html>

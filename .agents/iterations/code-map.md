@@ -83,6 +83,34 @@
       - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — navegación, rutas de idioma y teclado comprobados; sin operaciones públicas.
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de idioma; no exporta operaciones públicas.
 
+- [REQ-005](../project-definition.md#req-005)
+  - [UC-001](iteration-5/skills-de-apoyo-sencif.plan.md#uc-001)
+    - [T-001](iteration-5/skills-de-apoyo-sencif.tasks.md#t-001)
+      - Guía bilingüe: [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — propósito, uso, límites y capacidades de las cinco skills; páginas estáticas, sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — cuadrícula y tarjetas adaptables; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno que conserva el fragmento; no exporta operaciones públicas.
+    - [T-002](iteration-5/skills-de-apoyo-sencif.tasks.md#t-002)
+      - Entradas de portada: [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — navegación y tarjeta a la guía; sin operaciones públicas.
+      - Guías enlazadas: [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — enlaces de navegación; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — estilos existentes de navegación y menú móvil; sin operaciones públicas.
+    - [T-003](iteration-5/skills-de-apoyo-sencif.tasks.md#t-003)
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — páginas revisadas; sin operaciones públicas.
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — rutas de navegación comprobadas; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — adaptación comprobada; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno comprobado; no exporta operaciones públicas.
+  - [UC-002](iteration-5/skills-de-apoyo-sencif.plan.md#uc-002)
+    - [T-001](iteration-5/skills-de-apoyo-sencif.tasks.md#t-001)
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — comparación entre exportación y consulta; sin operaciones públicas.
+    - [T-003](iteration-5/skills-de-apoyo-sencif.tasks.md#t-003)
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — comprobación del contraste documental; sin operaciones públicas.
+  - [UC-003](iteration-5/skills-de-apoyo-sencif.plan.md#uc-003)
+    - [T-002](iteration-5/skills-de-apoyo-sencif.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — navegación de escritorio y móvil; sin operaciones públicas.
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — destinos equivalentes; sin operaciones públicas.
+    - [T-003](iteration-5/skills-de-apoyo-sencif.tasks.md#t-003)
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — rutas alternas y fragmentos comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de cambio de idioma y fragmento; no exporta operaciones públicas.
+
 - [REQ-007](../project-definition.md#req-007)
   - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
     - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)

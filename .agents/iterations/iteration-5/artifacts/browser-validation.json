@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "tooling": {
+    "playwrightCli": "0.1.25",
+    "browser": "Headless Chromium 158.0.0.0",
+    "staticServer": "http-server 14.1.1"
+  },
+  "navigation": [
+    {
+      "scenario": "English desktop primary navigation",
+      "route": "/index.html -> /skills.html",
+      "result": "passed"
+    },
+    {
+      "scenario": "English home guide card",
+      "route": "/index.html -> /skills.html",
+      "result": "passed"
+    },
+    {
+      "scenario": "Spanish home guide card",
+      "route": "/es/index.html -> /es/skills.html",
+      "result": "passed"
+    },
+    {
+      "scenario": "Spanish mobile navigation by keyboard",
+      "viewport": "390x844",
+      "interaction": "Tab reached the skip link and mobile menu; Enter opened the menu; Skills de apoyo opened the Spanish guide",
+      "result": "passed"
+    },
+    {
+      "scenario": "Bidirectional language selector preserves section",
+      "routes": [
+        "/skills.html#documentation-vs-trace -> /es/skills.html#documentation-vs-trace",
+        "/es/skills.html#invocation -> /skills.html#invocation"
+      ],
+      "result": "passed"
+    }
+  ],
+  "responsiveWidths": {
+    "english": [320, 360, 390, 768, 1024, 1440],
+    "spanish": [320, 360, 390, 768, 1024, 1440],
+    "horizontalOverflow": false
+  },
+  "projectPrefix": {
+    "basePath": "/sencif-web/",
+    "englishGuide": 200,
+    "spanishGuideAfterLanguageSwitch": 200,
+    "stylesheet": 200,
+    "languageSwitcherScript": 200,
+    "logo": 200,
+    "fragmentPreserved": true
+  },
+  "console": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "localReferences": {
+    "htmlPagesChecked": 8,
+    "fileAndFragmentReferencesChecked": 198,
+    "brokenReferences": 0,
+    "duplicateIds": 0
+  },
+  "unexecuted": [
+    "No dedicated unit or application test runner was present in the repository."
+  ]
+}

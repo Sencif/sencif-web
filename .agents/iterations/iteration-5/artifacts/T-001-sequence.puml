@@ -1,0 +1,33 @@
+@startuml
+actor Visitor
+participant Browser
+participant "English skills guide" as English [[../../../../docs/skills.html]]
+participant "Shared site stylesheet" as Styles [[../../../../docs/assets/site.css]]
+participant "Language-switcher script" as Switcher [[../../../../docs/assets/language-switcher.js]]
+participant "Spanish skills guide" as Spanish [[../../../../docs/es/skills.html]]
+
+Visitor -> Browser : Open English skills guide
+Browser -> English : GET /skills.html
+English --> Browser : HTML sections and alternate-language link
+Browser -> Styles : Request shared stylesheet
+Styles --> Browser : CSS rules
+Browser -> Switcher : Load deferred script
+Switcher --> Browser : Register internal click listener
+Browser --> Visitor : Render English page
+
+Visitor -> Browser : Activate ES language link
+Browser -> Switcher : Dispatch click event
+alt Current page has a fragment
+  note over Switcher
+    The private click listener reads the current hash
+    and adds it to the destination URL.
+  end note
+else No fragment
+  note over Switcher
+    The private click listener leaves the href unchanged.
+  end note
+end
+Browser -> Spanish : GET /es/skills.html
+Spanish --> Browser : Spanish HTML sections and alternate-language link
+Browser --> Visitor : Render Spanish page
+@enduml
