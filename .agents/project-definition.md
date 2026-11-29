@@ -34,6 +34,7 @@ Representar `project-definition.md` como documento normativo transversal que ori
 
 Mostrar los dos modos de ejecución: con revisión y aprobación previa del plan (`first-work-plan=true`) y ejecución continua (`first-work-plan=false`). Explicar el papel de `approved-plan`, que controla el usuario en el modo de aprobación previa, sin presentar la aprobación como obligatoria en ambos modos. Utilizar diagramas y ejemplos documentales para explicar el proceso y distinguir el trabajo del agente de las decisiones del usuario.
 
+<a id="req-003"></a>
 ### REQ-003 — Descarga, instalación y primeros pasos
 
 Facilitar el acceso al repositorio oficial de Sencif y, cuando estén publicados, a sus paquetes de distribución en GitHub Releases. Las direcciones oficiales y la secuencia de publicación se establecen en el apartado 8.
@@ -49,6 +50,7 @@ Explicar la finalidad de `AGENTS.md`, `.agents`, la definición del proyecto, el
 
 Mostrar ejemplos representativos de los documentos y sus relaciones, incluyendo `*.plan.md`, `*.tasks.md`, `*.validation.md`, `artifacts/` y `code-map.md`. Explicar la jerarquía de trazabilidad requisito (`REQ-XXX`) → caso de uso (`UC-XXX`) → tarea (`T-XXX`) → código asociado, los enlaces navegables y la función de los diagramas de componentes y secuencia asociados a cada tarea completada. Evitar reproducir innecesariamente la documentación normativa completa.
 
+<a id="req-005"></a>
 ### REQ-005 — Skills de apoyo
 
 Presentar las skills disponibles en Sencif, explicar su propósito, cuándo utilizarlas y cómo invocarlas cuando proceda.
@@ -57,6 +59,7 @@ La versión de referencia suministrada incluye `project-definition`, `environmen
 
 Distinguir las capacidades efectivamente disponibles de las previstas para futuras versiones.
 
+<a id="req-006"></a>
 ### REQ-006 — Ejemplos prácticos
 
 Mostrar ejemplos de utilización de Sencif que permitan comprender la relación entre una intención, su planificación, las tareas técnicas, las pruebas y el código implementado.
@@ -78,6 +81,27 @@ El inglés será el idioma predeterminado de la página principal. Ambas version
 Permitir acceder a las diferentes secciones del sitio, al repositorio oficial del framework, a sus versiones publicadas y a la documentación de referencia mediante enlaces claramente identificados.
 
 La navegación principal estará disponible en escritorio y dispositivos móviles. Los recursos que aún no estén publicados se identificarán como pendientes o se omitirán hasta que estén disponibles.
+
+<a id="req-009"></a>
+### REQ-009 — Independencia del agente y del contexto conversacional
+
+Explicar y destacar la independencia del agente de IA y del contexto conversacional como principios fundamentales y diferenciados de Sencif.
+
+**Independencia del agente:** el desarrollo de un mismo proyecto podrá continuar utilizando diferentes agentes, modelos y proveedores de IA, siempre que dispongan de las capacidades necesarias para interpretar y ejecutar las instrucciones del framework. Distinguir esta propiedad de la independencia respecto a la tecnología utilizada para implementar el proyecto.
+
+**Independencia del contexto conversacional:** la continuidad del desarrollo no dependerá de conservar las conversaciones anteriores con los agentes. El conocimiento relevante del proyecto se mantendrá en sus documentos y artefactos versionados junto al código fuente, permitiendo recuperar selectivamente el contexto necesario para cada actividad. Las decisiones o hechos que no se documenten no se recuperarán automáticamente.
+
+Explicar las ventajas de estos principios:
+
+- Sustitución de agentes y modelos de IA durante el desarrollo.
+- Continuidad del trabajo entre sesiones independientes y tras períodos de inactividad.
+- Menor dependencia del historial conversacional y de la ventana de contexto mediante la consulta selectiva de los artefactos pertinentes.
+- Conservación y consulta de la trazabilidad independientemente del agente utilizado.
+- Transferencia del conocimiento entre personas y agentes de IA.
+
+Ambos principios deberán tener presencia destacada en la página principal, junto a los tres principios actualmente destacados (desarrollo documental, iterativo y trazable). Desarrollar sus explicaciones mediante ejemplos y diagramas en las páginas especializadas correspondientes, reutilizando las existentes cuando su responsabilidad lo justifique. Mostrar cómo agentes y sesiones diferentes pueden continuar un mismo proyecto consultando su definición global, intenciones, planes, tareas, validaciones, mapa de código y código fuente y pruebas. Todos los contenidos y diagramas explicativos estarán disponibles en inglés y español.
+
+Distinguir los ejemplos ilustrativos de la evidencia real. No presentar la independencia del contexto conversacional como ausencia de necesidad de contexto, ni la independencia del agente como garantía de compatibilidad universal o equivalencia de capacidades entre herramientas. No garantizar resultados idénticos entre agentes ni recuperación de información que no se haya registrado.
 
 ## 3. Conceptos principales
 
