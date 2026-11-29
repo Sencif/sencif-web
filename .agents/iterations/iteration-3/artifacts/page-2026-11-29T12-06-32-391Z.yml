@@ -1,0 +1,274 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Sencif home" [ref=e5] [cursor=pointer]:
+        - /url: index.html#top
+        - img "Sencif" [ref=e6]
+      - navigation "Primary navigation" [ref=e7]:
+        - link "What is Sencif" [ref=e8] [cursor=pointer]:
+          - /url: index.html#about
+        - link "How it works" [ref=e9] [cursor=pointer]:
+          - /url: how-it-works.html
+        - link "Structure" [ref=e10] [cursor=pointer]:
+          - /url: structure.html
+        - generic [ref=e11]:
+          - generic [ref=e12]: Skills
+          - generic [ref=e13]: Coming soon
+        - generic [ref=e14]:
+          - generic [ref=e15]: Examples
+          - generic [ref=e16]: Coming soon
+        - link "GitHub Private" [ref=e17] [cursor=pointer]:
+          - /url: https://github.com/Sencif/Sencif
+          - text: GitHub
+          - generic [ref=e18]: Private
+      - navigation "Language" [ref=e19]:
+        - generic [ref=e20]: EN
+        - link "ES" [ref=e21] [cursor=pointer]:
+          - /url: es/estructura.html
+  - generic [ref=e22]: The Sencif framework repository is private; access is restricted.
+  - main [ref=e23]:
+    - region "How Sencif documents fit together" [ref=e24]:
+      - generic [ref=e25]:
+        - paragraph [ref=e26]: A field guide to REQ-004
+        - heading "How Sencif documents fit together" [level=1] [ref=e27]
+        - paragraph [ref=e28]: Each document has a distinct job. Together they keep project direction, an intended outcome, implementation work and its evidence connected.
+        - generic [ref=e29]:
+          - link "Explore the documents" [ref=e30] [cursor=pointer]:
+            - /url: "#documents"
+          - link "Follow a real trace" [ref=e31] [cursor=pointer]:
+            - /url: "#traceability"
+        - paragraph [ref=e32]:
+          - text: "Documentation basis: the Sencif Web working copy based on revision"
+          - code [ref=e33]: 2260dfa
+          - text: ", reviewed on"
+          - time [ref=e34]: 29 November 2026
+          - text: . This is a project revision, not a Sencif release. Selected iteration records are excerpted below; their original files remain in a private repository.
+    - region "Direction, instructions and records" [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - paragraph [ref=e38]: A connected document set
+          - heading "Direction, instructions and records" [level=2] [ref=e39]
+          - paragraph [ref=e40]: The entry point identifies the operational instructions. Project-wide guidance applies across the work, while intention and iteration records describe each increment.
+        - generic "How Sencif project documents relate" [ref=e41]:
+          - article [ref=e42]:
+            - paragraph [ref=e43]: Project entry point
+            - heading [level=3] [ref=e44]:
+              - code [ref=e45]: AGENTS.md
+            - paragraph [ref=e46]:
+              - text: Points the agent to
+              - code [ref=e47]: .agents/index.md
+              - text: and requires it to be read before work begins.
+          - generic [aria-hidden] [ref=e48]: ↓
+          - article [ref=e49]:
+            - paragraph [ref=e50]: Operational instructions
+            - heading [level=3] [ref=e51]:
+              - code [ref=e52]: .agents/index.md
+            - paragraph [ref=e53]: "Defines the work sequence for the selected iteration: read its configuration and intention, manage a plan, implement tasks, validate results and update the code map."
+          - article [ref=e54]:
+            - paragraph [ref=e55]: Guidance across all work
+            - heading [level=3] [ref=e56]:
+              - code [ref=e57]: .agents/project-definition.md
+            - paragraph [ref=e58]: States the project's purpose, requirements, quality goals and constraints. It guides every intention and iteration; it is not a workflow stage.
+        - generic [ref=e59]:
+          - article [ref=e60]:
+            - paragraph [ref=e61]: Working documents
+            - heading [level=3] [ref=e62]:
+              - code [ref=e63]: .agents/
+            - paragraph [ref=e64]: Holds the project definition, intention catalog, iteration records, supporting skills and selected project resources. It is separate from the public website root.
+          - article [ref=e65]:
+            - paragraph [ref=e66]: Desired outcome
+            - heading "Intention catalog" [level=3] [ref=e67]
+            - paragraph [ref=e68]: An intention describes the outcome, domain context, success criteria, validation, constraints and ethical considerations.
+          - article [ref=e69]:
+            - paragraph [ref=e70]: Selected work
+            - heading [level=3] [ref=e71]:
+              - code [ref=e72]: iterations/current.conf
+            - paragraph [ref=e73]:
+              - text: Names the active iteration and intention and sets the plan workflow through
+              - code [ref=e74]: first-work-plan
+              - text: and
+              - code [ref=e75]: approved-plan
+              - text: .
+          - article [ref=e76]:
+            - paragraph [ref=e77]: Supporting procedures
+            - heading [level=3] [ref=e78]:
+              - code [ref=e79]: .agents/skills/
+            - paragraph [ref=e80]: Contains optional guidance for activities such as environment checks, intention work, documentation and traceability queries. A skill's invocation depends on the agent.
+    - region "Requirement → use case → task → code" [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - paragraph [ref=e84]: Follow the evidence
+          - heading "Requirement → use case → task → code" [level=2] [ref=e85]
+          - paragraph [ref=e86]: The cumulative code map makes this path navigable. Here is one real, selected trace from the development of this website.
+        - figure "The first three links open curated excerpts from the selected source records below; the code links open the corresponding pages on this site. The original project records require repository access." [ref=e87]:
+          - paragraph [ref=e88]: Real project record · iteration 2 · Sencif Web
+          - list [ref=e89]:
+            - listitem [ref=e90]:
+              - link "REQ-002 · Explain the Sencif workflow" [ref=e91] [cursor=pointer]:
+                - /url: "#source-req-002"
+              - list [ref=e92]:
+                - listitem [ref=e93]:
+                  - link "UC-001 · Understand the workflow and traceability" [ref=e94] [cursor=pointer]:
+                    - /url: "#source-uc-001"
+                  - list [ref=e95]:
+                    - listitem [ref=e96]:
+                      - link "T-001 · Create the bilingual workflow guide" [ref=e97] [cursor=pointer]:
+                        - /url: "#source-t-001"
+                      - list [ref=e98]:
+                        - listitem [ref=e99]:
+                          - link "docs/how-it-works.html" [ref=e100] [cursor=pointer]:
+                            - /url: how-it-works.html
+                          - text: · English guide
+                        - listitem [ref=e101]:
+                          - link "docs/es/como-funciona.html" [ref=e102] [cursor=pointer]:
+                            - /url: es/como-funciona.html
+                          - text: · Spanish guide
+        - generic [ref=e104]:
+          - heading "Related evidence for the selected task" [level=3] [ref=e105]
+          - list [ref=e106]:
+            - listitem [ref=e107]:
+              - link "Validation report excerpt" [ref=e108] [cursor=pointer]:
+                - /url: "#source-validation"
+              - generic [ref=e109]: Maps success criteria to checks and observed results.
+            - listitem [ref=e110]:
+              - link "Component diagram excerpt" [ref=e111] [cursor=pointer]:
+                - /url: "#source-components"
+              - generic [ref=e112]: Shows the components and implementation elements involved in T-001.
+            - listitem [ref=e113]:
+              - link "Sequence diagram excerpt" [ref=e114] [cursor=pointer]:
+                - /url: "#source-sequence"
+              - generic [ref=e115]: Shows the page loading and language-switching interactions for T-001.
+            - listitem [ref=e116]:
+              - link "Cumulative code map excerpt" [ref=e117] [cursor=pointer]:
+                - /url: "#source-code-map"
+              - generic [ref=e118]: Collects requirement-to-code paths across completed iterations.
+          - paragraph [ref=e119]:
+            - text: These are deliberately selected excerpts from project records. The original files in
+            - code [ref=e120]: .agents/
+            - text: remain in the private source repository; this page does not expose that directory.
+        - generic [ref=e121]:
+          - heading "Selected record excerpts" [level=3] [ref=e122]
+          - article [ref=e123]:
+            - heading "Requirement · REQ-002" [level=4] [ref=e124]
+            - paragraph [ref=e125]:
+              - text: "Source:"
+              - code [ref=e126]: .agents/project-definition.md#req-002
+            - paragraph [ref=e127]: Explain the Sencif workflow from project definition and intention selection through planning, implementation, testing, validation and code-map updates.
+            - link "Back to the trace" [ref=e128] [cursor=pointer]:
+              - /url: "#real-example"
+          - article [ref=e129]:
+            - heading "Use case · UC-001" [level=4] [ref=e130]
+            - paragraph [ref=e131]:
+              - text: "Source:"
+              - code [ref=e132]: .agents/iterations/iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001
+            - paragraph [ref=e133]: The visitor follows the cycle from project guidance and intention to validation and the cumulative map, and learns that the map helps locate code that may be reused.
+            - link "Back to the trace" [ref=e134] [cursor=pointer]:
+              - /url: "#real-example"
+          - article [ref=e135]:
+            - heading "Task · T-001" [level=4] [ref=e136]
+            - paragraph [ref=e137]:
+              - text: "Source:"
+              - code [ref=e138]: .agents/iterations/iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001
+            - paragraph [ref=e139]: The task created the English and Spanish workflow guides with the stages, planning modes, human and agent responsibilities, map reuse and documentary basis.
+            - link "Back to the trace" [ref=e140] [cursor=pointer]:
+              - /url: "#real-example"
+          - article [ref=e141]:
+            - heading "Validation report" [level=4] [ref=e142]
+            - paragraph [ref=e143]:
+              - text: "Source:"
+              - code [ref=e144]: .agents/iterations/iteration-2/ciclo-de-trabajo-sencif.validation.md
+            - paragraph [ref=e145]: The report records seven success criteria as met in the executed local Edge scenarios and separately lists Firefox, WebKit, a full WCAG audit and publication as not completed.
+          - article [ref=e146]:
+            - heading "T-001 component diagram" [level=4] [ref=e147]
+            - paragraph [ref=e148]:
+              - text: "Source:"
+              - code [ref=e149]: .agents/iterations/iteration-2/artifacts/T-001-components.puml
+              - text: and
+              - code [ref=e150]: T-001-components.svg
+            - paragraph [ref=e151]: The diagram includes the English and Spanish guide documents, the shared stylesheet, language-switcher script, logo and favicon, and their document and asset relationships.
+          - article [ref=e152]:
+            - heading "T-001 sequence diagram" [level=4] [ref=e153]
+            - paragraph [ref=e154]:
+              - text: "Source:"
+              - code [ref=e155]: .agents/iterations/iteration-2/artifacts/T-001-sequence.puml
+              - text: and
+              - code [ref=e156]: T-001-sequence.svg
+            - paragraph [ref=e157]: The sequence follows a visitor request, the static page and asset responses, the browser registering the language-link listener, and a language change that preserves the current section fragment.
+          - article [ref=e158]:
+            - heading "Cumulative code map" [level=4] [ref=e159]
+            - paragraph [ref=e160]:
+              - text: "Source:"
+              - code [ref=e161]: .agents/iterations/code-map.md
+            - paragraph [ref=e162]:
+              - text: The REQ-002 → UC-001 → T-001 entry points to both guide pages,
+              - code [ref=e163]: site.css
+              - text: ","
+              - code [ref=e164]: language-switcher.js
+              - text: and the shared brand assets.
+    - region "What each iteration records" [ref=e165]:
+      - generic [ref=e166]:
+        - generic [ref=e167]:
+          - paragraph [ref=e168]: One iteration at a time
+          - heading "What each iteration records" [level=2] [ref=e169]
+          - paragraph [ref=e170]: The documents describe intent, planned work, completed implementation and the evidence used to review it.
+        - generic [ref=e171]:
+          - article [ref=e172]:
+            - generic [aria-hidden] [ref=e173]: "01"
+            - heading [level=3] [ref=e174]:
+              - code [ref=e175]: "*.plan.md"
+            - paragraph [ref=e176]: Connects requirements to stable use-case anchors and proposes identified technical tasks.
+          - article [ref=e177]:
+            - generic [aria-hidden] [ref=e178]: "02"
+            - heading [level=3] [ref=e179]:
+              - code [ref=e180]: "*.tasks.md"
+            - paragraph [ref=e181]: Tracks each task and its use cases, records the implemented elements and public operations, and links its diagrams.
+          - article [ref=e182]:
+            - generic [aria-hidden] [ref=e183]: "03"
+            - heading [level=3] [ref=e184]:
+              - code [ref=e185]: "*.validation.md"
+            - paragraph [ref=e186]: Relates each success criterion to checks and results, including failures and work that could not be executed.
+          - article [ref=e187]:
+            - generic [aria-hidden] [ref=e188]: "04"
+            - heading [level=3] [ref=e189]:
+              - code [ref=e190]: artifacts/
+            - paragraph [ref=e191]: Stores each completed task's editable PlantUML component and sequence sources and their SVG references.
+          - article [ref=e192]:
+            - generic [aria-hidden] [ref=e193]: "05"
+            - heading [level=3] [ref=e194]:
+              - code [ref=e195]: code-map.md
+            - paragraph [ref=e196]: Maintains the cumulative REQ → UC → task → code tree. Reading the relevant entries helps the agent find existing elements to check for reuse.
+        - complementary [ref=e197]:
+          - strong [ref=e198]: Plans and validation serve different purposes.
+          - paragraph [ref=e199]: The plan states what the iteration intends to cover. The task record follows implementation. The validation report shows what was actually checked and what remains unverified.
+    - region "A project revision is not a framework release" [ref=e200]:
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - paragraph [ref=e203]: Read records with context
+          - heading "A project revision is not a framework release" [level=2] [ref=e204]
+          - paragraph [ref=e205]: The selected example documents how this website was developed. It does not claim that the framework has been released or that every Sencif project uses the same records.
+        - generic [ref=e206]:
+          - article [ref=e207]:
+            - heading "Selected real records" [level=3] [ref=e208]
+            - paragraph [ref=e209]:
+              - text: The trace above is a curated excerpt of iteration 2 records available in the Sencif Web working copy based on
+              - code [ref=e210]: 2260dfa
+              - text: ", reviewed on"
+              - time [ref=e211]: 29 November 2026
+              - text: . The original files remain in the private source repository.
+          - article [ref=e212]:
+            - heading "Explanatory structure" [level=3] [ref=e213]
+            - paragraph [ref=e214]: The document cards and record summaries on this page explain each document's role. They are a guide to the source material, not replacements for a project's instructions or complete records.
+        - paragraph [ref=e215]:
+          - text: For a particular project, follow its own
+          - code [ref=e216]: AGENTS.md
+          - text: ", operational instructions and project definition. This guide describes the documents available in the referenced Sencif Web revision."
+  - contentinfo [ref=e217]:
+    - generic [ref=e218]:
+      - link "Sencif" [ref=e219] [cursor=pointer]:
+        - /url: index.html#top
+      - paragraph [ref=e220]: Simplicity · Iteration · Traceability
+      - link "Official repository" [ref=e221] [cursor=pointer]:
+        - /url: https://github.com/Sencif/Sencif
+      - generic [ref=e222]: The Sencif framework repository is private; access is restricted.

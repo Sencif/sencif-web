@@ -1,0 +1,35 @@
+@startuml
+title T-002 — Navegación desde las portadas y cambio de idioma
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Portada inglesa\n[docs/index.html]" as Home [[../../../../docs/index.html]]
+participant "Guía inglesa\n[docs/how-it-works.html]" as GuideEN [[../../../../docs/how-it-works.html]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Guía española\n[docs/es/como-funciona.html]" as GuideES [[../../../../docs/es/como-funciona.html]]
+
+Visitor -> Browser : abre /
+Browser -> Host : GET /
+Host -> Home : lee la portada
+Home --> Host : HTML con enlace How it works
+Host --> Browser : 200 HTML inglés
+Visitor -> Browser : activa How it works
+Browser -> Host : GET /how-it-works.html
+Host -> GuideEN : lee la guía inglesa
+GuideEN --> Host : HTML con estilos y selector
+Host --> Browser : 200 HTML inglés
+Browser -> Host : GET assets compartidos
+Host --> Browser : CSS, script, logotipo y favicon
+
+Visitor -> Browser : activa ES desde #planning-modes
+Browser -> JS : evento click en data-language-link
+JS -> Browser : actualiza href y conserva el fragmento
+Browser -> Host : GET /es/como-funciona.html#planning-modes
+Host -> GuideES : lee la guía española
+GuideES --> Host : HTML con lang=es
+Host --> Browser : 200 HTML español
+Browser --> Visitor : presenta la sección equivalente
+@enduml

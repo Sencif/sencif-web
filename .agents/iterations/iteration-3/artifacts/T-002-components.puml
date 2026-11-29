@@ -1,0 +1,58 @@
+@startuml
+title T-002 — Integración de navegación y presentación adaptable
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+component "Navegador" as Browser
+component "Guía inglesa\n[docs/structure.html]\n----\nnav activa; metadatos y alternates\nOperaciones públicas: ninguna" as EN [[../../../../docs/structure.html]]
+component "Guía española\n[docs/es/estructura.html]\n----\nnav activa; metadatos y alternates\nOperaciones públicas: ninguna" as ES [[../../../../docs/es/estructura.html]]
+component "Portada inglesa\n[docs/index.html]\n----\nnav y tarjeta de estructura\nOperaciones públicas: ninguna" as HomeEN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\n----\nnav y tarjeta de estructura\nOperaciones públicas: ninguna" as HomeES [[../../../../docs/es/index.html]]
+component "Guía de trabajo inglesa\n[docs/how-it-works.html]\n----\nnav a estructura\nOperaciones públicas: ninguna" as WorkEN [[../../../../docs/how-it-works.html]]
+component "Guía de trabajo española\n[docs/es/como-funciona.html]\n----\nnav a estructura\nOperaciones públicas: ninguna" as WorkES [[../../../../docs/es/como-funciona.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\nnav, tarjetas y presentación adaptable\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nlistener click en data-language-link\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+
+HomeEN --> EN : nav de escritorio, móvil y tarjeta
+WorkEN --> EN : nav de escritorio y móvil
+HomeES --> ES : nav de escritorio, móvil y tarjeta
+WorkES --> ES : nav de escritorio y móvil
+EN --> ES : enlace de idioma y hreflang
+ES --> EN : enlace de idioma y hreflang
+HomeEN ..> CSS : referencia stylesheet
+HomeES ..> CSS : referencia stylesheet
+WorkEN ..> CSS : referencia stylesheet
+WorkES ..> CSS : referencia stylesheet
+EN ..> CSS : referencia stylesheet
+ES ..> CSS : referencia stylesheet
+HomeEN ..> JS : carga script defer
+HomeES ..> JS : carga script defer
+WorkEN ..> JS : carga script defer
+WorkES ..> JS : carga script defer
+EN ..> JS : carga script defer
+ES ..> JS : carga script defer
+HomeEN ..> Logo
+HomeES ..> Logo
+WorkEN ..> Logo
+WorkES ..> Logo
+EN ..> Logo
+ES ..> Logo
+HomeEN ..> Icon
+HomeES ..> Icon
+WorkEN ..> Icon
+WorkES ..> Icon
+EN ..> Icon
+ES ..> Icon
+Visitor --> Browser : sigue un enlace
+Browser --> EN : solicita ruta inglesa
+Browser --> ES : solicita ruta española
+note bottom of JS
+  El listener solo actualiza el enlace alternativo para conservar
+  el fragmento. Las páginas no exportan operaciones públicas.
+end note
+@enduml

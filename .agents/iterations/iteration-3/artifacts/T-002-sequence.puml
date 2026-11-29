@@ -1,0 +1,57 @@
+@startuml
+title T-002 — Acceso a estructura desde la navegación bilingüe
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Portada inglesa\n[docs/index.html]" as HomeEN [[../../../../docs/index.html]]
+participant "Guía inglesa\n[docs/how-it-works.html]" as WorkEN [[../../../../docs/how-it-works.html]]
+participant "Guía documental inglesa\n[docs/structure.html]" as EN [[../../../../docs/structure.html]]
+participant "Portada española\n[docs/es/index.html]" as HomeES [[../../../../docs/es/index.html]]
+participant "Guía española\n[docs/es/como-funciona.html]" as WorkES [[../../../../docs/es/como-funciona.html]]
+participant "Guía documental española\n[docs/es/estructura.html]" as ES [[../../../../docs/es/estructura.html]]
+participant "Selector de idioma\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+
+alt desde la portada inglesa
+  Visitor -> HomeEN : activa Structure en nav o tarjeta
+  HomeEN --> Browser : href=structure.html
+else desde la guía de trabajo inglesa
+  Visitor -> WorkEN : activa Structure en nav
+  WorkEN --> Browser : href=structure.html
+else desde la portada española
+  Visitor -> HomeES : activa Estructura en nav o tarjeta
+  HomeES --> Browser : href=estructura.html
+else desde la guía de trabajo española
+  Visitor -> WorkES : activa Estructura en nav
+  WorkES --> Browser : href=estructura.html
+end
+Browser -> Host : GET ruta relativa en el idioma actual
+alt destino inglés
+  Host -> EN : lee la página de destino
+  EN --> Host : HTML lang=en y enlaces relativos
+  Host --> Browser : 200 página inglesa
+else destino español
+  Host -> ES : lee la página de destino
+  ES --> Host : HTML lang=es y enlaces relativos
+  Host --> Browser : 200 página española
+end
+Browser -> Host : solicita CSS, script y recursos compartidos
+Host --> Browser : responde recursos
+Visitor -> Browser : cambia idioma desde #traceability
+Browser -> JS : evento click en data-language-link
+JS -> Browser : conserva #traceability en href de destino
+alt idioma actual inglés
+  Browser -> Host : GET /es/estructura.html#traceability
+  Host -> ES : lee la página equivalente
+  ES --> Host : HTML lang=es
+  Host --> Browser : 200 página española
+else idioma actual español
+  Browser -> Host : GET /structure.html#traceability
+  Host -> EN : lee la página equivalente
+  EN --> Host : HTML lang=en
+  Host --> Browser : 200 página inglesa
+end
+Browser --> Visitor : muestra sección equivalente en el idioma elegido
+@enduml

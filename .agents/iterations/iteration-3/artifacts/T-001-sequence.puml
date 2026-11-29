@@ -1,0 +1,41 @@
+@startuml
+title T-001 — Carga de la guía y navegación por la traza
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Guía inglesa\n[docs/structure.html]" as EN [[../../../../docs/structure.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Guía española\n[docs/es/estructura.html]" as ES [[../../../../docs/es/estructura.html]]
+participant "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+participant "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+
+Visitor -> Browser : abre la guía inglesa
+Browser -> Host : GET /structure.html
+Host -> EN : lee el archivo estático
+EN --> Host : HTML con contenido y enlaces relativos
+Host --> Browser : 200 HTML inglés
+Browser -> Host : GET site.css, script, logotipo y favicon
+Host --> Browser : responde los recursos estáticos
+Browser -> CSS : interpreta las reglas de presentación
+Browser -> JS : ejecuta el script defer
+JS --> Browser : registra listener en data-language-link
+Browser -> Logo : carga recurso de marca
+Browser -> Icon : carga icono del sitio
+
+Visitor -> Browser : abre #source-req-002 y elige ES
+Browser -> JS : evento click en el enlace de idioma
+alt existe un fragmento actual
+  JS -> Browser : lee window.location.hash y lo conserva en href
+else no hay fragmento
+  JS --> Browser : retorna sin cambiar href
+end
+Browser -> Host : GET /es/estructura.html#source-req-002
+Host -> ES : lee el archivo estático
+ES --> Host : HTML lang=es con anclas equivalentes
+Host --> Browser : 200 HTML español
+Browser --> Visitor : muestra el extracto equivalente
+@enduml

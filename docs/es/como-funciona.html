@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Cómo funciona Sencif | Sencif</title>
+  <meta name="description" content="Recorre el flujo de Sencif desde la orientación del proyecto y la intención hasta la implementación, la validación y la trazabilidad del código.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/es/como-funciona.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/how-it-works.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/como-funciona.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/how-it-works.html">
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Inicio de Sencif">
+        <img src="../assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="index.html#about">¿Qué es Sencif?</a>
+        <a href="como-funciona.html" aria-current="page">Cómo funciona</a>
+        <a href="estructura.html">Estructura</a>
+        <span class="nav-pending"><span>Skills</span><small>Próximamente</small></span>
+        <span class="nav-pending"><span>Ejemplos</span><small>Próximamente</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Privado</span></a>
+      </nav>
+
+      <nav class="language-switcher desktop-language" aria-label="Idioma">
+        <span lang="es" aria-current="page">ES</span>
+        <a href="../how-it-works.html" lang="en" hreflang="en" data-language-link>EN</a>
+      </nav>
+
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Abrir menú de navegación</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Navegación móvil">
+            <a href="index.html#about">¿Qué es Sencif?</a>
+            <a href="como-funciona.html" aria-current="page">Cómo funciona</a>
+            <a href="estructura.html">Estructura</a>
+            <span class="nav-pending"><span>Skills</span><small>Próximamente</small></span>
+            <span class="nav-pending"><span>Ejemplos</span><small>Próximamente</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Privado</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">Repositorio privado; el acceso está restringido.</span>
+
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title">
+      <div class="shell guide-hero-content">
+        <p class="guide-eyebrow">Guía de trabajo para REQ-002</p>
+        <h1 id="guide-title">Cómo avanza el trabajo con Sencif</h1>
+        <p class="guide-lede">Convierte una intención clara en un incremento pequeño y comprobado. Sencif mantiene conectadas la orientación del proyecto, las decisiones humanas, el trabajo del agente y la trazabilidad del código.</p>
+        <div class="guide-hero-actions">
+          <a class="button button-primary" href="#workflow">Recorrer el flujo</a>
+          <a class="button button-secondary" href="#planning-modes">Comparar los dos modos</a>
+        </div>
+        <p class="guide-reference">Base documental: <code>.agents/index.md</code> y <code>.agents/project-definition.md</code> en la revisión <code>2260dfa</code> de Sencif Web, consultados el <time datetime="2026-11-29">29 de noviembre de 2026</time>. Es una revisión documental del proyecto, no una release de Sencif; esta guía no se basa en una versión publicada concreta del framework.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="workflow" aria-labelledby="workflow-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Un ciclo conectado</p>
+          <h2 id="workflow-heading">Una dirección compartida y un incremento validado</h2>
+          <p>La definición del proyecto orienta cada intención e iteración. Las instrucciones operativas explican cómo ejecuta el agente el trabajo seleccionado.</p>
+        </div>
+
+        <div class="guide-reference-grid">
+          <article class="guide-reference-card guide-reference-project">
+            <p class="card-label">Orientación para todas las etapas</p>
+            <h3><code>project-definition.md</code></h3>
+            <p>Establece el propósito, los requisitos, los objetivos de calidad y las restricciones del proyecto. Se consulta durante todo el ciclo; no es una etapa del flujo.</p>
+          </article>
+          <article class="guide-reference-card guide-reference-procedure">
+            <p class="card-label">Procedimiento operativo</p>
+            <h3><code>index.md</code></h3>
+            <p>Define las instrucciones de trabajo del agente: cómo planificar, implementar tareas, validar resultados y mantener la trazabilidad.</p>
+          </article>
+        </div>
+
+        <figure class="workflow-figure" aria-labelledby="workflow-caption">
+          <ol class="workflow-diagram">
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">01</span>
+              <div><h3>Seleccionar una intención</h3><p>Una persona elige el resultado que quiere alcanzar. La intención describe el contexto, los criterios de éxito y los límites.</p><span class="role-chip role-person">Persona: define el objetivo</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">02</span>
+              <div><h3>Configurar la iteración</h3><p>La persona selecciona la iteración y la intención en <code>current.conf</code> y elige revisión previa o ejecución continua mediante <code>first-work-plan</code>.</p><span class="role-chip role-person">Persona: configura el trabajo</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">03</span>
+              <div><h3>Leer la intención y el mapa de código</h3><p>El agente contrasta el código fuente relevante con el mapa acumulado para localizar elementos ya implementados que podrían reutilizarse.</p><span class="role-chip role-agent">Agente: localiza código relacionado</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">04</span>
+              <div><h3>Preparar o revisar el plan</h3><p>El plan relaciona los requisitos con casos de uso y tareas. El siguiente paso depende del modo configurado y, en revisión previa, de la aprobación de la persona.</p><span class="role-chip role-agent">Agente: prepara y comprueba el plan</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">05</span>
+              <div><h3>Implementar las tareas del plan</h3><p>El agente realiza el cambio delimitado, marca cada tarea al completarla y registra los elementos de implementación y los diagramas asociados.</p><span class="role-chip role-agent">Agente: implementa el incremento</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">06</span>
+              <div><h3>Probar y validar los escenarios reales</h3><p>Se ejecutan las comprobaciones que requiere la intención, incluidas las de regresión. Los resultados fallidos, correctos y no ejecutados se registran con precisión.</p><span class="role-chip role-agent">Agente: comprueba y documenta evidencias</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">07</span>
+              <div><h3>Actualizar la validación y el mapa de código</h3><p>Se vincula cada criterio de éxito con sus evidencias y se mantiene el mapa desde el requisito hasta el caso de uso, la tarea y el código asociado. El resultado orienta la siguiente intención.</p><span class="role-chip role-agent">Agente: mantiene la trazabilidad</span></div>
+            </li>
+          </ol>
+          <figcaption id="workflow-caption">El diagrama ordenado resume una iteración de Sencif. La orientación global se aplica durante todo el recorrido y no constituye una etapa adicional.</figcaption>
+        </figure>
+
+        <aside class="guide-callout">
+          <strong>¿Por qué consultar primero el mapa de código?</strong>
+          <p>El mapa señala código relacionado con requisitos y tareas anteriores. El agente contrasta solo las partes relevantes para la intención seleccionada, lo que ayuda a reutilizar elementos existentes y evitar duplicarlos.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="planning-modes" aria-labelledby="modes-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">El punto de decisión del plan</p>
+          <h2 id="modes-heading">Dos formas de pasar de la planificación a la implementación</h2>
+          <p><code>first-work-plan</code> determina si el flujo se detiene para revisar el plan. <code>approved-plan</code> registra la decisión de la persona en el modo con revisión previa.</p>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card mode-review">
+            <div class="mode-card-heading">
+              <p class="mode-label">Revisión antes de implementar</p>
+              <h3>La persona decide si aprueba el plan</h3>
+              <code class="mode-setting">first-work-plan=true</code>
+            </div>
+            <ul class="mode-branches">
+              <li><strong>Aún no existe un plan:</strong> el agente lo crea y guarda, y después se detiene para que la persona lo revise, incluso si <code>approved-plan=true</code>.</li>
+              <li><strong>Existe un plan y <code>approved-plan=false</code>:</strong> el agente comprueba su coherencia con la intención, lo actualiza si hace falta, lo guarda y se detiene para revisión.</li>
+              <li><strong>Existe un plan y <code>approved-plan=true</code>:</strong> el agente comprueba que cubra la intención y continúa sin cambios funcionales en el plan. Puede normalizar los enlaces y anclas Markdown. Si hacen falta cambios funcionales, se detiene para que la persona establezca <code>approved-plan=false</code> y lo revise de nuevo.</li>
+            </ul>
+            <p class="mode-human-note">La persona controla <code>approved-plan</code>. El agente no aprueba el plan en su nombre.</p>
+          </article>
+
+          <article class="mode-card mode-continuous">
+            <div class="mode-card-heading">
+              <p class="mode-label">Ejecución continua</p>
+              <h3>La planificación continúa con el trabajo</h3>
+              <code class="mode-setting">first-work-plan=false</code>
+            </div>
+            <ul class="mode-branches">
+              <li>El agente crea o actualiza el plan.</li>
+              <li>El agente continúa con las tareas y la implementación durante la misma ejecución.</li>
+              <li>Esto se aplica con cualquier valor de <code>approved-plan</code>; el indicador no provoca una pausa para revisar el plan en este modo.</li>
+            </ul>
+            <p class="mode-human-note">La persona sigue definiendo la intención y la configuración. La aprobación previa no forma parte de la ejecución continua.</p>
+          </article>
+        </div>
+
+        <figure class="config-example" id="examples" aria-labelledby="example-caption">
+          <div class="config-example-heading">
+            <p class="section-kicker">Configuraciones ilustrativas</p>
+            <h3>El modo elegido determina el siguiente paso</h3>
+          </div>
+          <div class="config-samples">
+            <article class="config-sample">
+              <h4>Revisión previa, a la espera de aprobación</h4>
+              <pre><code>iteration-name=iteration-example
+intention-name=feature-example
+first-work-plan=true
+approved-plan=false</code></pre>
+              <p>El agente guarda un plan nuevo o actualizado y se detiene. Tras revisarlo, la persona cambia <code>approved-plan=true</code> para continuar el trabajo.</p>
+            </article>
+            <article class="config-sample">
+              <h4>Ejecución continua</h4>
+              <pre><code>iteration-name=iteration-example
+intention-name=feature-example
+first-work-plan=false
+approved-plan=false</code></pre>
+              <p>El agente continúa tras crear o actualizar el plan, aunque <code>approved-plan</code> siga en false.</p>
+            </article>
+          </div>
+          <figcaption id="example-caption">Solo son ejemplos: los nombres y valores ilustran los dos modos; no corresponden a una funcionalidad configurada o implementada.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="guide-section" id="responsibilities" aria-labelledby="responsibilities-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Dirección humana, ejecución del agente</p>
+          <h2 id="responsibilities-heading">Quién decide y quién realiza el trabajo</h2>
+        </div>
+        <div class="responsibility-grid">
+          <article class="responsibility-card responsibility-person">
+            <p class="card-label">La persona</p>
+            <h3>Define la dirección y la aprobación</h3>
+            <ul>
+              <li>Define la orientación del proyecto y el resultado deseado.</li>
+              <li>Selecciona la intención y el modo de ejecución.</li>
+              <li>Revisa y aprueba el plan cuando el modo de revisión previa se detiene para ello.</li>
+            </ul>
+          </article>
+          <article class="responsibility-card responsibility-agent">
+            <p class="card-label">El agente</p>
+            <h3>Planifica, implementa e informa</h3>
+            <ul>
+              <li>Lee los documentos pertinentes y el código trazado existente.</li>
+              <li>Avanza por el plan y sus tareas según el modo configurado.</li>
+              <li>Ejecuta comprobaciones, registra evidencias y actualiza la trazabilidad.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="guide-normative-note">Esta página es una guía explicativa. Las instrucciones aplicables a cada proyecto son las que figuran en su <code>AGENTS.md</code> y en los documentos operativos de Sencif.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Sencillez · Iteración · Trazabilidad</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Repositorio oficial</a>
+      <span id="footer-repository-status" class="sr-only">Repositorio privado; acceso restringido.</span>
+    </div>
+  </footer>
+</body>
+</html>

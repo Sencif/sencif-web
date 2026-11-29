@@ -1,0 +1,33 @@
+@startuml
+title T-001 — Carga de la guía y cambio de idioma
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Alojamiento estático" as Host
+participant "Guía inglesa\n[docs/how-it-works.html]" as EN [[../../../../docs/how-it-works.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Guía española\n[docs/es/como-funciona.html]" as ES [[../../../../docs/es/como-funciona.html]]
+
+Visitor -> Browser : abre la guía inglesa
+Browser -> Host : GET /how-it-works.html
+Host -> EN : lee el documento estático
+EN --> Host : HTML con enlaces relativos
+Host --> Browser : 200 HTML inglés
+Browser -> Host : GET site.css, script, logotipo y favicon
+Host --> Browser : recursos estáticos
+Browser -> CSS : interpreta estilos y diagramas
+Browser -> JS : ejecuta script defer
+JS --> Browser : registra listener de click
+
+Visitor -> Browser : activa ES desde #planning-modes
+Browser -> JS : evento click en data-language-link
+JS -> Browser : lee hash y conserva #planning-modes en href
+Browser -> Host : GET /es/como-funciona.html#planning-modes
+Host -> ES : lee el documento español
+ES --> Host : HTML lang=es
+Host --> Browser : 200 HTML español
+Browser --> Visitor : muestra la sección equivalente
+@enduml

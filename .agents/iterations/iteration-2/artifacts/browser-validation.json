@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-29",
+  "scope": [
+    "/",
+    "/es/",
+    "/how-it-works.html",
+    "/es/como-funciona.html"
+  ],
+  "serverRoot": "docs/",
+  "runtime": {
+    "playwrightCli": "0.1.25",
+    "node": "24.22.3",
+    "browser": "Microsoft Edge 158.0.4370.45, headless"
+  },
+  "pageChecks": {
+    "languageTitleDescriptionCanonical": "pass",
+    "singleH1PerPage": "pass",
+    "alternateLanguageRoutes": "pass",
+    "samePageAnchors": "pass",
+    "ariaDescribedByTargets": "pass",
+    "imageLoads": "pass",
+    "localLinkAndResourceRequests": "pass",
+    "localLinkFailures": 0,
+    "guideModeTermsInBothLanguages": "pass",
+    "matchingGuideStructure": {
+      "sectionIds": ["top", "workflow", "planning-modes", "responsibilities"],
+      "workflowSteps": 7,
+      "executionModes": 2,
+      "configurationExamples": 2,
+      "responsibilityCards": 2
+    }
+  },
+  "responsiveChecks": {
+    "widthsPx": [320, 390, 640, 720, 768, 940, 941, 1024, 1120, 1440],
+    "pageWidthCombinations": 40,
+    "horizontalOverflowCases": 0
+  },
+  "languageSwitches": [
+    {
+      "from": "en",
+      "to": "es",
+      "url": "/es/como-funciona.html#planning-modes",
+      "result": "pass"
+    },
+    {
+      "from": "es",
+      "to": "en",
+      "url": "/how-it-works.html#planning-modes",
+      "result": "pass"
+    }
+  ],
+  "mobileNavigation": {
+    "englishGuideLinkVisible": true,
+    "spanishGuideLinkVisible": true,
+    "keyboardSkipLinkFirst": true,
+    "keyboardFocusOutline": "3px solid",
+    "menuOpenedWithEnter": true,
+    "guideReachedWithTab": true
+  },
+  "staticContentWithoutSiteScript": {
+    "english": "pass; seven stages, two modes and two examples present",
+    "spanish": "pass; seven stages, two modes and two examples present",
+    "expectedAbortedScriptRequests": 2
+  },
+  "browserConsole": {
+    "errors": 0,
+    "warnings": 0,
+    "note": "This count is for normal page runs; the separate static-content check intentionally aborted the language-switcher request."
+  },
+  "screenshots": [
+    "guide-desktop-en.png",
+    "guide-mobile-es.png"
+  ],
+  "limitations": [
+    "Firefox and WebKit were not run because Playwright browser runtimes are absent from the local cache; no browser download was attempted.",
+    "No automated WCAG 2.2 AA audit was run.",
+    "The environment sample emitted one 404 for its undeclared favicon; its text-entry and button interaction completed successfully. The four project pages recorded no console errors or warnings."
+  ],
+  "testHarnessIncident": "The first temporary Playwright validation script stopped before assertions because it referenced a route variable outside the page-evaluation context. The harness was corrected and the full run completed successfully."
+}

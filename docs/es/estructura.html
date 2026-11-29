@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Cómo se relacionan los documentos de Sencif | Sencif</title>
+  <meta name="description" content="Conoce los documentos de proyecto, los registros de iteración y la trazabilidad de Sencif desde el requisito hasta el código.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/es/estructura.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/structure.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/estructura.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/structure.html">
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Inicio de Sencif">
+        <img src="../assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="index.html#about">¿Qué es Sencif?</a>
+        <a href="../how-it-works.html">Cómo funciona</a>
+        <a href="estructura.html" aria-current="page">Estructura</a>
+        <span class="nav-pending"><span>Skills</span><small>Próximamente</small></span>
+        <span class="nav-pending"><span>Ejemplos</span><small>Próximamente</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Privado</span></a>
+      </nav>
+      <nav class="language-switcher desktop-language" aria-label="Idioma">
+        <span lang="es" aria-current="page">ES</span>
+        <a href="../structure.html" lang="en" hreflang="en" data-language-link>EN</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Abrir menú de navegación</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Navegación móvil">
+            <a href="index.html#about">¿Qué es Sencif?</a>
+            <a href="../how-it-works.html">Cómo funciona</a>
+            <a href="estructura.html" aria-current="page">Estructura</a>
+            <span class="nav-pending"><span>Skills</span><small>Próximamente</small></span>
+            <span class="nav-pending"><span>Ejemplos</span><small>Próximamente</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Privado</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">El repositorio del framework Sencif es privado; el acceso está restringido.</span>
+
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title">
+      <div class="shell guide-hero-content">
+        <p class="guide-eyebrow">Guía para REQ-004</p>
+        <h1 id="guide-title">Cómo se relacionan los documentos de Sencif</h1>
+        <p class="guide-lede">Cada documento cumple una función distinta. Juntos mantienen conectados la orientación del proyecto, el resultado deseado, el trabajo de implementación y sus evidencias.</p>
+        <div class="guide-hero-actions">
+          <a class="button button-primary" href="#documents">Conocer los documentos</a>
+          <a class="button button-secondary" href="#traceability">Seguir un caso real</a>
+        </div>
+        <p class="guide-reference">Base documental: árbol de trabajo de Sencif Web basado en la revisión <code>2260dfa</code>, consultado el <time datetime="2026-11-29">29 de noviembre de 2026</time>. Es una revisión del proyecto, no una release de Sencif. Los registros seleccionados se reproducen parcialmente abajo; sus archivos originales siguen en un repositorio privado.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="documents" aria-labelledby="documents-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Un conjunto de documentos relacionados</p>
+          <h2 id="documents-heading">Orientación, instrucciones y registros</h2>
+          <p>El punto de entrada identifica las instrucciones operativas. La orientación del proyecto se aplica a todo el trabajo, y los registros de intenciones e iteraciones describen cada incremento.</p>
+        </div>
+
+        <div class="document-map" aria-label="Relación entre los documentos de proyecto de Sencif">
+          <article class="document-card document-card-entry">
+            <p class="card-label">Punto de entrada del proyecto</p>
+            <h3><code>AGENTS.md</code></h3>
+            <p>Dirige al agente a <code>.agents/index.md</code> e indica que debe leerlo antes de trabajar.</p>
+          </article>
+          <div class="document-connector" aria-hidden="true">↓</div>
+          <article class="document-card document-card-procedure">
+            <p class="card-label">Instrucciones operativas</p>
+            <h3><code>.agents/index.md</code></h3>
+            <p>Define la secuencia de trabajo de la iteración seleccionada: leer la configuración y la intención, gestionar un plan, implementar tareas, validar los resultados y actualizar el mapa de código.</p>
+          </article>
+          <article class="document-card document-card-guidance">
+            <p class="card-label">Orientación aplicable a todo el trabajo</p>
+            <h3><code>.agents/project-definition.md</code></h3>
+            <p>Establece el propósito, los requisitos, los objetivos de calidad y las restricciones del proyecto. Orienta todas las intenciones e iteraciones; no es una fase del flujo.</p>
+          </article>
+        </div>
+
+        <div class="document-card-grid">
+          <article class="document-card">
+            <p class="card-label">Documentos de trabajo</p>
+            <h3><code>.agents/</code></h3>
+            <p>Contiene la definición del proyecto, el catálogo de intenciones, los registros de iteración, las skills de apoyo y recursos seleccionados del proyecto. Está fuera de la raíz pública del sitio.</p>
+          </article>
+          <article class="document-card">
+            <p class="card-label">Resultado deseado</p>
+            <h3>Catálogo de intenciones</h3>
+            <p>Una intención describe el resultado, el contexto del dominio, los criterios de éxito, la validación, las restricciones y las consideraciones éticas.</p>
+          </article>
+          <article class="document-card">
+            <p class="card-label">Trabajo seleccionado</p>
+            <h3><code>iterations/current.conf</code></h3>
+            <p>Indica la iteración y la intención activas y configura el flujo del plan mediante <code>first-work-plan</code> y <code>approved-plan</code>.</p>
+          </article>
+          <article class="document-card">
+            <p class="card-label">Procedimientos de apoyo</p>
+            <h3><code>.agents/skills/</code></h3>
+            <p>Contiene orientación opcional para actividades como revisar el entorno, trabajar con intenciones, documentar y consultar la trazabilidad. La invocación de una skill depende del agente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="traceability" aria-labelledby="traceability-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Sigue las evidencias</p>
+          <h2 id="traceability-heading">Requisito → caso de uso → tarea → código</h2>
+          <p>El mapa de código acumulado permite recorrer esta ruta. Este es un caso real seleccionado del desarrollo de este sitio web.</p>
+        </div>
+
+        <figure class="trace-example" id="real-example" aria-labelledby="trace-caption">
+          <p class="trace-example-label">Registro real del proyecto · iteración 2 · Sencif Web</p>
+          <ol class="trace-tree">
+            <li>
+              <a href="#source-req-002">REQ-002 · Explicar el flujo de trabajo de Sencif</a>
+              <ol>
+                <li>
+                  <a href="#source-uc-001">UC-001 · Comprender el flujo y la trazabilidad</a>
+                  <ol>
+                    <li>
+                      <a href="#source-t-001">T-001 · Crear la guía bilingüe del flujo de trabajo</a>
+                      <ol>
+                        <li><a href="../how-it-works.html">docs/how-it-works.html</a> · guía inglesa</li>
+                        <li><a href="como-funciona.html">docs/es/como-funciona.html</a> · guía española</li>
+                      </ol>
+                    </li>
+                  </ol>
+                </li>
+              </ol>
+            </li>
+          </ol>
+          <figcaption id="trace-caption">Los tres primeros enlaces abren extractos seleccionados de los registros fuente que aparecen abajo; los enlaces de código abren las páginas correspondientes de este sitio. Los documentos originales requieren acceso al repositorio.</figcaption>
+        </figure>
+
+        <div class="source-records" aria-labelledby="source-records-heading">
+          <h3 id="source-records-heading">Evidencias relacionadas con la tarea seleccionada</h3>
+          <ul class="source-record-links">
+            <li><a href="#source-validation">Extracto del informe de validación</a><span>Relaciona los criterios de éxito con las comprobaciones y los resultados observados.</span></li>
+            <li><a href="#source-components">Extracto del diagrama de componentes</a><span>Muestra los componentes y elementos de implementación de T-001.</span></li>
+            <li><a href="#source-sequence">Extracto del diagrama de secuencia</a><span>Muestra la carga de la página y el cambio de idioma de T-001.</span></li>
+            <li><a href="#source-code-map">Extracto del mapa de código acumulado</a><span>Recoge las rutas desde los requisitos hasta el código de las iteraciones completadas.</span></li>
+          </ul>
+          <p class="source-access-note">Estos son extractos seleccionados deliberadamente de registros del proyecto. Los archivos originales de <code>.agents/</code> permanecen en el repositorio privado; esta página no publica toda esa carpeta.</p>
+        </div>
+
+        <div class="selected-record-excerpts" aria-labelledby="selected-records-heading">
+          <h3 id="selected-records-heading">Extractos seleccionados de los registros</h3>
+          <article class="selected-record" id="source-req-002">
+            <h4>Requisito · REQ-002</h4>
+            <p class="source-path">Fuente: <code>.agents/project-definition.md#req-002</code></p>
+            <p>Explicar el flujo de Sencif desde la definición del proyecto y la selección de la intención hasta la planificación, implementación, pruebas, validación y actualización del mapa de código.</p>
+            <a class="record-backlink" href="#real-example">Volver a la traza</a>
+          </article>
+          <article class="selected-record" id="source-uc-001">
+            <h4>Caso de uso · UC-001</h4>
+            <p class="source-path">Fuente: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001</code></p>
+            <p>La persona visitante sigue el ciclo desde la orientación del proyecto y la intención hasta la validación y el mapa acumulado, y entiende que el mapa ayuda a localizar código que puede reutilizarse.</p>
+            <a class="record-backlink" href="#real-example">Volver a la traza</a>
+          </article>
+          <article class="selected-record" id="source-t-001">
+            <h4>Tarea · T-001</h4>
+            <p class="source-path">Fuente: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001</code></p>
+            <p>La tarea creó las guías de trabajo en inglés y español con sus etapas, modos de planificación, responsabilidades humanas y del agente, reutilización del mapa y base documental.</p>
+            <a class="record-backlink" href="#real-example">Volver a la traza</a>
+          </article>
+          <article class="selected-record" id="source-validation">
+            <h4>Informe de validación</h4>
+            <p class="source-path">Fuente: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.validation.md</code></p>
+            <p>El informe registra siete criterios de éxito cumplidos en los escenarios locales ejecutados con Edge e indica por separado que Firefox, WebKit, una auditoría WCAG completa y la publicación no se completaron.</p>
+          </article>
+          <article class="selected-record" id="source-components">
+            <h4>Diagrama de componentes de T-001</h4>
+            <p class="source-path">Fuente: <code>.agents/iterations/iteration-2/artifacts/T-001-components.puml</code> y <code>T-001-components.svg</code></p>
+            <p>El diagrama incluye las guías inglesa y española, la hoja de estilos compartida, el script selector de idioma, el logotipo y el favicon, junto con las relaciones entre documentos y recursos.</p>
+          </article>
+          <article class="selected-record" id="source-sequence">
+            <h4>Diagrama de secuencia de T-001</h4>
+            <p class="source-path">Fuente: <code>.agents/iterations/iteration-2/artifacts/T-001-sequence.puml</code> y <code>T-001-sequence.svg</code></p>
+            <p>La secuencia recorre la petición de una visitante, las respuestas de la página estática y sus recursos, el registro en el navegador del listener de enlaces de idioma y el cambio de idioma conservando el fragmento actual.</p>
+          </article>
+          <article class="selected-record" id="source-code-map">
+            <h4>Mapa de código acumulado</h4>
+            <p class="source-path">Fuente: <code>.agents/iterations/code-map.md</code></p>
+            <p>La entrada REQ-002 → UC-001 → T-001 apunta a ambas guías, <code>site.css</code>, <code>language-switcher.js</code> y los recursos de marca compartidos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section" id="iteration-records" aria-labelledby="records-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Una iteración cada vez</p>
+          <h2 id="records-heading">Qué registra cada iteración</h2>
+          <p>Los documentos describen la intención, el trabajo previsto, la implementación completada y las evidencias utilizadas para revisarla.</p>
+        </div>
+        <div class="iteration-record-grid">
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">01</span>
+            <h3><code>*.plan.md</code></h3>
+            <p>Relaciona requisitos con anclas estables de casos de uso y propone tareas técnicas identificadas.</p>
+          </article>
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">02</span>
+            <h3><code>*.tasks.md</code></h3>
+            <p>Registra cada tarea y sus casos de uso, los elementos implementados y las operaciones públicas, y enlaza sus diagramas.</p>
+          </article>
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">03</span>
+            <h3><code>*.validation.md</code></h3>
+            <p>Relaciona cada criterio de éxito con comprobaciones y resultados, incluidos fallos y trabajo que no se pudo ejecutar.</p>
+          </article>
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">04</span>
+            <h3><code>artifacts/</code></h3>
+            <p>Guarda las fuentes PlantUML editables de componentes y secuencia de cada tarea completada y sus versiones SVG de referencia.</p>
+          </article>
+          <article class="iteration-record-card iteration-record-map">
+            <span class="record-number" aria-hidden="true">05</span>
+            <h3><code>code-map.md</code></h3>
+            <p>Mantiene el árbol acumulado requisito → caso de uso → tarea → código. Leer las entradas pertinentes ayuda al agente a encontrar elementos existentes y comprobar si se pueden reutilizar.</p>
+          </article>
+        </div>
+        <aside class="guide-callout">
+          <strong>El plan y la validación cumplen propósitos distintos.</strong>
+          <p>El plan declara qué cubrirá la iteración. El registro de tareas sigue la implementación. El informe de validación muestra qué se comprobó realmente y qué queda sin verificar.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="reading-the-example" aria-labelledby="example-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Lee los registros con contexto</p>
+          <h2 id="example-heading">Una revisión del proyecto no es una release del framework</h2>
+          <p>El ejemplo seleccionado documenta cómo se desarrolló este sitio web. No afirma que el framework se haya publicado ni que todos los proyectos Sencif utilicen los mismos registros.</p>
+        </div>
+        <div class="example-context-grid">
+          <article class="example-context-card">
+            <h3>Registros reales seleccionados</h3>
+            <p>La traza anterior reproduce de forma seleccionada registros de la iteración 2 disponibles en el árbol de trabajo de Sencif Web basado en <code>2260dfa</code>, consultado el <time datetime="2026-11-29">29 de noviembre de 2026</time>. Los archivos originales permanecen en el repositorio privado.</p>
+          </article>
+          <article class="example-context-card">
+            <h3>Estructura explicativa</h3>
+            <p>Las tarjetas y los resúmenes de registros de esta página explican la función de cada documento. Son una guía del material fuente, no sustituyen las instrucciones ni los registros completos de un proyecto.</p>
+          </article>
+        </div>
+        <p class="guide-normative-note">Para un proyecto concreto, sigue su propio <code>AGENTS.md</code>, sus instrucciones operativas y su definición. Esta guía describe los documentos disponibles en la revisión de Sencif Web indicada.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Sencillez · Iteración · Trazabilidad</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Repositorio oficial</a>
+      <span id="footer-repository-status" class="sr-only">El repositorio del framework Sencif es privado; el acceso está restringido.</span>
+    </div>
+  </footer>
+</body>
+</html>

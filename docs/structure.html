@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>How Sencif documents fit together | Sencif</title>
+  <meta name="description" content="Understand Sencif's project documents, iteration records and traceability from requirement to code.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/structure.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/structure.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/estructura.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/structure.html">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Sencif home">
+        <img src="assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#about">What is Sencif</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="structure.html" aria-current="page">Structure</a>
+        <span class="nav-pending"><span>Skills</span><small>Coming soon</small></span>
+        <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+      </nav>
+      <nav class="language-switcher desktop-language" aria-label="Language">
+        <span lang="en" aria-current="page">EN</span>
+        <a href="es/estructura.html" lang="es" hreflang="es" data-language-link>ES</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Mobile navigation">
+            <a href="index.html#about">What is Sencif</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="structure.html" aria-current="page">Structure</a>
+            <span class="nav-pending"><span>Skills</span><small>Coming soon</small></span>
+            <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">The Sencif framework repository is private; access is restricted.</span>
+
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title">
+      <div class="shell guide-hero-content">
+        <p class="guide-eyebrow">A field guide to REQ-004</p>
+        <h1 id="guide-title">How Sencif documents fit together</h1>
+        <p class="guide-lede">Each document has a distinct job. Together they keep project direction, an intended outcome, implementation work and its evidence connected.</p>
+        <div class="guide-hero-actions">
+          <a class="button button-primary" href="#documents">Explore the documents</a>
+          <a class="button button-secondary" href="#traceability">Follow a real trace</a>
+        </div>
+        <p class="guide-reference">Documentation basis: the Sencif Web working copy based on revision <code>2260dfa</code>, reviewed on <time datetime="2026-11-29">29 November 2026</time>. This is a project revision, not a Sencif release. Selected iteration records are excerpted below; their original files remain in a private repository.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="documents" aria-labelledby="documents-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">A connected document set</p>
+          <h2 id="documents-heading">Direction, instructions and records</h2>
+          <p>The entry point identifies the operational instructions. Project-wide guidance applies across the work, while intention and iteration records describe each increment.</p>
+        </div>
+
+        <div class="document-map" aria-label="How Sencif project documents relate">
+          <article class="document-card document-card-entry">
+            <p class="card-label">Project entry point</p>
+            <h3><code>AGENTS.md</code></h3>
+            <p>Points the agent to <code>.agents/index.md</code> and requires it to be read before work begins.</p>
+          </article>
+          <div class="document-connector" aria-hidden="true">↓</div>
+          <article class="document-card document-card-procedure">
+            <p class="card-label">Operational instructions</p>
+            <h3><code>.agents/index.md</code></h3>
+            <p>Defines the work sequence for the selected iteration: read its configuration and intention, manage a plan, implement tasks, validate results and update the code map.</p>
+          </article>
+          <article class="document-card document-card-guidance">
+            <p class="card-label">Guidance across all work</p>
+            <h3><code>.agents/project-definition.md</code></h3>
+            <p>States the project's purpose, requirements, quality goals and constraints. It guides every intention and iteration; it is not a workflow stage.</p>
+          </article>
+        </div>
+
+        <div class="document-card-grid">
+          <article class="document-card">
+            <p class="card-label">Working documents</p>
+            <h3><code>.agents/</code></h3>
+            <p>Holds the project definition, intention catalog, iteration records, supporting skills and selected project resources. It is separate from the public website root.</p>
+          </article>
+          <article class="document-card">
+            <p class="card-label">Desired outcome</p>
+            <h3>Intention catalog</h3>
+            <p>An intention describes the outcome, domain context, success criteria, validation, constraints and ethical considerations.</p>
+          </article>
+          <article class="document-card">
+            <p class="card-label">Selected work</p>
+            <h3><code>iterations/current.conf</code></h3>
+            <p>Names the active iteration and intention and sets the plan workflow through <code>first-work-plan</code> and <code>approved-plan</code>.</p>
+          </article>
+          <article class="document-card">
+            <p class="card-label">Supporting procedures</p>
+            <h3><code>.agents/skills/</code></h3>
+            <p>Contains optional guidance for activities such as environment checks, intention work, documentation and traceability queries. A skill's invocation depends on the agent.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="traceability" aria-labelledby="traceability-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Follow the evidence</p>
+          <h2 id="traceability-heading">Requirement → use case → task → code</h2>
+          <p>The cumulative code map makes this path navigable. Here is one real, selected trace from the development of this website.</p>
+        </div>
+
+        <figure class="trace-example" id="real-example" aria-labelledby="trace-caption">
+          <p class="trace-example-label">Real project record · iteration 2 · Sencif Web</p>
+          <ol class="trace-tree">
+            <li>
+              <a href="#source-req-002">REQ-002 · Explain the Sencif workflow</a>
+              <ol>
+                <li>
+                  <a href="#source-uc-001">UC-001 · Understand the workflow and traceability</a>
+                  <ol>
+                    <li>
+                      <a href="#source-t-001">T-001 · Create the bilingual workflow guide</a>
+                      <ol>
+                        <li><a href="how-it-works.html">docs/how-it-works.html</a> · English guide</li>
+                        <li><a href="es/como-funciona.html">docs/es/como-funciona.html</a> · Spanish guide</li>
+                      </ol>
+                    </li>
+                  </ol>
+                </li>
+              </ol>
+            </li>
+          </ol>
+          <figcaption id="trace-caption">The first three links open curated excerpts from the selected source records below; the code links open the corresponding pages on this site. The original project records require repository access.</figcaption>
+        </figure>
+
+        <div class="source-records" aria-labelledby="source-records-heading">
+          <h3 id="source-records-heading">Related evidence for the selected task</h3>
+          <ul class="source-record-links">
+            <li><a href="#source-validation">Validation report excerpt</a><span>Maps success criteria to checks and observed results.</span></li>
+            <li><a href="#source-components">Component diagram excerpt</a><span>Shows the components and implementation elements involved in T-001.</span></li>
+            <li><a href="#source-sequence">Sequence diagram excerpt</a><span>Shows the page loading and language-switching interactions for T-001.</span></li>
+            <li><a href="#source-code-map">Cumulative code map excerpt</a><span>Collects requirement-to-code paths across completed iterations.</span></li>
+          </ul>
+          <p class="source-access-note">These are deliberately selected excerpts from project records. The original files in <code>.agents/</code> remain in the private source repository; this page does not expose that directory.</p>
+        </div>
+
+        <div class="selected-record-excerpts" aria-labelledby="selected-records-heading">
+          <h3 id="selected-records-heading">Selected record excerpts</h3>
+          <article class="selected-record" id="source-req-002">
+            <h4>Requirement · REQ-002</h4>
+            <p class="source-path">Source: <code>.agents/project-definition.md#req-002</code></p>
+            <p>Explain the Sencif workflow from project definition and intention selection through planning, implementation, testing, validation and code-map updates.</p>
+            <a class="record-backlink" href="#real-example">Back to the trace</a>
+          </article>
+          <article class="selected-record" id="source-uc-001">
+            <h4>Use case · UC-001</h4>
+            <p class="source-path">Source: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001</code></p>
+            <p>The visitor follows the cycle from project guidance and intention to validation and the cumulative map, and learns that the map helps locate code that may be reused.</p>
+            <a class="record-backlink" href="#real-example">Back to the trace</a>
+          </article>
+          <article class="selected-record" id="source-t-001">
+            <h4>Task · T-001</h4>
+            <p class="source-path">Source: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001</code></p>
+            <p>The task created the English and Spanish workflow guides with the stages, planning modes, human and agent responsibilities, map reuse and documentary basis.</p>
+            <a class="record-backlink" href="#real-example">Back to the trace</a>
+          </article>
+          <article class="selected-record" id="source-validation">
+            <h4>Validation report</h4>
+            <p class="source-path">Source: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.validation.md</code></p>
+            <p>The report records seven success criteria as met in the executed local Edge scenarios and separately lists Firefox, WebKit, a full WCAG audit and publication as not completed.</p>
+          </article>
+          <article class="selected-record" id="source-components">
+            <h4>T-001 component diagram</h4>
+            <p class="source-path">Source: <code>.agents/iterations/iteration-2/artifacts/T-001-components.puml</code> and <code>T-001-components.svg</code></p>
+            <p>The diagram includes the English and Spanish guide documents, the shared stylesheet, language-switcher script, logo and favicon, and their document and asset relationships.</p>
+          </article>
+          <article class="selected-record" id="source-sequence">
+            <h4>T-001 sequence diagram</h4>
+            <p class="source-path">Source: <code>.agents/iterations/iteration-2/artifacts/T-001-sequence.puml</code> and <code>T-001-sequence.svg</code></p>
+            <p>The sequence follows a visitor request, the static page and asset responses, the browser registering the language-link listener, and a language change that preserves the current section fragment.</p>
+          </article>
+          <article class="selected-record" id="source-code-map">
+            <h4>Cumulative code map</h4>
+            <p class="source-path">Source: <code>.agents/iterations/code-map.md</code></p>
+            <p>The REQ-002 → UC-001 → T-001 entry points to both guide pages, <code>site.css</code>, <code>language-switcher.js</code> and the shared brand assets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section" id="iteration-records" aria-labelledby="records-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">One iteration at a time</p>
+          <h2 id="records-heading">What each iteration records</h2>
+          <p>The documents describe intent, planned work, completed implementation and the evidence used to review it.</p>
+        </div>
+        <div class="iteration-record-grid">
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">01</span>
+            <h3><code>*.plan.md</code></h3>
+            <p>Connects requirements to stable use-case anchors and proposes identified technical tasks.</p>
+          </article>
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">02</span>
+            <h3><code>*.tasks.md</code></h3>
+            <p>Tracks each task and its use cases, records the implemented elements and public operations, and links its diagrams.</p>
+          </article>
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">03</span>
+            <h3><code>*.validation.md</code></h3>
+            <p>Relates each success criterion to checks and results, including failures and work that could not be executed.</p>
+          </article>
+          <article class="iteration-record-card">
+            <span class="record-number" aria-hidden="true">04</span>
+            <h3><code>artifacts/</code></h3>
+            <p>Stores each completed task's editable PlantUML component and sequence sources and their SVG references.</p>
+          </article>
+          <article class="iteration-record-card iteration-record-map">
+            <span class="record-number" aria-hidden="true">05</span>
+            <h3><code>code-map.md</code></h3>
+            <p>Maintains the cumulative REQ → UC → task → code tree. Reading the relevant entries helps the agent find existing elements to check for reuse.</p>
+          </article>
+        </div>
+        <aside class="guide-callout">
+          <strong>Plans and validation serve different purposes.</strong>
+          <p>The plan states what the iteration intends to cover. The task record follows implementation. The validation report shows what was actually checked and what remains unverified.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="reading-the-example" aria-labelledby="example-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Read records with context</p>
+          <h2 id="example-heading">A project revision is not a framework release</h2>
+          <p>The selected example documents how this website was developed. It does not claim that the framework has been released or that every Sencif project uses the same records.</p>
+        </div>
+        <div class="example-context-grid">
+          <article class="example-context-card">
+            <h3>Selected real records</h3>
+            <p>The trace above is a curated excerpt of iteration 2 records available in the Sencif Web working copy based on <code>2260dfa</code>, reviewed on <time datetime="2026-11-29">29 November 2026</time>. The original files remain in the private source repository.</p>
+          </article>
+          <article class="example-context-card">
+            <h3>Explanatory structure</h3>
+            <p>The document cards and record summaries on this page explain each document's role. They are a guide to the source material, not replacements for a project's instructions or complete records.</p>
+          </article>
+        </div>
+        <p class="guide-normative-note">For a particular project, follow its own <code>AGENTS.md</code>, operational instructions and project definition. This guide describes the documents available in the referenced Sencif Web revision.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Simplicity · Iteration · Traceability</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
+      <span id="footer-repository-status" class="sr-only">The Sencif framework repository is private; access is restricted.</span>
+    </div>
+  </footer>
+</body>
+</html>

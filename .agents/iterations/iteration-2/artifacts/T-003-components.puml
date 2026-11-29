@@ -1,0 +1,34 @@
+@startuml
+title T-003 — Componentes revisados en la validación bilingüe
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+component "Playwright CLI" as Playwright
+component "Navegador de prueba" as Browser
+component "Servidor HTTP local" as Host
+component "Portada inglesa\n[docs/index.html]\nIdioma, contenido y navegación" as HomeEN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\nIdioma, contenido y navegación" as HomeES [[../../../../docs/es/index.html]]
+component "Guía inglesa\n[docs/how-it-works.html]\nModos, ejemplos y enlaces" as GuideEN [[../../../../docs/how-it-works.html]]
+component "Guía española\n[docs/es/como-funciona.html]\nModos, ejemplos y enlaces" as GuideES [[../../../../docs/es/como-funciona.html]]
+component "Estilos\n[docs/assets/site.css]\nDiseño y desbordamiento por viewport" as CSS [[../../../../docs/assets/site.css]]
+component "Selector\n[docs/assets/language-switcher.js]\nListener click y conservación de fragmento" as JS [[../../../../docs/assets/language-switcher.js]]
+
+Playwright --> Browser : open, goto, resize, snapshot y click
+Browser --> Host : solicitudes HTTP de páginas y recursos
+Host ..> HomeEN : sirve documento inglés
+Host ..> HomeES : sirve documento español
+Host ..> GuideEN : sirve documento inglés
+Host ..> GuideES : sirve documento español
+HomeEN ..> CSS : referencia stylesheet
+HomeES ..> CSS : referencia stylesheet
+GuideEN ..> CSS : referencia stylesheet
+GuideES ..> CSS : referencia stylesheet
+HomeEN ..> JS : carga según HTML
+HomeES ..> JS : carga según HTML
+GuideEN ..> JS : carga según HTML
+GuideES ..> JS : carga según HTML
+Browser ..> CSS : aplica reglas del viewport
+Browser ..> JS : ejecuta listener de idioma
+@enduml

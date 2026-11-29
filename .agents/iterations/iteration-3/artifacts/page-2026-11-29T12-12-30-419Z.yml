@@ -1,0 +1,259 @@
+- generic [active] [ref=f23e1]:
+  - link "Saltar al contenido" [ref=f23e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f23e3]:
+    - generic [ref=f23e4]:
+      - link "Inicio de Sencif" [ref=f23e5] [cursor=pointer]:
+        - /url: index.html#top
+        - img "Sencif" [ref=f23e6]
+      - navigation "Idioma" [ref=f23e7]:
+        - generic [ref=f23e8]: ES
+        - link "EN" [ref=f23e9] [cursor=pointer]:
+          - /url: ../structure.html
+      - group [ref=f23e10]:
+        - generic "Abrir menú de navegación" [ref=f23e11] [cursor=pointer]
+  - generic [ref=f23e17]: El repositorio del framework Sencif es privado; el acceso está restringido.
+  - main [ref=f23e18]:
+    - region "Cómo se relacionan los documentos de Sencif" [ref=f23e19]:
+      - generic [ref=f23e20]:
+        - paragraph [ref=f23e21]: Guía para REQ-004
+        - heading "Cómo se relacionan los documentos de Sencif" [level=1] [ref=f23e22]
+        - paragraph [ref=f23e23]: Cada documento cumple una función distinta. Juntos mantienen conectados la orientación del proyecto, el resultado deseado, el trabajo de implementación y sus evidencias.
+        - generic [ref=f23e24]:
+          - link "Conocer los documentos" [ref=f23e25] [cursor=pointer]:
+            - /url: "#documents"
+          - link "Seguir un caso real" [ref=f23e26] [cursor=pointer]:
+            - /url: "#traceability"
+        - paragraph [ref=f23e27]:
+          - text: "Base documental: árbol de trabajo de Sencif Web basado en la revisión"
+          - code [ref=f23e28]: 2260dfa
+          - text: ", consultado el"
+          - time [ref=f23e29]: 29 de noviembre de 2026
+          - text: . Es una revisión del proyecto, no una release de Sencif. Los registros seleccionados se reproducen parcialmente abajo; sus archivos originales siguen en un repositorio privado.
+    - region "Orientación, instrucciones y registros" [ref=f23e30]:
+      - generic [ref=f23e31]:
+        - generic [ref=f23e32]:
+          - paragraph [ref=f23e33]: Un conjunto de documentos relacionados
+          - heading "Orientación, instrucciones y registros" [level=2] [ref=f23e34]
+          - paragraph [ref=f23e35]: El punto de entrada identifica las instrucciones operativas. La orientación del proyecto se aplica a todo el trabajo, y los registros de intenciones e iteraciones describen cada incremento.
+        - generic "Relación entre los documentos de proyecto de Sencif" [ref=f23e36]:
+          - article [ref=f23e37]:
+            - paragraph [ref=f23e38]: Punto de entrada del proyecto
+            - heading [level=3] [ref=f23e39]:
+              - code [ref=f23e40]: AGENTS.md
+            - paragraph [ref=f23e41]:
+              - text: Dirige al agente a
+              - code [ref=f23e42]: .agents/index.md
+              - text: e indica que debe leerlo antes de trabajar.
+          - generic [aria-hidden] [ref=f23e43]: ↓
+          - article [ref=f23e44]:
+            - paragraph [ref=f23e45]: Instrucciones operativas
+            - heading [level=3] [ref=f23e46]:
+              - code [ref=f23e47]: .agents/index.md
+            - paragraph [ref=f23e48]: "Define la secuencia de trabajo de la iteración seleccionada: leer la configuración y la intención, gestionar un plan, implementar tareas, validar los resultados y actualizar el mapa de código."
+          - article [ref=f23e49]:
+            - paragraph [ref=f23e50]: Orientación aplicable a todo el trabajo
+            - heading [level=3] [ref=f23e51]:
+              - code [ref=f23e52]: .agents/project-definition.md
+            - paragraph [ref=f23e53]: Establece el propósito, los requisitos, los objetivos de calidad y las restricciones del proyecto. Orienta todas las intenciones e iteraciones; no es una fase del flujo.
+        - generic [ref=f23e54]:
+          - article [ref=f23e55]:
+            - paragraph [ref=f23e56]: Documentos de trabajo
+            - heading [level=3] [ref=f23e57]:
+              - code [ref=f23e58]: .agents/
+            - paragraph [ref=f23e59]: Contiene la definición del proyecto, el catálogo de intenciones, los registros de iteración, las skills de apoyo y recursos seleccionados del proyecto. Está fuera de la raíz pública del sitio.
+          - article [ref=f23e60]:
+            - paragraph [ref=f23e61]: Resultado deseado
+            - heading "Catálogo de intenciones" [level=3] [ref=f23e62]
+            - paragraph [ref=f23e63]: Una intención describe el resultado, el contexto del dominio, los criterios de éxito, la validación, las restricciones y las consideraciones éticas.
+          - article [ref=f23e64]:
+            - paragraph [ref=f23e65]: Trabajo seleccionado
+            - heading [level=3] [ref=f23e66]:
+              - code [ref=f23e67]: iterations/current.conf
+            - paragraph [ref=f23e68]:
+              - text: Indica la iteración y la intención activas y configura el flujo del plan mediante
+              - code [ref=f23e69]: first-work-plan
+              - text: "y"
+              - code [ref=f23e70]: approved-plan
+              - text: .
+          - article [ref=f23e71]:
+            - paragraph [ref=f23e72]: Procedimientos de apoyo
+            - heading [level=3] [ref=f23e73]:
+              - code [ref=f23e74]: .agents/skills/
+            - paragraph [ref=f23e75]: Contiene orientación opcional para actividades como revisar el entorno, trabajar con intenciones, documentar y consultar la trazabilidad. La invocación de una skill depende del agente.
+    - region "Requisito → caso de uso → tarea → código" [ref=f23e76]:
+      - generic [ref=f23e77]:
+        - generic [ref=f23e78]:
+          - paragraph [ref=f23e79]: Sigue las evidencias
+          - heading "Requisito → caso de uso → tarea → código" [level=2] [ref=f23e80]
+          - paragraph [ref=f23e81]: El mapa de código acumulado permite recorrer esta ruta. Este es un caso real seleccionado del desarrollo de este sitio web.
+        - figure "Los tres primeros enlaces abren extractos seleccionados de los registros fuente que aparecen abajo; los enlaces de código abren las páginas correspondientes de este sitio. Los documentos originales requieren acceso al repositorio." [ref=f23e82]:
+          - paragraph [ref=f23e83]: Registro real del proyecto · iteración 2 · Sencif Web
+          - list [ref=f23e84]:
+            - listitem [ref=f23e85]:
+              - link "REQ-002 · Explicar el flujo de trabajo de Sencif" [ref=f23e86] [cursor=pointer]:
+                - /url: "#source-req-002"
+              - list [ref=f23e87]:
+                - listitem [ref=f23e88]:
+                  - link "UC-001 · Comprender el flujo y la trazabilidad" [ref=f23e89] [cursor=pointer]:
+                    - /url: "#source-uc-001"
+                  - list [ref=f23e90]:
+                    - listitem [ref=f23e91]:
+                      - link "T-001 · Crear la guía bilingüe del flujo de trabajo" [ref=f23e92] [cursor=pointer]:
+                        - /url: "#source-t-001"
+                      - list [ref=f23e93]:
+                        - listitem [ref=f23e94]:
+                          - link "docs/how-it-works.html" [ref=f23e95] [cursor=pointer]:
+                            - /url: ../how-it-works.html
+                          - text: · guía inglesa
+                        - listitem [ref=f23e96]:
+                          - link "docs/es/como-funciona.html" [ref=f23e97] [cursor=pointer]:
+                            - /url: como-funciona.html
+                          - text: · guía española
+        - generic [ref=f23e99]:
+          - heading "Evidencias relacionadas con la tarea seleccionada" [level=3] [ref=f23e100]
+          - list [ref=f23e101]:
+            - listitem [ref=f23e102]:
+              - link "Extracto del informe de validación" [ref=f23e103] [cursor=pointer]:
+                - /url: "#source-validation"
+              - generic [ref=f23e104]: Relaciona los criterios de éxito con las comprobaciones y los resultados observados.
+            - listitem [ref=f23e105]:
+              - link "Extracto del diagrama de componentes" [ref=f23e106] [cursor=pointer]:
+                - /url: "#source-components"
+              - generic [ref=f23e107]: Muestra los componentes y elementos de implementación de T-001.
+            - listitem [ref=f23e108]:
+              - link "Extracto del diagrama de secuencia" [ref=f23e109] [cursor=pointer]:
+                - /url: "#source-sequence"
+              - generic [ref=f23e110]: Muestra la carga de la página y el cambio de idioma de T-001.
+            - listitem [ref=f23e111]:
+              - link "Extracto del mapa de código acumulado" [ref=f23e112] [cursor=pointer]:
+                - /url: "#source-code-map"
+              - generic [ref=f23e113]: Recoge las rutas desde los requisitos hasta el código de las iteraciones completadas.
+          - paragraph [ref=f23e114]:
+            - text: Estos son extractos seleccionados deliberadamente de registros del proyecto. Los archivos originales de
+            - code [ref=f23e115]: .agents/
+            - text: permanecen en el repositorio privado; esta página no publica toda esa carpeta.
+        - generic [ref=f23e116]:
+          - heading "Extractos seleccionados de los registros" [level=3] [ref=f23e117]
+          - article [ref=f23e118]:
+            - heading "Requisito · REQ-002" [level=4] [ref=f23e119]
+            - paragraph [ref=f23e120]:
+              - text: "Fuente:"
+              - code [ref=f23e121]: .agents/project-definition.md#req-002
+            - paragraph [ref=f23e122]: Explicar el flujo de Sencif desde la definición del proyecto y la selección de la intención hasta la planificación, implementación, pruebas, validación y actualización del mapa de código.
+            - link "Volver a la traza" [ref=f23e123] [cursor=pointer]:
+              - /url: "#real-example"
+          - article [ref=f23e124]:
+            - heading "Caso de uso · UC-001" [level=4] [ref=f23e125]
+            - paragraph [ref=f23e126]:
+              - text: "Fuente:"
+              - code [ref=f23e127]: .agents/iterations/iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001
+            - paragraph [ref=f23e128]: La persona visitante sigue el ciclo desde la orientación del proyecto y la intención hasta la validación y el mapa acumulado, y entiende que el mapa ayuda a localizar código que puede reutilizarse.
+            - link "Volver a la traza" [ref=f23e129] [cursor=pointer]:
+              - /url: "#real-example"
+          - article [ref=f23e130]:
+            - heading "Tarea · T-001" [level=4] [ref=f23e131]
+            - paragraph [ref=f23e132]:
+              - text: "Fuente:"
+              - code [ref=f23e133]: .agents/iterations/iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001
+            - paragraph [ref=f23e134]: La tarea creó las guías de trabajo en inglés y español con sus etapas, modos de planificación, responsabilidades humanas y del agente, reutilización del mapa y base documental.
+            - link "Volver a la traza" [ref=f23e135] [cursor=pointer]:
+              - /url: "#real-example"
+          - article [ref=f23e136]:
+            - heading "Informe de validación" [level=4] [ref=f23e137]
+            - paragraph [ref=f23e138]:
+              - text: "Fuente:"
+              - code [ref=f23e139]: .agents/iterations/iteration-2/ciclo-de-trabajo-sencif.validation.md
+            - paragraph [ref=f23e140]: El informe registra siete criterios de éxito cumplidos en los escenarios locales ejecutados con Edge e indica por separado que Firefox, WebKit, una auditoría WCAG completa y la publicación no se completaron.
+          - article [ref=f23e141]:
+            - heading "Diagrama de componentes de T-001" [level=4] [ref=f23e142]
+            - paragraph [ref=f23e143]:
+              - text: "Fuente:"
+              - code [ref=f23e144]: .agents/iterations/iteration-2/artifacts/T-001-components.puml
+              - text: "y"
+              - code [ref=f23e145]: T-001-components.svg
+            - paragraph [ref=f23e146]: El diagrama incluye las guías inglesa y española, la hoja de estilos compartida, el script selector de idioma, el logotipo y el favicon, junto con las relaciones entre documentos y recursos.
+          - article [ref=f23e147]:
+            - heading "Diagrama de secuencia de T-001" [level=4] [ref=f23e148]
+            - paragraph [ref=f23e149]:
+              - text: "Fuente:"
+              - code [ref=f23e150]: .agents/iterations/iteration-2/artifacts/T-001-sequence.puml
+              - text: "y"
+              - code [ref=f23e151]: T-001-sequence.svg
+            - paragraph [ref=f23e152]: La secuencia recorre la petición de una visitante, las respuestas de la página estática y sus recursos, el registro en el navegador del listener de enlaces de idioma y el cambio de idioma conservando el fragmento actual.
+          - article [ref=f23e153]:
+            - heading "Mapa de código acumulado" [level=4] [ref=f23e154]
+            - paragraph [ref=f23e155]:
+              - text: "Fuente:"
+              - code [ref=f23e156]: .agents/iterations/code-map.md
+            - paragraph [ref=f23e157]:
+              - text: La entrada REQ-002 → UC-001 → T-001 apunta a ambas guías,
+              - code [ref=f23e158]: site.css
+              - text: ","
+              - code [ref=f23e159]: language-switcher.js
+              - text: y los recursos de marca compartidos.
+    - region "Qué registra cada iteración" [ref=f23e160]:
+      - generic [ref=f23e161]:
+        - generic [ref=f23e162]:
+          - paragraph [ref=f23e163]: Una iteración cada vez
+          - heading "Qué registra cada iteración" [level=2] [ref=f23e164]
+          - paragraph [ref=f23e165]: Los documentos describen la intención, el trabajo previsto, la implementación completada y las evidencias utilizadas para revisarla.
+        - generic [ref=f23e166]:
+          - article [ref=f23e167]:
+            - generic [aria-hidden] [ref=f23e168]: "01"
+            - heading [level=3] [ref=f23e169]:
+              - code [ref=f23e170]: "*.plan.md"
+            - paragraph [ref=f23e171]: Relaciona requisitos con anclas estables de casos de uso y propone tareas técnicas identificadas.
+          - article [ref=f23e172]:
+            - generic [aria-hidden] [ref=f23e173]: "02"
+            - heading [level=3] [ref=f23e174]:
+              - code [ref=f23e175]: "*.tasks.md"
+            - paragraph [ref=f23e176]: Registra cada tarea y sus casos de uso, los elementos implementados y las operaciones públicas, y enlaza sus diagramas.
+          - article [ref=f23e177]:
+            - generic [aria-hidden] [ref=f23e178]: "03"
+            - heading [level=3] [ref=f23e179]:
+              - code [ref=f23e180]: "*.validation.md"
+            - paragraph [ref=f23e181]: Relaciona cada criterio de éxito con comprobaciones y resultados, incluidos fallos y trabajo que no se pudo ejecutar.
+          - article [ref=f23e182]:
+            - generic [aria-hidden] [ref=f23e183]: "04"
+            - heading [level=3] [ref=f23e184]:
+              - code [ref=f23e185]: artifacts/
+            - paragraph [ref=f23e186]: Guarda las fuentes PlantUML editables de componentes y secuencia de cada tarea completada y sus versiones SVG de referencia.
+          - article [ref=f23e187]:
+            - generic [aria-hidden] [ref=f23e188]: "05"
+            - heading [level=3] [ref=f23e189]:
+              - code [ref=f23e190]: code-map.md
+            - paragraph [ref=f23e191]: Mantiene el árbol acumulado requisito → caso de uso → tarea → código. Leer las entradas pertinentes ayuda al agente a encontrar elementos existentes y comprobar si se pueden reutilizar.
+        - complementary [ref=f23e192]:
+          - strong [ref=f23e193]: El plan y la validación cumplen propósitos distintos.
+          - paragraph [ref=f23e194]: El plan declara qué cubrirá la iteración. El registro de tareas sigue la implementación. El informe de validación muestra qué se comprobó realmente y qué queda sin verificar.
+    - region "Una revisión del proyecto no es una release del framework" [ref=f23e195]:
+      - generic [ref=f23e196]:
+        - generic [ref=f23e197]:
+          - paragraph [ref=f23e198]: Lee los registros con contexto
+          - heading "Una revisión del proyecto no es una release del framework" [level=2] [ref=f23e199]
+          - paragraph [ref=f23e200]: El ejemplo seleccionado documenta cómo se desarrolló este sitio web. No afirma que el framework se haya publicado ni que todos los proyectos Sencif utilicen los mismos registros.
+        - generic [ref=f23e201]:
+          - article [ref=f23e202]:
+            - heading "Registros reales seleccionados" [level=3] [ref=f23e203]
+            - paragraph [ref=f23e204]:
+              - text: La traza anterior reproduce de forma seleccionada registros de la iteración 2 disponibles en el árbol de trabajo de Sencif Web basado en
+              - code [ref=f23e205]: 2260dfa
+              - text: ", consultado el"
+              - time [ref=f23e206]: 29 de noviembre de 2026
+              - text: . Los archivos originales permanecen en el repositorio privado.
+          - article [ref=f23e207]:
+            - heading "Estructura explicativa" [level=3] [ref=f23e208]
+            - paragraph [ref=f23e209]: Las tarjetas y los resúmenes de registros de esta página explican la función de cada documento. Son una guía del material fuente, no sustituyen las instrucciones ni los registros completos de un proyecto.
+        - paragraph [ref=f23e210]:
+          - text: Para un proyecto concreto, sigue su propio
+          - code [ref=f23e211]: AGENTS.md
+          - text: ", sus instrucciones operativas y su definición. Esta guía describe los documentos disponibles en la revisión de Sencif Web indicada."
+  - contentinfo [ref=f23e212]:
+    - generic [ref=f23e213]:
+      - link "Sencif" [ref=f23e214] [cursor=pointer]:
+        - /url: index.html#top
+      - paragraph [ref=f23e215]: Sencillez · Iteración · Trazabilidad
+      - link "Repositorio oficial" [ref=f23e216] [cursor=pointer]:
+        - /url: https://github.com/Sencif/Sencif
+      - generic [ref=f23e217]: El repositorio del framework Sencif es privado; el acceso está restringido.

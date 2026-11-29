@@ -56,6 +56,7 @@ summary:focus-visible {
 .site-header a:focus-visible,
 .site-header summary:focus-visible,
 .hero a:focus-visible,
+.guide-hero a:focus-visible,
 .site-footer a:focus-visible {
   outline-color: var(--cyan);
 }
@@ -146,6 +147,10 @@ summary:focus-visible {
   line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
+}
+
+.desktop-nav a[aria-current="page"] {
+  color: var(--cyan);
 }
 
 .desktop-nav a:hover {
@@ -792,6 +797,755 @@ summary:focus-visible {
   text-decoration: none;
 }
 
+.upcoming-card h3 a {
+  text-decoration: none;
+}
+
+.upcoming-card h3 a:hover {
+  color: var(--text-blue);
+  text-decoration: underline;
+}
+
+.guide-main {
+  background: #f7faff;
+}
+
+.guide-hero {
+  padding: clamp(3.8rem, 7vw, 6.2rem) 0;
+  color: var(--white);
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(0, 217, 239, 0.18), transparent 36rem),
+    linear-gradient(135deg, #09234a, #031128 78%);
+}
+
+.guide-hero-content {
+  max-width: 60rem;
+}
+
+.guide-eyebrow {
+  margin: 0;
+  color: var(--cyan);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.guide-hero h1 {
+  margin: 0.55rem auto 0.85rem;
+  font-size: clamp(2.7rem, 6vw, 4.4rem);
+  font-weight: 780;
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.guide-lede {
+  max-width: 48rem;
+  margin: 0 auto;
+  color: rgba(247, 250, 255, 0.88);
+  font-size: clamp(1.08rem, 2vw, 1.35rem);
+  line-height: 1.55;
+  text-wrap: balance;
+}
+
+.guide-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 1.7rem;
+}
+
+.guide-reference {
+  max-width: 52rem;
+  margin: 1.7rem auto 0;
+  color: rgba(232, 241, 255, 0.78);
+  font-size: 0.84rem;
+}
+
+.guide-reference code {
+  color: var(--white);
+}
+
+.guide-section {
+  padding: clamp(3.7rem, 7vw, 6rem) 0;
+  scroll-margin-top: 5.8rem;
+}
+
+.guide-section-tinted {
+  background:
+    radial-gradient(ellipse at 85% 10%, rgba(8, 125, 245, 0.08), transparent 30rem),
+    #edf4fd;
+}
+
+.guide-section-heading {
+  max-width: 52rem;
+  margin: 0 auto 2.1rem;
+  text-align: center;
+}
+
+.guide-section-heading h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 760;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.guide-section-heading > p:last-child {
+  max-width: 46rem;
+  margin: 0.9rem auto 0;
+  color: var(--muted);
+  font-size: 1.06rem;
+}
+
+.guide-reference-grid,
+.mode-grid,
+.responsibility-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.guide-reference-card,
+.mode-card,
+.responsibility-card {
+  min-width: 0;
+  padding: clamp(1.2rem, 2.5vw, 1.7rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  box-shadow: 0 14px 36px rgba(23, 59, 103, 0.055);
+}
+
+.guide-reference-card {
+  border-top: 3px solid var(--cyan);
+}
+
+.guide-reference-procedure {
+  border-top-color: var(--blue);
+}
+
+.guide-reference-card h3,
+.responsibility-card h3 {
+  margin: 0.15rem 0 0;
+  color: var(--ink);
+  font-size: 1.22rem;
+  line-height: 1.3;
+}
+
+.guide-reference-card p:last-child {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+}
+
+.guide-reference-card code,
+.mode-card code,
+.config-example code,
+.responsibility-card code,
+.workflow-diagram code {
+  overflow-wrap: anywhere;
+}
+
+.workflow-figure {
+  margin: 2rem 0 0;
+}
+
+.workflow-diagram {
+  position: relative;
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workflow-diagram::before {
+  position: absolute;
+  top: 2rem;
+  bottom: 2rem;
+  left: 1.48rem;
+  border-left: 2px solid #a9c9ee;
+  content: "";
+}
+
+.workflow-diagram li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.8rem;
+  min-width: 0;
+}
+
+.workflow-step-marker {
+  z-index: 1;
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  color: var(--text-blue);
+  background: #e6f2ff;
+  border: 2px solid #9bc6fa;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 850;
+}
+
+.workflow-diagram li > div {
+  min-width: 0;
+  padding: 1rem 1.2rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  box-shadow: 0 10px 28px rgba(23, 59, 103, 0.045);
+}
+
+.workflow-diagram h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.16rem;
+  line-height: 1.3;
+}
+
+.workflow-diagram p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.role-chip {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.65rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.role-person {
+  color: #194e85;
+  background: #e6f2ff;
+}
+
+.role-agent {
+  color: #2e467c;
+  background: #efefff;
+}
+
+.workflow-figure figcaption,
+.config-example figcaption {
+  margin-top: 0.8rem;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.guide-callout {
+  margin-top: 1.4rem;
+  padding: 1.15rem 1.35rem;
+  color: #173b63;
+  background: #e5f6fb;
+  border-left: 4px solid #0088a8;
+  border-radius: 0.3rem 0.8rem 0.8rem 0.3rem;
+}
+
+.guide-callout p {
+  margin: 0.25rem 0 0;
+}
+
+.mode-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.mode-card-heading {
+  padding: 1.35rem 1.45rem;
+  background: #f5f9ff;
+  border-bottom: 1px solid var(--line);
+}
+
+.mode-continuous .mode-card-heading {
+  background: #f0f8f8;
+}
+
+.mode-label {
+  margin: 0;
+  color: var(--text-blue);
+  font-size: 0.72rem;
+  font-weight: 850;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.mode-continuous .mode-label {
+  color: #087063;
+}
+
+.mode-card-heading h3 {
+  margin: 0.25rem 0 0.55rem;
+  color: var(--ink);
+  font-size: 1.35rem;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.mode-setting {
+  display: inline-block;
+  padding: 0.28rem 0.55rem;
+  color: #173b63;
+  background: var(--white);
+  border: 1px solid #c7dbf2;
+  border-radius: 0.35rem;
+  font-weight: 750;
+}
+
+.mode-branches {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 1.2rem 1.5rem 0.3rem 2.65rem;
+}
+
+.mode-branches li {
+  padding-left: 0.15rem;
+  color: #31445f;
+}
+
+.mode-human-note {
+  margin: 0.7rem 1.45rem 1.4rem;
+  padding: 0.8rem 0.9rem;
+  color: #183e69;
+  background: #edf5ff;
+  border-radius: 0.55rem;
+  font-size: 0.9rem;
+}
+
+.mode-continuous .mode-human-note {
+  color: #16594f;
+  background: #eaf7f3;
+}
+
+.config-example {
+  display: grid;
+  gap: 1rem;
+  margin: 1.2rem 0 0;
+  padding: clamp(1.2rem, 2.5vw, 1.7rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+}
+
+.config-example-heading h3 {
+  margin: 0.3rem 0 0;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.config-samples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.config-sample {
+  min-width: 0;
+  padding: 1rem;
+  background: #f5f9ff;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+}
+
+.config-sample h4 {
+  margin: 0 0 0.65rem;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.config-example pre {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  color: #eef7ff;
+  background: #091d3a;
+  border-radius: 0.7rem;
+  font-size: 0.87rem;
+  line-height: 1.6;
+}
+
+.config-example pre code {
+  color: inherit;
+  white-space: pre;
+}
+
+.config-example figcaption {
+  margin-top: 0;
+}
+
+.responsibility-card {
+  border-top: 3px solid #8fbdf4;
+}
+
+.responsibility-agent {
+  border-top-color: #a1a4f1;
+}
+
+.responsibility-card ul {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+  color: #31445f;
+}
+
+.guide-normative-note {
+  max-width: 58rem;
+  margin: 1.4rem auto 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.document-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.4rem minmax(0, 1.2fr) minmax(0, 1.2fr);
+  align-items: stretch;
+  gap: 0.8rem;
+  max-width: 70rem;
+  margin: 2rem auto 0;
+}
+
+.document-card,
+.iteration-record-card,
+.example-context-card {
+  min-width: 0;
+  padding: clamp(1.15rem, 2.2vw, 1.55rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  box-shadow: 0 12px 32px rgba(20, 52, 91, 0.06);
+}
+
+.document-card h3,
+.iteration-record-card h3,
+.example-context-card h3 {
+  margin: 0.15rem 0 0;
+  color: var(--ink);
+  font-size: 1.14rem;
+  line-height: 1.35;
+}
+
+.document-card p:last-child,
+.iteration-record-card p:last-child,
+.example-context-card p:last-child {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+}
+
+.document-card code,
+.iteration-record-card code,
+.trace-example code,
+.example-context-card code,
+.source-access-note code {
+  overflow-wrap: anywhere;
+}
+
+.document-card-entry {
+  border-top: 3px solid #7eb9eb;
+}
+
+.document-card-procedure {
+  border-top: 3px solid var(--blue);
+}
+
+.document-card-guidance {
+  border-top: 3px solid var(--cyan);
+}
+
+.document-connector {
+  display: grid;
+  place-items: center;
+  color: #237bc5;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.document-card-grid,
+.example-context-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.example-context-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.trace-example {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  background: var(--white);
+  border: 1px solid #cad9eb;
+  border-radius: 1rem;
+  box-shadow: 0 18px 45px rgba(20, 52, 91, 0.08);
+}
+
+.trace-example-label {
+  margin: 0 0 1rem;
+  color: #126692;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.trace-tree,
+.trace-tree ol {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding-left: 1.35rem;
+}
+
+.trace-tree > li {
+  min-width: 0;
+}
+
+.trace-tree li::marker {
+  color: #1683a7;
+  font-weight: 800;
+}
+
+.trace-tree a {
+  display: inline-block;
+  max-width: 100%;
+  color: #075d93;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+.trace-tree ol {
+  margin-top: 0.7rem;
+  padding-left: 1.5rem;
+  border-left: 2px solid #bed7ed;
+}
+
+.trace-tree ol ol {
+  border-left-color: #d6e4f2;
+}
+
+.trace-example figcaption {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.source-records {
+  max-width: 64rem;
+  margin: 1.5rem auto 0;
+}
+
+.source-records h3 {
+  margin: 0 0 0.8rem;
+  color: var(--ink);
+  font-size: 1.28rem;
+}
+
+.source-record-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.source-record-links li {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  min-width: 0;
+  padding: 1rem 1.1rem;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #cad9eb;
+  border-radius: 0.75rem;
+}
+
+.source-record-links a {
+  color: #075d93;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.18em;
+}
+
+.source-record-links span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.source-access-note {
+  margin: 0.85rem 0 0;
+  padding: 0.85rem 1rem;
+  color: #173b63;
+  background: #e5f6fb;
+  border-left: 4px solid #0088a8;
+  border-radius: 0.25rem;
+}
+
+.selected-record-excerpts {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 64rem;
+  margin: 1.8rem auto 0;
+}
+
+.selected-record-excerpts > h3 {
+  margin: 0 0 0.2rem;
+  color: var(--ink);
+  font-size: 1.35rem;
+}
+
+.selected-record {
+  min-width: 0;
+  padding: 1rem 1.15rem;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #cad9eb;
+  border-left: 3px solid #75b7d7;
+  border-radius: 0.75rem;
+  scroll-margin-top: 6rem;
+}
+
+.selected-record h4 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.selected-record p {
+  margin: 0.45rem 0 0;
+  color: #354a67;
+}
+
+.selected-record .source-path {
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
+.record-backlink {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #075d93;
+  font-size: 0.88rem;
+  font-weight: 750;
+}
+
+.iteration-record-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.iteration-record-card {
+  position: relative;
+  padding-left: 4.3rem;
+}
+
+.iteration-record-card h3 {
+  margin-top: 0;
+}
+
+.record-number {
+  position: absolute;
+  top: 1.1rem;
+  left: 1.1rem;
+  display: grid;
+  width: 2.35rem;
+  height: 2.35rem;
+  place-items: center;
+  color: #075d93;
+  background: #e5f6fb;
+  border-radius: 50%;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+.iteration-record-map {
+  grid-column: 1 / -1;
+}
+
+.example-context-grid {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.example-context-card {
+  border-top: 3px solid #8fbdf4;
+}
+
+.example-context-card + .example-context-card {
+  border-top-color: #53c7d3;
+}
+
+@media (max-width: 940px) {
+  .document-map {
+    grid-template-columns: minmax(0, 1fr) 2.3rem minmax(0, 1fr);
+  }
+
+  .document-card-guidance {
+    grid-column: 1 / -1;
+  }
+
+  .document-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .document-map {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .document-connector {
+    min-height: 1.7rem;
+    font-size: 1.7rem;
+    line-height: 1;
+  }
+
+  .document-card-grid,
+  .example-context-grid,
+  .source-record-links,
+  .iteration-record-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .document-card-guidance,
+  .iteration-record-map {
+    grid-column: auto;
+  }
+
+  .trace-example {
+    padding: 1.05rem;
+  }
+
+  .trace-tree,
+  .trace-tree ol {
+    padding-left: 1.05rem;
+  }
+
+  .trace-tree ol {
+    padding-left: 1.1rem;
+  }
+}
+
 @media (max-width: 1120px) {
   .desktop-nav {
     gap: 0.85rem;
@@ -809,6 +1563,7 @@ summary:focus-visible {
   .upcoming-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
 }
 
 @media (max-width: 940px) {
@@ -887,6 +1642,11 @@ summary:focus-visible {
   }
 
   .mobile-menu-panel nav:first-child > a:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .mobile-menu-panel nav:first-child > a[aria-current="page"] {
+    color: var(--cyan);
     background: rgba(255, 255, 255, 0.08);
   }
 
@@ -1111,6 +1871,60 @@ summary:focus-visible {
   .footer-inner {
     justify-content: flex-start;
   }
+
+  .guide-hero {
+    padding: 3.2rem 0;
+  }
+
+  .guide-hero h1 {
+    max-width: 14ch;
+    font-size: clamp(2.45rem, 10vw, 3.5rem);
+  }
+
+  .guide-hero-actions {
+    align-items: center;
+  }
+
+  .guide-hero-actions .button {
+    width: 100%;
+    max-width: 24rem;
+  }
+
+  .guide-reference-grid,
+  .mode-grid,
+  .responsibility-grid,
+  .config-samples,
+  .config-example {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-section-heading {
+    margin-bottom: 1.6rem;
+    text-align: left;
+  }
+
+  .guide-section-heading > p:last-child {
+    margin-inline: 0;
+  }
+
+  .workflow-diagram::before {
+    left: 1.35rem;
+  }
+
+  .workflow-diagram li {
+    grid-template-columns: 2.75rem minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+
+  .workflow-step-marker {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .workflow-diagram li > div {
+    padding: 0.9rem;
+  }
+
 }
 
 @media (max-width: 390px) {

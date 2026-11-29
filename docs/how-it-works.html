@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>How Sencif works | Sencif</title>
+  <meta name="description" content="Follow the Sencif workflow from project guidance and intention to implementation, validation and code traceability.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/how-it-works.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/how-it-works.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/como-funciona.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/how-it-works.html">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Sencif home">
+        <img src="assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#about">What is Sencif</a>
+        <a href="how-it-works.html" aria-current="page">How it works</a>
+        <a href="structure.html">Structure</a>
+        <span class="nav-pending"><span>Skills</span><small>Coming soon</small></span>
+        <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+      </nav>
+
+      <nav class="language-switcher desktop-language" aria-label="Language">
+        <span lang="en" aria-current="page">EN</span>
+        <a href="es/como-funciona.html" lang="es" hreflang="es" data-language-link>ES</a>
+      </nav>
+
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Mobile navigation">
+            <a href="index.html#about">What is Sencif</a>
+            <a href="how-it-works.html" aria-current="page">How it works</a>
+            <a href="structure.html">Structure</a>
+            <span class="nav-pending"><span>Skills</span><small>Coming soon</small></span>
+            <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">Private repository; access is currently restricted.</span>
+
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title">
+      <div class="shell guide-hero-content">
+        <p class="guide-eyebrow">A field guide to REQ-002</p>
+        <h1 id="guide-title">How work moves through Sencif</h1>
+        <p class="guide-lede">Turn a clear intention into a small, verified increment. Sencif keeps project guidance, human decisions, agent work and code traceability connected along the way.</p>
+        <div class="guide-hero-actions">
+          <a class="button button-primary" href="#workflow">Explore the workflow</a>
+          <a class="button button-secondary" href="#planning-modes">Compare the two modes</a>
+        </div>
+        <p class="guide-reference">Documentation basis: <code>.agents/index.md</code> and <code>.agents/project-definition.md</code> in Sencif Web revision <code>2260dfa</code>, reviewed on <time datetime="2026-11-29">29 November 2026</time>. This is a project-document revision, not a Sencif release; no framework release is specified for this guide.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="workflow" aria-labelledby="workflow-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">One connected cycle</p>
+          <h2 id="workflow-heading">A shared direction, then a verified increment</h2>
+          <p>The project definition guides every intention and iteration. The operational instructions say how the agent carries out the selected work.</p>
+        </div>
+
+        <div class="guide-reference-grid">
+          <article class="guide-reference-card guide-reference-project">
+            <p class="card-label">Guidance across every stage</p>
+            <h3><code>project-definition.md</code></h3>
+            <p>Sets the project's purpose, requirements, quality goals and constraints. It is a reference throughout the cycle, not a workflow stage.</p>
+          </article>
+          <article class="guide-reference-card guide-reference-procedure">
+            <p class="card-label">Operational procedure</p>
+            <h3><code>index.md</code></h3>
+            <p>Defines the agent's working instructions: how to plan, implement tasks, validate results and maintain traceability.</p>
+          </article>
+        </div>
+
+        <figure class="workflow-figure" aria-labelledby="workflow-caption">
+          <ol class="workflow-diagram">
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">01</span>
+              <div><h3>Select an intention</h3><p>A person chooses the outcome to pursue. The intention describes its context, success criteria and boundaries.</p><span class="role-chip role-person">Person: sets the goal</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">02</span>
+              <div><h3>Configure the iteration</h3><p>The person selects the iteration and intention in <code>current.conf</code>, then chooses review-first or continuous execution with <code>first-work-plan</code>.</p><span class="role-chip role-person">Person: configures the work</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">03</span>
+              <div><h3>Read the intention and code map</h3><p>The agent checks the relevant source code against the cumulative map to find existing elements that may be reused.</p><span class="role-chip role-agent">Agent: finds relevant existing code</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">04</span>
+              <div><h3>Prepare or check the plan</h3><p>The plan connects requirements to use cases and tasks. Its next step depends on the configured execution mode and, in review-first mode, the person's approval.</p><span class="role-chip role-agent">Agent: drafts and checks the plan</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">05</span>
+              <div><h3>Implement the planned tasks</h3><p>The agent makes the scoped change, checks each task when complete and records the implementation elements and task diagrams.</p><span class="role-chip role-agent">Agent: implements the increment</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">06</span>
+              <div><h3>Test and validate the real scenarios</h3><p>Run the checks required by the intention, including regression scenarios. Record failed, successful and unexecuted checks accurately.</p><span class="role-chip role-agent">Agent: checks and records evidence</span></div>
+            </li>
+            <li>
+              <span class="workflow-step-marker" aria-hidden="true">07</span>
+              <div><h3>Update the validation and code map</h3><p>Relate each success criterion to its evidence, then keep the map connected from requirement to use case, task and associated code. Use the result to inform the next intention.</p><span class="role-chip role-agent">Agent: maintains traceability</span></div>
+            </li>
+          </ol>
+          <figcaption id="workflow-caption">The ordered diagram summarizes a Sencif iteration. Project-wide guidance applies across the whole path; it is not an extra stage.</figcaption>
+        </figure>
+
+        <aside class="guide-callout">
+          <strong>Why read the code map first?</strong>
+          <p>It points to code already associated with earlier requirements and tasks. The agent checks only the parts relevant to the selected intention, which helps reuse working elements and avoid duplicating them.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="planning-modes" aria-labelledby="modes-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">The plan boundary</p>
+          <h2 id="modes-heading">Two ways to move from planning to implementation</h2>
+          <p><code>first-work-plan</code> controls whether the workflow pauses for plan review. <code>approved-plan</code> records the person's choice in review-first mode.</p>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card mode-review">
+            <div class="mode-card-heading">
+              <p class="mode-label">Review before implementation</p>
+              <h3>Plan approval is a human decision</h3>
+              <code class="mode-setting">first-work-plan=true</code>
+            </div>
+            <ul class="mode-branches">
+              <li><strong>No plan exists:</strong> the agent creates and saves it, then stops for the person to review it, even if <code>approved-plan=true</code>.</li>
+              <li><strong>A plan exists and <code>approved-plan=false</code>:</strong> the agent checks it against the intention, updates it if needed, saves it and stops for review.</li>
+              <li><strong>A plan exists and <code>approved-plan=true</code>:</strong> the agent checks that it covers the intention and continues without functional plan edits. It may normalize Markdown links and anchors. If functional changes are needed, the agent stops so the person can set <code>approved-plan=false</code> for another review.</li>
+            </ul>
+            <p class="mode-human-note">The person controls <code>approved-plan</code>. The agent does not approve the plan on the person's behalf.</p>
+          </article>
+
+          <article class="mode-card mode-continuous">
+            <div class="mode-card-heading">
+              <p class="mode-label">Continuous execution</p>
+              <h3>Planning continues into the work</h3>
+              <code class="mode-setting">first-work-plan=false</code>
+            </div>
+            <ul class="mode-branches">
+              <li>The agent creates or updates the plan.</li>
+              <li>The agent continues to tasks and implementation in the same run.</li>
+              <li>This applies regardless of the value of <code>approved-plan</code>; the flag does not create a plan-review pause in this mode.</li>
+            </ul>
+            <p class="mode-human-note">The person still defines the intention and configuration. The approval gate is not part of continuous execution.</p>
+          </article>
+        </div>
+
+        <figure class="config-example" id="examples" aria-labelledby="example-caption">
+          <div class="config-example-heading">
+            <p class="section-kicker">Illustrative configurations</p>
+            <h3>The selected mode determines the next step</h3>
+          </div>
+          <div class="config-samples">
+            <article class="config-sample">
+              <h4>Review-first, awaiting approval</h4>
+              <pre><code>iteration-name=iteration-example
+intention-name=feature-example
+first-work-plan=true
+approved-plan=false</code></pre>
+              <p>The agent saves a new or updated plan and stops. After reviewing it, the person sets <code>approved-plan=true</code> to let work continue.</p>
+            </article>
+            <article class="config-sample">
+              <h4>Continuous execution</h4>
+              <pre><code>iteration-name=iteration-example
+intention-name=feature-example
+first-work-plan=false
+approved-plan=false</code></pre>
+              <p>The agent continues after creating or updating the plan, even though <code>approved-plan</code> remains false.</p>
+            </article>
+          </div>
+          <figcaption id="example-caption">Examples only: names and values illustrate the two modes; they are not a configured or implemented feature.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="guide-section" id="responsibilities" aria-labelledby="responsibilities-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Human direction, agent execution</p>
+          <h2 id="responsibilities-heading">Who decides, who carries out the work</h2>
+        </div>
+        <div class="responsibility-grid">
+          <article class="responsibility-card responsibility-person">
+            <p class="card-label">The person</p>
+            <h3>Sets direction and approval</h3>
+            <ul>
+              <li>Defines project guidance and the intended outcome.</li>
+              <li>Selects the intention and execution mode.</li>
+              <li>Reviews and approves the plan when review-first mode pauses for it.</li>
+            </ul>
+          </article>
+          <article class="responsibility-card responsibility-agent">
+            <p class="card-label">The agent</p>
+            <h3>Plans, implements and reports</h3>
+            <ul>
+              <li>Reads the relevant documents and existing mapped code.</li>
+              <li>Works through the plan and its tasks within the configured mode.</li>
+              <li>Runs checks, records evidence and updates traceability.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="guide-normative-note">This page is an explanatory guide. The instructions applied to a particular project are the ones in that project's <code>AGENTS.md</code> and operational Sencif documents.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Simplicity · Iteration · Traceability</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
+      <span id="footer-repository-status" class="sr-only">Private repository; access is restricted.</span>
+    </div>
+  </footer>
+</body>
+</html>

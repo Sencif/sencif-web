@@ -1,0 +1,115 @@
+{
+  "checked_on": "2026-11-29",
+  "project_revision_basis": "2260dfa plus the local working tree checked for this iteration",
+  "local_server": {
+    "implementation": "Python 2.7 SimpleHTTPServer",
+    "root": "docs/",
+    "url": "http://127.0.0.1:8766"
+  },
+  "browser": {
+    "playwright_cli": "0.1.25",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "language": "en",
+      "unique_local_links_checked": 6,
+      "local_resources_returned_200": true,
+      "images_loaded_with_alt": true,
+      "canonical": "https://sencif.github.io/sencif-web/",
+      "h1_count": 1,
+      "viewports_without_overflow": 10
+    },
+    {
+      "path": "/es/",
+      "status": 200,
+      "language": "es",
+      "unique_local_links_checked": 6,
+      "local_resources_returned_200": true,
+      "images_loaded_with_alt": true,
+      "canonical": "https://sencif.github.io/sencif-web/es/",
+      "h1_count": 1,
+      "viewports_without_overflow": 10
+    },
+    {
+      "path": "/how-it-works.html",
+      "status": 200,
+      "language": "en",
+      "unique_local_links_checked": 8,
+      "local_resources_returned_200": true,
+      "images_loaded_with_alt": true,
+      "canonical": "https://sencif.github.io/sencif-web/how-it-works.html",
+      "h1_count": 1,
+      "viewports_without_overflow": 10
+    },
+    {
+      "path": "/es/como-funciona.html",
+      "status": 200,
+      "language": "es",
+      "unique_local_links_checked": 8,
+      "local_resources_returned_200": true,
+      "images_loaded_with_alt": true,
+      "canonical": "https://sencif.github.io/sencif-web/es/como-funciona.html",
+      "h1_count": 1,
+      "viewports_without_overflow": 10
+    },
+    {
+      "path": "/structure.html",
+      "status": 200,
+      "language": "en",
+      "unique_local_links_checked": 17,
+      "local_resources_returned_200": true,
+      "images_loaded_with_alt": true,
+      "canonical": "https://sencif.github.io/sencif-web/structure.html",
+      "h1_count": 1,
+      "stable_section_anchors": ["top", "documents", "traceability", "iteration-records", "reading-the-example"],
+      "stable_record_anchors": ["source-req-002", "source-uc-001", "source-t-001", "source-validation", "source-components", "source-sequence", "source-code-map"],
+      "viewports_without_overflow": 10
+    },
+    {
+      "path": "/es/estructura.html",
+      "status": 200,
+      "language": "es",
+      "unique_local_links_checked": 17,
+      "local_resources_returned_200": true,
+      "images_loaded_with_alt": true,
+      "canonical": "https://sencif.github.io/sencif-web/es/estructura.html",
+      "h1_count": 1,
+      "stable_section_anchors": ["top", "documents", "traceability", "iteration-records", "reading-the-example"],
+      "stable_record_anchors": ["source-req-002", "source-uc-001", "source-t-001", "source-validation", "source-components", "source-sequence", "source-code-map"],
+      "viewports_without_overflow": 10
+    }
+  ],
+  "viewport_widths_css_px": [320, 390, 640, 720, 768, 940, 941, 1024, 1120, 1440],
+  "local_link_and_anchor_failures": [],
+  "missing_aria_references": [],
+  "images_without_alt": [],
+  "bilingual_structure": {
+    "section_ids_match": true,
+    "selected_record_ids_match": true,
+    "required_document_and_trace_identifiers_present_in_both_guides": true
+  },
+  "language_switch": {
+    "en_to_es": {"language": "es", "fragment_preserved": "#traceability"},
+    "es_to_en": {"language": "en", "fragment_preserved": "#traceability"}
+  },
+  "mobile_keyboard_navigation": {
+    "tab_order_reached_skip_link_brand_language_and_menu": true,
+    "menu_summary_focus_outline": "3px",
+    "enter_opened_menu": true,
+    "active_structure_link_visible": true
+  },
+  "browser_errors": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": []
+  },
+  "visual_evidence": ["structure-desktop-en.png", "structure-mobile-es.png"],
+  "unexecuted": [
+    "Firefox and WebKit browser runtimes were not available for this run.",
+    "A complete automated WCAG 2.2 AA audit was not run.",
+    "The planned public website and private-repository source records were not tested over the public network."
+  ]
+}

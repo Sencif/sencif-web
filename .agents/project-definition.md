@@ -25,6 +25,7 @@ Presentar de manera clara y visual qué es Sencif, qué problemas pretende resol
 
 La página principal permitirá acceder directamente a las explicaciones de funcionamiento, instalación y repositorio del framework.
 
+<a id="req-002"></a>
 ### REQ-002 — Funcionamiento del framework
 
 Explicar el ciclo de trabajo de Sencif, desde la definición del proyecto, la selección de la intención y la configuración de la iteración hasta la planificación, implementación, pruebas, validación y actualización del mapa de código, incluyendo la reutilización de código identificado en el mapa existente.
@@ -41,6 +42,7 @@ Explicar cómo incorporar el framework a un proyecto nuevo o existente, conserva
 
 No duplicar los paquetes de distribución en el repositorio web ni presentar enlaces ficticios como operativos.
 
+<a id="req-004"></a>
 ### REQ-004 — Estructura documental
 
 Explicar la finalidad de `AGENTS.md`, `.agents`, la definición del proyecto, el catálogo de intenciones, la configuración y documentación de las iteraciones y el mapa de código, de acuerdo con la versión de Sencif que se documente.

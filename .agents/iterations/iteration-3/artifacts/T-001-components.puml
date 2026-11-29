@@ -1,0 +1,37 @@
+@startuml
+title T-001 — Guía documental bilingüe y trazabilidad seleccionada
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+component "Navegador" as Browser
+component "Alojamiento estático\nraíz docs/" as Host
+component "Guía inglesa\n[docs/structure.html]\n----\nlang=en; documentos, trazabilidad y extractos\nOperaciones públicas: ninguna" as EN [[../../../../docs/structure.html]]
+component "Guía española\n[docs/es/estructura.html]\n----\nlang=es; contenido equivalente\nOperaciones públicas: ninguna" as ES [[../../../../docs/es/estructura.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\n.document-*; .trace-*; .iteration-record-*\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nIIFE; listener click en [data-language-link]\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+
+Visitor --> Browser : solicita una guía
+Browser --> Host : GET del documento y sus recursos
+Host ..> EN : sirve el documento estático
+Host ..> ES : sirve el documento estático
+EN ..> CSS : referencia stylesheet
+ES ..> CSS : referencia stylesheet
+EN ..> JS : carga script defer
+ES ..> JS : carga script defer
+EN --> ES : enlace alternativo hreflang=es
+ES --> EN : enlace alternativo hreflang=en
+EN ..> Logo : referencia img
+ES ..> Logo : referencia img
+EN ..> Icon : referencia favicon
+ES ..> Icon : referencia favicon
+Browser --> JS : evento click invoca listener interno
+note bottom of JS
+  El listener conserva el fragmento actual en el enlace de idioma.
+  No hay operaciones exportadas ni llamadas entre módulos de página.
+end note
+@enduml

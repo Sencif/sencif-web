@@ -1,0 +1,65 @@
+@startuml
+title T-003 — Validación documental y de navegador
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Agente de verificación" as Agent
+component "Playwright CLI\n0.1.25" as CLI
+component "Navegador Chromium\nheadless" as Browser
+component "Servidor HTTP local\nPython SimpleHTTPServer" as Host
+component "Portada inglesa\n[docs/index.html]\nOperaciones públicas: ninguna" as HomeEN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\nOperaciones públicas: ninguna" as HomeES [[../../../../docs/es/index.html]]
+component "Guía de trabajo inglesa\n[docs/how-it-works.html]\nOperaciones públicas: ninguna" as WorkEN [[../../../../docs/how-it-works.html]]
+component "Guía de trabajo española\n[docs/es/como-funciona.html]\nOperaciones públicas: ninguna" as WorkES [[../../../../docs/es/como-funciona.html]]
+component "Guía documental inglesa\n[docs/structure.html]\nOperaciones públicas: ninguna" as StructureEN [[../../../../docs/structure.html]]
+component "Guía documental española\n[docs/es/estructura.html]\nOperaciones públicas: ninguna" as StructureES [[../../../../docs/es/estructura.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\nlayout y foco visible\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nlistener click en data-language-link\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+component "Informe de validación\n[estructura-documental-sencif.validation.md]" as Report [[../estructura-documental-sencif.validation.md]]
+component "Evidencia de navegador\n[browser-validation.json]" as Evidence [[./browser-validation.json]]
+
+Agent --> Host : inicia servidor en docs/
+Agent --> CLI : ejecuta open, goto, snapshot, eval, resize y click
+CLI --> Browser : inicia e inspecciona páginas
+Browser --> Host : solicita páginas y recursos locales
+Host ..> HomeEN : sirve HTML estático
+Host ..> HomeES : sirve HTML estático
+Host ..> WorkEN : sirve HTML estático
+Host ..> WorkES : sirve HTML estático
+Host ..> StructureEN : sirve HTML estático
+Host ..> StructureES : sirve HTML estático
+HomeEN ..> CSS : referencia stylesheet
+HomeES ..> CSS : referencia stylesheet
+WorkEN ..> CSS : referencia stylesheet
+WorkES ..> CSS : referencia stylesheet
+StructureEN ..> CSS : referencia stylesheet
+StructureES ..> CSS : referencia stylesheet
+HomeEN ..> JS : carga script defer
+HomeES ..> JS : carga script defer
+WorkEN ..> JS : carga script defer
+WorkES ..> JS : carga script defer
+StructureEN ..> JS : carga script defer
+StructureES ..> JS : carga script defer
+HomeEN ..> Logo
+HomeES ..> Logo
+WorkEN ..> Logo
+WorkES ..> Logo
+StructureEN ..> Logo
+StructureES ..> Logo
+HomeEN ..> Icon
+HomeES ..> Icon
+WorkEN ..> Icon
+WorkES ..> Icon
+StructureEN ..> Icon
+StructureES ..> Icon
+CLI --> Evidence : registra resultados y rutas comprobadas
+CLI --> Report : aporta resultados a la validación documental
+note bottom of StructureEN
+  Las páginas incluyen enlaces a registros privados en forma de anclas locales
+  a extractos seleccionados. Las comprobaciones no solicitan el repositorio remoto.
+end note
+@enduml

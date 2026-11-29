@@ -1,0 +1,81 @@
+@startuml
+title T-003 — Comprobación de las páginas y sus escenarios
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Agente de verificación" as Agent
+participant "Servidor HTTP local\nPython SimpleHTTPServer" as Host
+participant "Playwright CLI\n0.1.25" as CLI
+participant "Navegador Chromium" as Browser
+participant "Portada inglesa\n[docs/index.html]" as HomeEN [[../../../../docs/index.html]]
+participant "Portada española\n[docs/es/index.html]" as HomeES [[../../../../docs/es/index.html]]
+participant "Guía inglesa\n[docs/how-it-works.html]" as WorkEN [[../../../../docs/how-it-works.html]]
+participant "Guía española\n[docs/es/como-funciona.html]" as WorkES [[../../../../docs/es/como-funciona.html]]
+participant "Guía documental inglesa\n[docs/structure.html]" as EN [[../../../../docs/structure.html]]
+participant "Guía documental española\n[docs/es/estructura.html]" as ES [[../../../../docs/es/estructura.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector de idioma\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+participant "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+participant "Informe\n[estructura-documental-sencif.validation.md]" as Report [[../estructura-documental-sencif.validation.md]]
+
+Agent -> Host : inicia Python SimpleHTTPServer con docs/ como raíz
+Agent -> CLI : open http://127.0.0.1:<puerto>/structure.html
+CLI -> Browser : abre Chromium y navega a la guía inglesa
+Browser -> Host : GET /structure.html
+Host -> EN : lee docs/structure.html
+EN --> Host : HTML lang=en
+Host --> Browser : 200 HTML
+Browser -> Host : GET site.css, language-switcher.js, logotipo y favicon
+Host --> Browser : responde recursos locales
+Browser -> CSS : interpreta estilos y reglas responsivas
+Browser -> JS : ejecuta script defer y registra listener
+Browser -> Logo : carga recurso de marca
+Browser -> Icon : carga icono del sitio
+
+loop seis rutas; diez anchuras entre 320 y 1440 px
+  Agent -> CLI : goto ruta local y resize viewport
+  CLI -> Browser : navega, inspecciona DOM y mide scrollWidth
+  Browser -> Host : GET ruta y recursos enlazados
+  alt portada inglesa /
+    Host -> HomeEN : sirve docs/index.html
+    HomeEN --> Host : HTML lang=en
+  else portada española /es/
+    Host -> HomeES : sirve docs/es/index.html
+    HomeES --> Host : HTML lang=es
+  else guía de trabajo inglesa /how-it-works.html
+    Host -> WorkEN : sirve docs/how-it-works.html
+    WorkEN --> Host : HTML lang=en
+  else guía de trabajo española /es/como-funciona.html
+    Host -> WorkES : sirve docs/es/como-funciona.html
+    WorkES --> Host : HTML lang=es
+  else guía documental inglesa /structure.html
+    Host -> EN : sirve docs/structure.html
+    EN --> Host : HTML lang=en
+  else guía documental española /es/estructura.html
+    Host -> ES : sirve docs/es/estructura.html
+    ES --> Host : HTML lang=es
+  end
+  Host --> Browser : 200 HTML y recursos locales
+  CLI -> Browser : verifica enlaces, anclas, idioma y desbordamiento
+end
+
+Agent -> CLI : goto /structure.html#traceability; click enlace ES
+CLI -> Browser : activa el selector de idioma
+Browser -> JS : listener click conserva el fragmento
+Browser -> Host : GET /es/estructura.html#traceability
+Host -> ES : lee la página equivalente
+ES --> Host : HTML lang=es
+Host --> Browser : 200 y fragmento conservado
+Agent -> CLI : click enlace EN desde el mismo fragmento
+CLI -> Browser : activa el selector de idioma
+Browser -> JS : listener click conserva el fragmento
+Browser -> Host : GET /structure.html#traceability
+Host -> EN : lee la página equivalente
+EN --> Host : HTML lang=en
+Host --> Browser : 200 y fragmento conservado
+Agent -> CLI : Tab hasta el menú móvil; Enter; captura escritorio y móvil
+CLI -> Browser : comprueba foco visible y menú abierto
+Browser --> CLI : outline 3px y enlace Structure visible
+Agent -> Report : registra resultados, límites y tareas no ejecutadas
+@enduml

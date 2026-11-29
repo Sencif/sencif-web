@@ -1,0 +1,32 @@
+@startuml
+title T-002 — Navegación a la guía desde ambas portadas
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+component "Navegador" as Browser
+component "Alojamiento estático" as Host
+component "Portada inglesa\n[docs/index.html]\n----\nEnlace de navegación y tarjeta How it works" as HomeEN [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\n----\nEnlace de navegación y tarjeta Cómo funciona" as HomeES [[../../../../docs/es/index.html]]
+component "Guía inglesa\n[docs/how-it-works.html]\n----\nWorkflow, planning-modes, examples, responsibilities" as GuideEN [[../../../../docs/how-it-works.html]]
+component "Guía española\n[docs/es/como-funciona.html]\n----\nFlujo, modos, ejemplos y responsabilidades" as GuideES [[../../../../docs/es/como-funciona.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\nNavegación y guía adaptable" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nListener click; conserva el fragmento\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+
+Visitor --> Browser : abre una portada
+Browser --> Host : GET página de inicio
+Host ..> HomeEN : sirve HTML inglés
+Host ..> HomeES : sirve HTML español
+HomeEN ..> GuideEN : href en navegación y tarjeta
+HomeES ..> GuideES : href en navegación y tarjeta
+GuideEN ..> GuideES : enlace de idioma
+GuideES ..> GuideEN : enlace de idioma
+HomeEN ..> CSS : referencia stylesheet
+HomeES ..> CSS : referencia stylesheet
+GuideEN ..> CSS : referencia stylesheet
+GuideES ..> CSS : referencia stylesheet
+GuideEN ..> JS : script defer
+GuideES ..> JS : script defer
+@enduml

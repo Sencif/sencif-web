@@ -1,0 +1,43 @@
+@startuml
+title T-003 — Validación de contenido, rutas y escenarios
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Agente de validación" as Tester
+participant "Playwright CLI" as Playwright
+participant "Navegador de prueba" as Browser
+participant "Servidor HTTP local" as Host
+participant "Portada inglesa\n[docs/index.html]" as HomeEN [[../../../../docs/index.html]]
+participant "Portada española\n[docs/es/index.html]" as HomeES [[../../../../docs/es/index.html]]
+participant "Guía inglesa\n[docs/how-it-works.html]" as GuideEN [[../../../../docs/how-it-works.html]]
+participant "Guía española\n[docs/es/como-funciona.html]" as GuideES [[../../../../docs/es/como-funciona.html]]
+participant "Estilos\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+
+Tester -> Host : inicia servidor estático sobre docs/
+Tester -> Playwright : open URL local y viewport inicial
+Playwright -> Browser : goto páginas inglesas y españolas
+Browser -> Host : GET páginas, CSS, script, logo y favicon
+Host --> Browser : respuestas HTTP y recursos
+Host -> HomeEN : lee docs/index.html
+Host -> HomeES : lee docs/es/index.html
+Host -> GuideEN : lee docs/how-it-works.html
+Host -> GuideES : lee docs/es/como-funciona.html
+Browser -> CSS : aplica estilos al viewport actual
+Playwright -> Browser : snapshot y evaluación de idioma, títulos, enlaces y contenido
+Browser --> Playwright : DOM y destinos observados
+
+loop Anchuras de escritorio y móvil
+  Playwright -> Browser : resize viewport y consulta scrollWidth/clientWidth
+  Browser --> Playwright : medidas de diseño y desbordamiento
+end
+
+Playwright -> Browser : navega a #planning-modes y activa el selector de idioma
+Browser -> JS : evento click en data-language-link
+JS -> Browser : conserva el fragmento en el enlace alternativo
+Browser -> Host : GET página equivalente con #planning-modes
+Host --> Browser : respuesta de idioma alternativo
+Playwright -> Browser : verifica destino, fragmento, recursos y consola
+Browser --> Playwright : estado observado del escenario
+Tester -> Host : detiene el servidor local
+@enduml

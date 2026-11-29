@@ -19,6 +19,70 @@
       - [docs/index.html](../../docs/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
       - [docs/es/index.html](../../docs/es/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
 
+- [REQ-002](../project-definition.md#req-002)
+  - [UC-001](iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001)
+    - [T-001](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001)
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — guía bilingüe del flujo, modos del plan y reutilización del mapa; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación del flujo de la guía; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de clic; no exporta operaciones públicas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos compartidos de marca.
+    - [T-003](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-003)
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — etapas y modos del flujo validados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable de la guía validada; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma con fragmento conservado, validado; no exporta operaciones públicas.
+  - [UC-002](iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-002)
+    - [T-001](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001)
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — revisión previa, ejecución continua, responsabilidades y ejemplos; sin operaciones públicas.
+    - [T-002](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — enlaces desde ambas portadas a la guía; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — navegación y alternates de idioma; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — navegación de la guía y diagramas adaptables; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de clic que conserva el fragmento; no exporta operaciones públicas.
+    - [T-003](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-003)
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — modos y responsabilidades comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — distribución de modos y ejemplos comprobada; sin operaciones públicas.
+  - [UC-003](iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-003)
+    - [T-002](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — enlaces de escritorio y móvil a la guía correspondiente; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — rutas equivalentes y anclas compartidas; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — navegación adaptable y controles de idioma activo visibles; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de clic que conserva el fragmento actual; no exporta operaciones públicas.
+    - [T-003](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — acceso desde las portadas comprobado en ambos idiomas; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — páginas equivalentes y cambios de idioma comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio bidireccional de idioma y conservación del fragmento comprobados; no exporta operaciones públicas.
+
+- [REQ-004](../project-definition.md#req-004)
+  - [UC-001](iteration-3/estructura-documental-sencif.plan.md#uc-001)
+    - [T-001](iteration-3/estructura-documental-sencif.tasks.md#t-001)
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — estructura documental, trazabilidad y extractos; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — estilos de la guía; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de idioma; no exporta operaciones públicas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico).
+    - [T-002](iteration-3/estructura-documental-sencif.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — navegación de escritorio y móvil; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — estilos compartidos; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de idioma; no exporta operaciones públicas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico).
+    - [T-003](iteration-3/estructura-documental-sencif.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — rutas, contenido y navegación comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación adaptable comprobada; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma y fragmento comprobados; no exporta operaciones públicas.
+  - [UC-002](iteration-3/estructura-documental-sencif.plan.md#uc-002)
+    - [T-001](iteration-3/estructura-documental-sencif.tasks.md#t-001)
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — extractos enlazados desde el requisito hasta el código; sin operaciones públicas.
+    - [T-003](iteration-3/estructura-documental-sencif.tasks.md#t-003)
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — anclas y enlaces de trazabilidad comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma y conservación del fragmento comprobados; no exporta operaciones públicas.
+  - [UC-003](iteration-3/estructura-documental-sencif.plan.md#uc-003)
+    - [T-002](iteration-3/estructura-documental-sencif.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — acceso bilingüe desde nav y portadas; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — navegación adaptable; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno que conserva el fragmento; no exporta operaciones públicas.
+    - [T-003](iteration-3/estructura-documental-sencif.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — navegación, rutas de idioma y teclado comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de idioma; no exporta operaciones públicas.
+
 - [REQ-007](../project-definition.md#req-007)
   - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
     - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
