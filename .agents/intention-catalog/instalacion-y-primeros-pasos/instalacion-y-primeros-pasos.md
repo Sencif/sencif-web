@@ -6,7 +6,7 @@ Facilitar a desarrolladores y equipos de ingeniería la incorporación de Sencif
 
 Esta intención aborda [REQ-003](../../project-definition.md#req-003).
 
-La guía tomará el repositorio oficial de Sencif como fuente de incorporación y describirá el procedimiento para el estado previsto en que esté disponible públicamente. Antes de publicar la web, se comprobará que el repositorio y los recursos enlazados sean accesibles.
+La guía tomará el repositorio oficial de Sencif como fuente de incorporación y describirá el procedimiento para el estado previsto en que esté disponible públicamente. Si no se puede consultar el repositorio en GitHub, se utilizará la copia local situada en `../Sencif` respecto a la raíz de este repositorio (carpeta hermana de `Sencif-web`). La copia local servirá como fuente documental, pero no acreditará que el repositorio ni sus recursos sean públicamente accesibles; antes de publicar la web se comprobará por separado la accesibilidad de los enlaces anunciados.
 
 La versión de referencia acordada es la primera release oficial de Sencif: **1.0.0**. Los pasos concretos deberán contrastarse con la distribución y la documentación de esa release cuando estén disponibles.
 
@@ -20,21 +20,21 @@ El ejemplo se basará en la intención real [Portada bilingüe de Sencif](../por
 - La incorporación puede hacerse en un proyecto nuevo o en uno existente. En el segundo caso, debe conservarse su repositorio Git.
 - Los prerrequisitos del proyecto y las herramientas utilizadas para ejecutar el procedimiento de Sencif son categorías distintas; la guía debe identificar cuáles son reales para la versión 1.0.0 y cuáles son opcionales.
 - La distribución de Sencif puede incluir licencia, política de marca y ejemplos que deban conservarse, adaptarse o retirarse al integrarla.
-- El procedimiento describirá la incorporación desde el repositorio oficial en el estado público previsto. Las releases se enlazarán cuando estén publicadas; la disponibilidad efectiva de los recursos se comprobará antes de presentar los enlaces como operativos.
+- El procedimiento se basará en el repositorio oficial. Si no se puede consultar en GitHub, se consultará su copia local en `../Sencif` respecto a la raíz de `Sencif-web` (carpeta hermana). La presencia de esa copia no demuestra disponibilidad pública. Las releases se enlazarán cuando estén publicadas y la disponibilidad efectiva de los recursos se comprobará antes de presentar los enlaces como operativos.
 - La primera iteración real de Sencif Web corresponde a la intención de crear la portada bilingüe. Sus registros incluyen intención, plan, tareas y validación.
 
 ## 3. Criterios de éxito
 
 1. La guía explica cómo incorporar Sencif a un proyecto nuevo y a uno existente, indicando cómo conservar el repositorio Git existente.
-2. La guía identifica los prerrequisitos reales y las herramientas opcionales para el procedimiento de Sencif 1.0.0, y diferencia estos de las dependencias de ejecución del proyecto.
+2. La guía identifica los prerrequisitos reales y las herramientas opcionales para el procedimiento de Sencif 1.0.0, y diferencia estos de las dependencias de ejecución del proyecto. Si GitHub no está disponible, consulta la copia local `../Sencif` y comprueba la correspondencia de las fuentes consultadas con la versión 1.0.0 antes de atribuirle esos pasos.
 3. La guía explica qué hacer con la licencia, la política de marca y los ejemplos incluidos en la distribución, de acuerdo con sus fuentes vigentes.
 4. La guía describe cómo preparar la primera intención y configurar la primera iteración sin inventar comandos ni pasos que no estén respaldados por las instrucciones de Sencif. Incluye un ejemplo completo basado en la primera iteración real de Sencif Web, precedido por la presentación acordada y enlazado a los registros seleccionados.
-5. La guía enlaza el repositorio oficial como fuente de incorporación y añade los paquetes de distribución cuando estén publicados. Antes de publicar la web, los recursos enlazados como operativos son accesibles; los que sigan pendientes se identifican como tales o se omiten.
+5. La guía enlaza el repositorio oficial como fuente de incorporación y añade los paquetes de distribución cuando estén publicados. Antes de publicar la web, los recursos enlazados como operativos son accesibles; los que sigan pendientes se identifican como tales o se omiten. Consultar una copia local no se presenta como prueba de disponibilidad pública.
 6. El contenido está disponible en inglés y español, con equivalencia semántica, y se puede localizar mediante la navegación del sitio.
 
 ## 4. Validación
 
-- Contrastar cada procedimiento y cada prerrequisito con la distribución y documentación oficiales de Sencif 1.0.0 cuando se publiquen; registrar la release consultada.
+- Contrastar cada procedimiento y cada prerrequisito con la distribución y documentación oficiales de Sencif 1.0.0; registrar la release o revisión consultada. Si GitHub no está disponible, consultar la copia local `../Sencif` respecto a la raíz de `Sencif-web` y comprobar si sus fuentes corresponden a la versión 1.0.0.
 - Revisar los escenarios de incorporación a un proyecto nuevo y a uno existente, comprobando que el segundo conserva el repositorio Git y que los pasos no proponen sobrescribirlo.
 - Contrastar el ejemplo con la intención Portada bilingüe de Sencif y con el plan, las tareas y la validación de la iteración 1; comprobar que la presentación inicial identifica fielmente el origen del ejemplo.
 - Verificar que los enlaces a los registros seleccionados funcionan y que están disponibles para el público antes de publicar la web.
@@ -50,9 +50,10 @@ El ejemplo se basará en la intención real [Portada bilingüe de Sencif](../por
 - Basar las instrucciones en la distribución y documentación oficiales de Sencif 1.0.0. No inventar pasos, requisitos, comandos ni enlaces de descarga.
 - Conservar el repositorio Git del proyecto existente y seguir la licencia y la política de marca de Sencif.
 - Redactar los pasos de incorporación desde el repositorio oficial para el estado público previsto, sin afirmar que un recurso ya está disponible antes de verificarlo para la publicación.
+- Si el repositorio oficial no está disponible en GitHub, utilizar como fuente documental la copia local `../Sencif`, carpeta hermana de `Sencif-web`; comprobar por separado la accesibilidad pública de los enlaces antes de anunciarlos como operativos.
 - Identificar como pendientes u omitir los paquetes oficiales que todavía no estén publicados o no sean accesibles públicamente.
 - Usar la primera iteración real de Sencif Web como ejemplo; enlazar solo los artefactos seleccionados expresamente y disponibles para su publicación.
-- [Pendiente de disponibilidad: distribución y fuentes oficiales de Sencif 1.0.0 necesarias para concretar y verificar los pasos.]
+- [Pendiente de verificación: comprobar si la copia local `../Sencif` contiene la distribución y las fuentes oficiales correspondientes a la release 1.0.0; si no, mantener los pasos concretos pendientes hasta que estén disponibles.]
 
 ## 6. Consideraciones éticas
 

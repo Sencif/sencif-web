@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Install Sencif and get started | Sencif</title>
+  <meta name="description" content="Learn how to add Sencif to a new or existing project, preserve its Git history, prepare the first iteration and adapt the examples.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/installation.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/installation.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/instalacion.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/installation.html">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Sencif home">
+        <img src="assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#about">What is Sencif</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="structure.html">Structure</a>
+        <a href="skills.html">Skills</a>
+        <a href="installation.html" aria-current="page">Installation</a>
+        <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+      </nav>
+      <nav class="language-switcher desktop-language" aria-label="Language">
+        <span lang="en" aria-current="page">EN</span>
+        <a href="es/instalacion.html" lang="es" hreflang="es" data-language-link>ES</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Mobile navigation">
+            <a href="index.html#about">What is Sencif</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="structure.html">Structure</a>
+            <a href="skills.html">Skills</a>
+            <a href="installation.html" aria-current="page">Installation</a>
+            <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">Private repository; public access is pending.</span>
+
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title">
+      <div class="shell guide-hero-content">
+        <p class="guide-eyebrow">A field guide to REQ-003</p>
+        <h1 id="guide-title">Install Sencif and get started</h1>
+        <p class="guide-lede">Bring Sencif's documents into your project, keep your existing Git history, and prepare a first intention and iteration with the tools your project actually needs.</p>
+        <div class="guide-hero-actions">
+          <a class="button button-primary" href="#prerequisites">Check prerequisites</a>
+          <a class="button button-secondary" href="#first-iteration">Start an iteration</a>
+        </div>
+        <p class="guide-reference">The instructions reflect the Sencif 1.0.0 reference documentation and must be checked against the official package before public release. Public access to the repository and release is still pending. This site does not host or mirror a distribution package.</p>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="availability" aria-labelledby="availability-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Use the official source</p>
+          <h2 id="availability-heading">Check access before you download</h2>
+          <p>The Sencif repository is currently private. The first public release is planned after Sencif Web is complete.</p>
+        </div>
+        <aside class="guide-callout" id="distribution-status">
+          <strong>No public package is available from this page.</strong>
+          <p>Before installing, check the <a href="https://github.com/Sencif/Sencif/releases">official Releases page</a> for a published package and verify that the repository is accessible. A release link is a place to check availability, not evidence that a download is ready.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section" id="prerequisites" aria-labelledby="prerequisites-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Prepare the project, not a framework stack</p>
+          <h2 id="prerequisites-heading">What you need</h2>
+          <p>Sencif is a set of versioned documents and instructions. It is not a library, application generator or command-line tool, and it adds no runtime dependencies to application code.</p>
+        </div>
+        <div class="guide-reference-grid">
+          <article class="guide-reference-card guide-reference-procedure">
+            <p class="card-label">For your project</p>
+            <h3>Use the tools your application requires</h3>
+            <ul>
+              <li>A new or existing software project.</li>
+              <li>An AI coding agent that can read and change project files and run the development and test tools the project needs.</li>
+              <li>The SDK, compiler, interpreter or other tools required by your project's language and technology.</li>
+            </ul>
+          </article>
+          <article class="guide-reference-card">
+            <p class="card-label">For Sencif work</p>
+            <h3>Generate and keep the iteration records</h3>
+            <ul>
+              <li>PlantUML must be able to generate the SVG diagrams required for completed tasks. Java and Graphviz needs depend on the installation method and diagrams.</li>
+              <li>Git is recommended to version the framework documents, application code and iteration history together.</li>
+              <li>Python is not a universal Sencif requirement; a project may need it for its own tools or selected helper scripts.</li>
+            </ul>
+          </article>
+        </div>
+        <aside class="guide-callout">
+          <strong>Optional or project-dependent tools</strong>
+          <p>An editor with PlantUML preview and an SVG viewer that follows relative code links is recommended. Use Playwright CLI or a compatible local invocation when the project requires browser validation. For this website, browser checks are part of the project's development rules; neither tool becomes a dependency of the published pages.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="incorporate" aria-labelledby="incorporate-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Keep one project and one history</p>
+          <h2 id="incorporate-heading">Add Sencif to a new or existing project</h2>
+          <p>When the official ZIP is available, download it from GitHub Releases and extract it into a temporary directory first. The package does not include a <code>.git</code> directory.</p>
+        </div>
+        <div class="responsibility-grid">
+          <article class="responsibility-card">
+            <p class="card-label">Existing project</p>
+            <h3>Merge the framework files into your repository</h3>
+            <ul>
+              <li>Keep the project's existing <code>.git</code> directory; do not initialize a separate Git repository for Sencif inside it.</li>
+              <li>Copy the full <code>.agents/</code> directory and <code>AGENTS.md</code> to the project root. If either exists, compare and merge the instructions and records; do not overwrite project files or iteration history.</li>
+              <li>Ensure the project's <code>AGENTS.md</code> tells the agent to consult <code>.agents/index.md</code>, while preserving other applicable instructions and resolving conflicts.</li>
+              <li>Keep the application's README. Save the framework guide as <code>SENCIF.md</code> if the package README would replace it.</li>
+            </ul>
+          </article>
+          <article class="responsibility-card">
+            <p class="card-label">New project</p>
+            <h3>Give the application its own project root</h3>
+            <ul>
+              <li>Choose the application directory and its own version-control setup. Sencif does not create a second repository or a project runtime.</li>
+              <li>Apply the same file-copy and merge rules. Keep <code>AGENTS.md</code> and <code>.agents/</code> alongside the application code and its project history.</li>
+              <li>Review ignore rules so they do not exclude the framework instructions, intentions, iteration records or diagrams.</li>
+              <li>Inspect the resulting changes before committing them to the project's repository.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="guide-normative-note">Do not extract the package directly over your project. Resolve existing files deliberately and preserve the project's Git history.</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="adapt" aria-labelledby="adapt-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Make the documents describe your project</p>
+          <h2 id="adapt-heading">Keep your license and adapt the examples</h2>
+          <p>The included SimpleCalc material illustrates Sencif. It is not a framework rule and the example package does not include the calculator implementation.</p>
+        </div>
+        <div class="responsibility-grid">
+          <article class="responsibility-card">
+            <p class="card-label">License and brand</p>
+            <h3>Two different sets of rights</h3>
+            <ul>
+              <li>Sencif is distributed under the MIT License. Keep its copyright and permission notice with copies or substantial portions of Sencif.</li>
+              <li>Keep the project's own license and brand policy. Store Sencif's notices alongside the framework, for example as <code>.agents/LICENSE-Sencif</code> and <code>.agents/TRADEMARK-Sencif.md</code>.</li>
+              <li>The MIT license does not grant use of the Sencif name or official logo as the brand of an independent product or modified distribution. Do not imply official status or endorsement; identify modified work clearly.</li>
+              <li>The brand policy does not claim that the Sencif name or logo is a registered trademark.</li>
+            </ul>
+          </article>
+          <article class="responsibility-card">
+            <p class="card-label">Project examples</p>
+            <h3>Replace sample decisions before development</h3>
+            <ul>
+              <li>Write the real project definition using its template or the <code>project-definition</code> skill. Keep an existing definition rather than replacing it with the SimpleCalc example.</li>
+              <li>Adapt or remove <code>arch.puml</code> and its references; the sample architecture is not a Sencif requirement.</li>
+              <li>Remove the example intention if it does not apply, and create an intention for the project's own outcome.</li>
+              <li>Set <code>current.conf</code> to the selected intention and iteration. Preserve completed iterations and any unfinished tasks.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-tinted" id="first-iteration" aria-labelledby="first-iteration-heading">
+      <div class="shell">
+        <div class="guide-section-heading">
+          <p class="section-kicker">Begin with an outcome</p>
+          <h2 id="first-iteration-heading">Prepare your first intention and iteration</h2>
+          <p>Read the project definition and <code>.agents/index.md</code> first. Then select an intention, set the iteration configuration and ask your agent to follow <code>AGENTS.md</code>.</p>
+        </div>
+        <ol class="workflow-diagram">
+          <li><span class="workflow-step-marker">01</span><div><h3>Define the project</h3><p>Describe the application's purpose, requirements, concepts and constraints in <code>.agents/project-definition.md</code>. Remove the sample definition if it is still present.</p></div></li>
+          <li><span class="workflow-step-marker">02</span><div><h3>Choose the first outcome</h3><p>Create an intention from the supplied template or use the <code>intention</code> skill. State observable success criteria, how they will be checked and what is out of scope.</p></div></li>
+          <li><span class="workflow-step-marker">03</span><div><h3>Select the iteration</h3><p>Set <code>iteration-name</code>, <code>intention-name</code>, <code>first-work-plan</code> and <code>approved-plan</code> in <code>.agents/iterations/current.conf</code>.</p></div></li>
+          <li><span class="workflow-step-marker">04</span><div><h3>Ask the agent to execute the instructions</h3><p>Request that the agent read <code>AGENTS.md</code> and execute the configured iteration. The agent follows <code>.agents/index.md</code>, including planning, implementation, validation and traceability.</p></div></li>
+          <li><span class="workflow-step-marker">05</span><div><h3>Review the result and its evidence</h3><p>Check the work, task records, test results, diagrams and validation report. A plan approval or completed checkbox alone does not establish that the result is verified.</p></div></li>
+        </ol>
+
+        <figure class="config-example" aria-labelledby="configuration-example-heading">
+          <div class="config-example-heading">
+            <p class="card-label">Illustrative review-first configuration</p>
+            <h3 id="configuration-example-heading">Select an intention and iteration</h3>
+          </div>
+          <pre><code>iteration-name=iteration-1
+intention-name=your-intention
+first-work-plan=true
+approved-plan=false</code></pre>
+          <figcaption>With <code>first-work-plan=true</code>, the agent saves a plan and stops for review. The user sets <code>approved-plan=true</code> when ready. With <code>first-work-plan=false</code>, the agent executes continuously and <code>approved-plan</code> does not create an approval pause.</figcaption>
+        </figure>
+
+        <section class="guide-section" id="real-example" aria-labelledby="real-example-heading">
+          <div class="guide-section-heading">
+            <p class="section-kicker">A real project record</p>
+            <h2 id="real-example-heading">The first Sencif Web iteration</h2>
+            <p>Sencif's own website was designed with Sencif. The example below corresponds to the first real Sencif Web iteration.</p>
+          </div>
+          <div class="guide-reference-grid">
+            <article class="guide-reference-card guide-reference-procedure">
+              <p class="card-label">Intention: Portada bilingüe de Sencif</p>
+              <h3>From a bilingual landing page to a verified increment</h3>
+              <p>The intention defined the first public-facing outcome. Its plan organized the work around understanding Sencif, navigating in both languages and identifying available resources. The tasks created the English and Spanish home pages, shared styling and navigation, then recorded the checks against the success criteria.</p>
+              <p>The validation report records local browser checks across both languages and 22 viewport combinations. It also distinguishes unavailable Firefox and WebKit runs and the fact that the website had not been published.</p>
+            </article>
+            <article class="guide-reference-card">
+              <p class="card-label">Selected records</p>
+              <h3>Follow the intention, work and evidence</h3>
+              <ul>
+                <li><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/intention-catalog/portada-bilingue/portada-bilingue.md">Intention</a></li>
+                <li><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.plan.md">Iteration plan</a></li>
+                <li><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.tasks.md">Tasks and diagrams</a></li>
+                <li><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.validation.md">Validation report</a></li>
+              </ul>
+              <p>These files are in the Sencif Web repository. Public access to them remains pending while that repository is private.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Simplicity · Iteration · Traceability</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
+      <span id="footer-repository-status" class="sr-only">Private repository; public access is pending.</span>
+    </div>
+  </footer>
+</body>
+</html>

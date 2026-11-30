@@ -1,4 +1,4 @@
-﻿# Mapa acumulado de código
+# Mapa acumulado de código
 
 - [REQ-001](../project-definition.md#req-001)
   - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
@@ -52,6 +52,44 @@
       - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — páginas equivalentes y cambios de idioma comprobados; sin operaciones públicas.
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio bidireccional de idioma y conservación del fragmento comprobados; no exporta operaciones públicas.
 
+- [REQ-003](../project-definition.md#req-003)
+  - [UC-001](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-001)
+    - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — guía bilingüe estática; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — estilos compartidos de guía.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno; no exporta operaciones públicas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico).
+    - [T-002](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html) y [docs/installation.html](../../docs/installation.html) — navegación y tarjeta inglesas; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — navegación y tarjeta españolas; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — navegación responsive y cambio de idioma; el script no exporta operaciones públicas.
+    - [T-003](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-003)
+      - [docs/installation.html](../../docs/installation.html), [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html) y [docs/skills.html](../../docs/skills.html) — contenido, rutas y layout ingleses comprobados; páginas sin operaciones públicas.
+      - [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html) y [docs/es/skills.html](../../docs/es/skills.html) — equivalencia, rutas y layout españoles comprobados; páginas sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — layout y cambio de idioma comprobados; el script no exporta operaciones públicas.
+  - [UC-002](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-002)
+    - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — prerrequisitos, licencia, marca y ejemplos; sin operaciones públicas.
+    - [T-003](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-003)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — contraste con README, CHANGELOG, LICENSE y TRADEMARK locales; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) — presentación responsive comprobada.
+  - [UC-003](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-003)
+    - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — preparación de intención e iteración y ejemplo real; sin operaciones públicas.
+    - [T-003](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-003)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — contenido, idioma y anclas comprobados; sin operaciones públicas.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — selector y fragmento comprobados; no exporta operaciones públicas.
+    - [T-004](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-004)
+      - Sin código asociado: verificación de acceso público previa a publicación pendiente.
+  - [UC-004](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-004)
+    - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — contenido equivalente y selector visible; sin operaciones públicas.
+    - [T-002](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html) y [docs/installation.html](../../docs/installation.html) — enlaces ingleses de escritorio y móvil; sin operaciones públicas.
+      - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — enlaces españoles de escritorio y móvil; sin operaciones públicas.
+    - [T-003](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-003)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — rutas alternas, fragmentos y presentación comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — diseño responsive y selector comprobados; el script no exporta operaciones públicas.
 - [REQ-004](../project-definition.md#req-004)
   - [UC-001](iteration-3/estructura-documental-sencif.plan.md#uc-001)
     - [T-001](iteration-3/estructura-documental-sencif.tasks.md#t-001)

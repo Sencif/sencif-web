@@ -1,0 +1,39 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Guías públicas" {
+  component "Guía de instalación inglesa\n[docs/installation.html]\nContenido, estado de distribución y enlaces\nOperaciones públicas: ninguna" as English [[../../../../docs/installation.html]]
+  component "Guía de instalación española\n[docs/es/instalacion.html]\nContenido equivalente y enlaces\nOperaciones públicas: ninguna" as Spanish [[../../../../docs/es/instalacion.html]]
+}
+
+component "Hoja de estilos compartida\n[docs/assets/site.css]\n.selectores .guide-* y .workflow-diagram\nOperaciones públicas: ninguna" as Styles [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\nListener click; conserva el fragmento\nNo exporta operaciones públicas" as Switcher [[../../../../docs/assets/language-switcher.js]]
+component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
+component "Repositorio oficial\nGitHub: Sencif/Sencif\nAcceso privado según la definición global" as Repository
+
+English ..> Styles : dependencia de hoja de estilos
+Spanish ..> Styles : dependencia de hoja de estilos
+English ..> Switcher : dependencia de script diferido
+Spanish ..> Switcher : dependencia de script diferido
+English ..> Logo : referencia img
+Spanish ..> Logo : referencia img
+English ..> Icon : referencia icon
+Spanish ..> Icon : referencia icon
+English ..> Spanish : href alternativo de idioma
+Spanish ..> English : href alternativo de idioma
+English ..> Repository : hipervínculo de disponibilidad; no llamada de API
+Spanish ..> Repository : hipervínculo de disponibilidad; no llamada de API
+
+note bottom of English
+  Anclas: #availability, #prerequisites,
+  #incorporate, #adapt, #first-iteration, #real-example.
+  Datos visibles: estado de acceso y cuatro registros de ejemplo.
+end note
+note bottom of Spanish
+  Anclas equivalentes y texto en español.
+  Datos visibles: estado de acceso y cuatro registros de ejemplo.
+end note
+@enduml

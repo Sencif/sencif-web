@@ -1,0 +1,63 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Páginas inglesas" {
+  component "Portada\n[docs/index.html]\nNavegación y tarjeta" as HomeEN [[../../../../docs/index.html]]
+  component "Flujo\n[docs/how-it-works.html]\nPágina comprobada" as HowEN [[../../../../docs/how-it-works.html]]
+  component "Estructura\n[docs/structure.html]\nPágina comprobada" as StructureEN [[../../../../docs/structure.html]]
+  component "Skills\n[docs/skills.html]\nPágina comprobada" as SkillsEN [[../../../../docs/skills.html]]
+  component "Instalación\n[docs/installation.html]\nSecciones y enlaces verificados" as InstallEN [[../../../../docs/installation.html]]
+}
+
+package "Páginas españolas" {
+  component "Portada\n[docs/es/index.html]\nNavegación y tarjeta" as HomeES [[../../../../docs/es/index.html]]
+  component "Flujo\n[docs/es/como-funciona.html]\nPágina comprobada" as HowES [[../../../../docs/es/como-funciona.html]]
+  component "Estructura\n[docs/es/estructura.html]\nPágina comprobada" as StructureES [[../../../../docs/es/estructura.html]]
+  component "Skills\n[docs/es/skills.html]\nPágina comprobada" as SkillsES [[../../../../docs/es/skills.html]]
+  component "Instalación\n[docs/es/instalacion.html]\nSecciones y enlaces verificados" as InstallES [[../../../../docs/es/instalacion.html]]
+}
+
+component "CSS compartido\n[docs/assets/site.css]\nDiseño de guías y navegación\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\nConserva fragmentos al cambiar idioma\nNo exporta operaciones públicas" as JS [[../../../../docs/assets/language-switcher.js]]
+component "Informe de validación\n[instalacion-y-primeros-pasos.validation.md]" as Report [[../instalacion-y-primeros-pasos.validation.md]]
+component "Mapa acumulado\n[iterations/code-map.md]" as Map [[../../code-map.md]]
+
+HomeEN ..> CSS : dependencia de estilos
+HowEN ..> CSS : dependencia de estilos
+StructureEN ..> CSS : dependencia de estilos
+SkillsEN ..> CSS : dependencia de estilos
+InstallEN ..> CSS : dependencia de estilos
+HomeES ..> CSS : dependencia de estilos
+HowES ..> CSS : dependencia de estilos
+StructureES ..> CSS : dependencia de estilos
+SkillsES ..> CSS : dependencia de estilos
+InstallES ..> CSS : dependencia de estilos
+
+HomeEN ..> JS : dependencia de script diferido
+HowEN ..> JS : dependencia de script diferido
+StructureEN ..> JS : dependencia de script diferido
+SkillsEN ..> JS : dependencia de script diferido
+InstallEN ..> JS : dependencia de script diferido
+HomeES ..> JS : dependencia de script diferido
+HowES ..> JS : dependencia de script diferido
+StructureES ..> JS : dependencia de script diferido
+SkillsES ..> JS : dependencia de script diferido
+InstallES ..> JS : dependencia de script diferido
+
+Report ..> InstallEN : registra idioma, contenido y enlaces
+Report ..> InstallES : registra equivalencia y presentación
+Map ..> InstallEN : traza T-001 a la página inglesa
+Map ..> InstallES : traza T-001 a la página española
+
+note bottom of InstallEN
+  Seis secciones propias de instalación,
+  anclas únicas, metadatos y enlaces internos.
+  Operaciones públicas: ninguna.
+end note
+note bottom of InstallES
+  Contenido equivalente en español y sin backticks
+  visibles para el código técnico.
+end note
+@enduml

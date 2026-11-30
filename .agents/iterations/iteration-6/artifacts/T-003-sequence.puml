@@ -1,0 +1,96 @@
+@startuml
+autonumber
+actor Revisor
+participant "Playwright CLI 0.1.25" as CLI
+participant "Microsoft Edge 158\nChromium" as Browser
+participant "Servidor HTTP local\nraíz docs/" as Server
+participant "Portada inglesa\n[docs/index.html]" as HomeEN [[../../../../docs/index.html]]
+participant "Portada española\n[docs/es/index.html]" as HomeES [[../../../../docs/es/index.html]]
+participant "Guía inglesa\n[docs/installation.html]" as English [[../../../../docs/installation.html]]
+participant "Guía española\n[docs/es/instalacion.html]" as Spanish [[../../../../docs/es/instalacion.html]]
+participant "CSS compartido\n[docs/assets/site.css]" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector de idioma\n[docs/assets/language-switcher.js]" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "PlantUML 1.2024.3" as PlantUML
+participant "Salidas SVG" as SVG
+participant "Informe\n[instalacion-y-primeros-pasos.validation.md]" as Report [[../instalacion-y-primeros-pasos.validation.md]]
+participant "Mapa\n[iterations/code-map.md]" as Map [[../../code-map.md]]
+
+Revisor -> CLI : Abre el sitio local en Edge desde la raíz docs/
+CLI -> Browser : goto /installation.html
+Browser -> Server : GET /installation.html
+Server -> English : Lee el HTML estático inglés
+English --> Server : Documento, anclas y enlaces
+Server --> Browser : 200 OK
+Browser -> CSS : GET /assets/site.css
+CSS --> Browser : Estilos y breakpoint de navegación a 980 px
+Browser -> JS : Carga script diferido
+JS --> Browser : Registra listener interno de clic para idioma
+
+loop Diez rutas del sitio (cinco inglesas y cinco españolas)
+  CLI -> Browser : goto ruta de idioma
+  Browser -> Server : GET HTML y recursos locales
+  Server --> Browser : 200 OK, lang, hreflang y contenido
+end
+
+loop Catorce anchuras por ruta (320 a 1440 px, incluidos breakpoints)
+  CLI -> Browser : setViewportSize(width, 960)
+  Browser --> CLI : scrollWidth = clientWidth
+end
+
+Revisor -> CLI : Activa la tarjeta inglesa de instalación
+CLI -> Browser : getByRole(link, Installation and first steps).click()
+Browser -> HomeEN : Resuelve href installation.html
+Browser -> Server : GET /installation.html
+Server --> Browser : 200 OK
+Browser --> Revisor : Abre la guía inglesa
+
+Revisor -> CLI : Activa la tarjeta española de instalación
+CLI -> Browser : getByRole(link, Instalación y primeros pasos).click()
+Browser -> HomeES : Resuelve href instalacion.html
+Browser -> Server : GET /es/instalacion.html
+Server --> Browser : 200 OK
+Browser --> Revisor : Abre la guía española
+
+Revisor -> CLI : Abre installation.html#adapt y selecciona ES
+CLI -> Browser : Click en enlace data-language-link
+Browser -> JS : Evento de click con fragmento #adapt
+JS --> Browser : Conserva #adapt en el destino
+Browser -> Server : GET /es/instalacion.html#adapt
+Server -> Spanish : Lee el HTML estático español
+Spanish --> Server : Documento y equivalentes de idioma
+Server --> Browser : 200 OK
+Browser --> Revisor : Muestra sección adapt en español
+Revisor -> CLI : Selecciona EN
+CLI -> Browser : Click en enlace data-language-link
+Browser -> JS : Evento de click con fragmento #adapt
+JS --> Browser : Conserva #adapt en el destino
+Browser -> Server : GET /installation.html#adapt
+Server --> Browser : 200 OK
+
+Revisor -> CLI : Prueba Tab, Enter y Tab en móvil
+CLI -> Browser : keyboard.press(Tab × 4), Enter, Tab
+Browser --> CLI : Foco llega a summary, abre details y pasa al primer enlace
+
+alt Contexto con JavaScript deshabilitado
+  Revisor -> CLI : Abre guía con javaScriptEnabled=false
+  CLI -> Browser : Navega a /installation.html
+  Browser -> Server : GET /installation.html
+  Server --> Browser : 200 OK; contenido HTML disponible
+  Revisor -> CLI : Abre details y selecciona ES
+  CLI -> Browser : Click nativo en summary y enlace ES
+  Browser -> Server : GET /es/instalacion.html
+  Server --> Browser : 200 OK; el enlace HTML funciona
+end
+
+loop Fuentes de diagramas T-001 a T-003
+  Revisor -> PlantUML : Ejecuta -tsvg en seis fuentes .puml
+  PlantUML -> SVG : Genera los seis documentos SVG
+  Revisor -> SVG : Valida XML, ausencia de errores y href relativos
+  SVG --> Revisor : Raíz svg y enlaces al código conservados
+end
+
+Revisor -> Report : Relaciona criterios, evidencias y límites
+Report --> Revisor : T-001 a T-003 locales verificados; T-004 pendiente
+Revisor -> Map : Añade REQ-003 → UC → T → código
+Map --> Revisor : Enlaces navegables a tareas y fuentes
+@enduml

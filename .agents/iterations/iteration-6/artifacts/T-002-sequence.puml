@@ -1,0 +1,47 @@
+@startuml
+actor Visitante
+participant Navegador
+participant "Portada inglesa\n[docs/index.html]" as HomeEN [[../../../../docs/index.html]]
+participant "Guía del flujo inglesa\n[docs/how-it-works.html]" as HowEN [[../../../../docs/how-it-works.html]]
+participant "Guía de estructura inglesa\n[docs/structure.html]" as StructureEN [[../../../../docs/structure.html]]
+participant "Guía de skills inglesa\n[docs/skills.html]" as SkillsEN [[../../../../docs/skills.html]]
+participant "Instalación inglesa\n[docs/installation.html]" as InstallEN [[../../../../docs/installation.html]]
+participant "Portada española\n[docs/es/index.html]" as HomeES [[../../../../docs/es/index.html]]
+participant "Instalación española\n[docs/es/instalacion.html]" as InstallES [[../../../../docs/es/instalacion.html]]
+participant "Servidor HTTP estático" as Server
+participant "Selector de idioma\n[docs/assets/language-switcher.js]" as Switcher [[../../../../docs/assets/language-switcher.js]]
+
+alt Enlace desde la portada inglesa
+  Visitante -> Navegador : Activa tarjeta Installation
+  Navegador -> HomeEN : Lee href installation.html
+else Enlace desde una guía inglesa
+  Visitante -> Navegador : Activa Installation en navegación
+  Navegador -> HowEN : La navegación ofrece installation.html
+  Navegador -> StructureEN : La navegación ofrece installation.html
+  Navegador -> SkillsEN : La navegación ofrece installation.html
+end
+Navegador -> Server : GET /installation.html
+Server -> InstallEN : Solicita documento estático
+InstallEN --> Server : HTML inglés
+Server --> Navegador : Página y ruta de idioma alternativo
+Navegador --> Visitante : Muestra guía inglesa
+
+Visitante -> Navegador : Abre menú móvil y activa Installation
+Navegador -> Server : GET /installation.html
+Server -> InstallEN : Solicita documento estático
+InstallEN --> Server : HTML con navegación móvil
+Server --> Navegador : Respuesta HTML
+
+Visitante -> Navegador : Selecciona ES
+Navegador -> Switcher : Evento click; conserva fragmento actual
+Navegador -> Server : GET /es/instalacion.html
+Server -> InstallES : Solicita documento estático
+InstallES --> Server : HTML español equivalente
+Server --> Navegador : Página y ruta de idioma alternativo
+Navegador --> Visitante : Muestra guía española
+
+Visitante -> Navegador : Activa tarjeta Instalación desde portada española
+Navegador -> HomeES : Lee href instalacion.html
+Navegador -> Server : GET /es/instalacion.html
+Server --> Navegador : Devuelve la guía española
+@enduml

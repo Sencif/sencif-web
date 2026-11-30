@@ -1,0 +1,57 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Páginas inglesas" {
+  component "Portada\n[docs/index.html]\nTarjeta y navegación" as HomeEN [[../../../../docs/index.html]]
+  component "Flujo\n[docs/how-it-works.html]\nNavegación" as HowEN [[../../../../docs/how-it-works.html]]
+  component "Estructura\n[docs/structure.html]\nNavegación" as StructureEN [[../../../../docs/structure.html]]
+  component "Skills\n[docs/skills.html]\nNavegación" as SkillsEN [[../../../../docs/skills.html]]
+  component "Instalación\n[docs/installation.html]\nDestino y navegación" as InstallEN [[../../../../docs/installation.html]]
+}
+
+package "Páginas españolas" {
+  component "Portada\n[docs/es/index.html]\nTarjeta y navegación" as HomeES [[../../../../docs/es/index.html]]
+  component "Flujo\n[docs/es/como-funciona.html]\nNavegación" as HowES [[../../../../docs/es/como-funciona.html]]
+  component "Estructura\n[docs/es/estructura.html]\nNavegación" as StructureES [[../../../../docs/es/estructura.html]]
+  component "Skills\n[docs/es/skills.html]\nNavegación" as SkillsES [[../../../../docs/es/skills.html]]
+  component "Instalación\n[docs/es/instalacion.html]\nDestino y navegación" as InstallES [[../../../../docs/es/instalacion.html]]
+}
+
+component "Estilos compartidos\n[docs/assets/site.css]\n.desktop-nav, .mobile-menu-panel y breakpoint móvil a 980 px\nOperaciones públicas: ninguna" as Styles [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\nListener de click; conserva el fragmento\nNo exporta operaciones públicas" as Switcher [[../../../../docs/assets/language-switcher.js]]
+
+HomeEN ..> InstallEN : href de tarjeta y navegación
+HowEN ..> InstallEN : href de escritorio y móvil
+StructureEN ..> InstallEN : href de escritorio y móvil
+SkillsEN ..> InstallEN : href de escritorio y móvil
+HomeES ..> InstallES : href de tarjeta y navegación
+HowES ..> InstallES : href de escritorio y móvil
+StructureES ..> InstallES : href de escritorio y móvil
+SkillsES ..> InstallES : href de escritorio y móvil
+InstallEN ..> InstallES : href alternativo
+InstallES ..> InstallEN : href alternativo
+
+HomeEN ..> Styles : dependencia CSS
+HowEN ..> Styles : dependencia CSS
+StructureEN ..> Styles : dependencia CSS
+SkillsEN ..> Styles : dependencia CSS
+InstallEN ..> Styles : dependencia CSS
+HomeES ..> Styles : dependencia CSS
+HowES ..> Styles : dependencia CSS
+StructureES ..> Styles : dependencia CSS
+SkillsES ..> Styles : dependencia CSS
+InstallES ..> Styles : dependencia CSS
+
+HomeEN ..> Switcher : carga diferida
+HowEN ..> Switcher : carga diferida
+StructureEN ..> Switcher : carga diferida
+SkillsEN ..> Switcher : carga diferida
+InstallEN ..> Switcher : carga diferida
+HomeES ..> Switcher : carga diferida
+HowES ..> Switcher : carga diferida
+StructureES ..> Switcher : carga diferida
+SkillsES ..> Switcher : carga diferida
+InstallES ..> Switcher : carga diferida
+@enduml
