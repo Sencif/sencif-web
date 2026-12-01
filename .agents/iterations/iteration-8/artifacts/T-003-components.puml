@@ -1,0 +1,66 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-003 — Verificación local del incremento
+left to right direction
+component "Playwright CLI 0.1.25 / Edge 158" as Browser
+artifact "preview.py\nPreviewHandler.translate_path(path)\nmain()\nSirve docs/ bajo ambas bases locales" as Preview [[../../../../tests/preview.py]]
+artifact "browser-seo.js\nCallback async anónimo (page)\n----\nPares de rutas, contextos JS, viewport\nSin operaciones exportadas" as BrowserTest [[../../../../tests/browser-seo.js]]
+artifact "site.css\nEstilos responsive y foco\nSin operaciones públicas" as CSS [[../../../../docs/assets/site.css]]
+artifact "language-switcher.js\nListener interno de clic\nConserva location.hash\nSin operaciones exportadas" as Switcher [[../../../../docs/assets/language-switcher.js]]
+artifact "sencif-logo-dark.svg\nImagen de marca" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+artifact "favicon.ico\nIcono del sitio" as Icon [[../../../../docs/assets/favicon.ico]]
+artifact "seo.py\nBASE_URL, DOCS, NS\nload_pages(), check_site(), write_sitemap(), main()\nPageParser: tags, titles, headings, text\nhandle_starttag(), handle_endtag(), handle_data()" as SEO [[../../../../tests/seo.py]]
+artifact "test_seo.py — SeoChecks\nroot, temp\nsetUp(), change(), assert_problem()\ntest_current_site()\ntest_broken_fragment_and_resource()\ntest_missing_description_and_wrong_language()\ntest_wrong_canonical_and_nonreciprocal_alternate()\ntest_indexing_restrictions_and_generation_safety()\ntest_stale_sitemap_and_regeneration()\ntest_duplicate_sitemap()\ntest_new_and_removed_pages_are_detected()\ntest_invalid_xml()\ntest_missing_primary_heading()\ntest_damaged_text_encoding()" as Tests [[../../../../tests/test_seo.py]]
+artifact "sitemap.xml\nInventario de canónicas" as Sitemap [[../../../../docs/sitemap.xml]]
+component "Sitio estático bilingüe" {
+  artifact "Portada EN\nindex.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENHome [[../../../../docs/index.html]]
+  artifact "Portada ES\nes/index.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESHome [[../../../../docs/es/index.html]]
+  artifact "Flujo EN\nhow-it-works.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENFlow [[../../../../docs/how-it-works.html]]
+  artifact "Flujo ES\nes/como-funciona.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESFlow [[../../../../docs/es/como-funciona.html]]
+  artifact "Estructura EN\nstructure.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENStructure [[../../../../docs/structure.html]]
+  artifact "Estructura ES\nes/estructura.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESStructure [[../../../../docs/es/estructura.html]]
+  artifact "Skills EN\nskills.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENSkills [[../../../../docs/skills.html]]
+  artifact "Skills ES\nes/skills.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESSkills [[../../../../docs/es/skills.html]]
+  artifact "Instalación EN\ninstallation.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENInstall [[../../../../docs/installation.html]]
+  artifact "Instalación ES\nes/instalacion.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESInstall [[../../../../docs/es/instalacion.html]]
+  artifact "Ejemplos EN\nexamples.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENExamples [[../../../../docs/examples.html]]
+  artifact "Ejemplos ES\nes/ejemplos.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESExamples [[../../../../docs/es/ejemplos.html]]
+}
+Browser --> BrowserTest : invoca callback(page) mediante run-code
+BrowserTest --> Browser : dirige navegación y recoge resultados
+Browser ..> Preview : solicitudes HTTP locales
+Preview ..> ENHome : sirve HTML sin compilar
+Preview ..> ESHome : sirve HTML sin compilar
+Browser ..> CSS : carga estilos de las páginas
+Browser ..> Switcher : carga script con JavaScript habilitado
+Browser ..> Logo : carga imagen
+Browser ..> Icon : carga icono
+BrowserTest ..> Sitemap : comprueba respuesta HTTP local
+Tests --> SEO : check_site() y write_sitemap() en copias
+SEO ..> Sitemap : valida XML y conjunto de canónicas
+BrowserTest ..> ENHome : inicia recorrido EN y menú
+BrowserTest ..> ESHome : comprueba selector y menú ES
+BrowserTest ..> ENFlow : comprueba navegación y contenido
+BrowserTest ..> ESFlow : comprueba navegación y contenido
+BrowserTest ..> ENStructure : comprueba navegación y contenido
+BrowserTest ..> ESStructure : comprueba navegación y contenido
+BrowserTest ..> ENSkills : comprueba navegación y contenido
+BrowserTest ..> ESSkills : comprueba navegación y contenido
+BrowserTest ..> ENInstall : comprueba navegación y contenido
+BrowserTest ..> ESInstall : comprueba navegación y contenido
+BrowserTest ..> ENExamples : comprueba navegación y contenido
+BrowserTest ..> ESExamples : comprueba navegación y contenido
+ENHome <--> ESHome : alternas y enlaces HTML equivalentes
+ENFlow <--> ESFlow : alternas y enlaces HTML equivalentes
+ENStructure <--> ESStructure : alternas y enlaces HTML equivalentes
+ENSkills <--> ESSkills : alternas y enlaces HTML equivalentes
+ENInstall <--> ESInstall : alternas y enlaces HTML equivalentes
+ENExamples <--> ESExamples : alternas y enlaces HTML equivalentes
+note bottom of BrowserTest
+Recorre las doce páginas de este componente en 96 escenarios:
+2 bases × 2 estados de JavaScript × 2 anchuras × 12 páginas.
+Además comprueba navegación española y cambios bidireccionales.
+end note
+@enduml
+

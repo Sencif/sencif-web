@@ -235,6 +235,25 @@
       - [docs/installation.html](../../docs/installation.html), [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html) y [docs/skills.html](../../docs/skills.html) — contenido y rutas inglesas comprobados.
       - [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html) y [docs/es/skills.html](../../docs/es/skills.html) — equivalencia, idioma y rutas españolas comprobados.
       - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — presentación adaptable y selector comprobados.
+  - [UC-001](iteration-8/visibilidad-en-buscadores.plan.md#uc-001)
+    - [T-001](iteration-8/visibilidad-en-buscadores.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — HTML estático revisado; sin operaciones públicas.
+  - [UC-002](iteration-8/visibilidad-en-buscadores.plan.md#uc-002)
+    - [T-002](iteration-8/visibilidad-en-buscadores.tasks.md#t-002)
+      - [docs/sitemap.xml](../../docs/sitemap.xml) — doce canónicas; sin operaciones públicas.
+      - [seo.py](../../tests/seo.py) — módulo de desarrollo: [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [main()](../../tests/seo.py); clase PageParser: [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py), [handle_data()](../../tests/seo.py).
+  - [UC-003](iteration-8/visibilidad-en-buscadores.plan.md#uc-003)
+    - [T-003](iteration-8/visibilidad-en-buscadores.tasks.md#t-003)
+      - [browser-seo.js](../../tests/browser-seo.js) — callback async anónimo; sin operaciones exportadas.
+      - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
+
 - [REQ-008](../project-definition.md#req-008)
   - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
     - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
@@ -254,6 +273,21 @@
       - [docs/es/index.html](../../docs/es/index.html) — recursos y enlaces comprobados; sin operaciones públicas.
       - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) — recurso gráfico de marca utilizado.
       - [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recurso gráfico de marca utilizado.
+
+  - [UC-001](iteration-8/visibilidad-en-buscadores.plan.md#uc-001)
+    - [T-001](iteration-8/visibilidad-en-buscadores.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — HTML estático revisado; sin operaciones públicas.
+  - [UC-003](iteration-8/visibilidad-en-buscadores.plan.md#uc-003)
+    - [T-003](iteration-8/visibilidad-en-buscadores.tasks.md#t-003)
+      - [browser-seo.js](../../tests/browser-seo.js) — callback async anónimo; sin operaciones exportadas.
+      - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
 
 - [REQ-009](../project-definition.md#req-009)
   - [UC-001](iteration-4/independencia-agente-contexto.plan.md#uc-001)
@@ -291,3 +325,35 @@
       - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — rutas, teclado, enlaces, fragmentos y diez anchuras comprobados; sin operaciones públicas.
       - [docs/assets/site.css](../../docs/assets/site.css) — distribución adaptable comprobada; sin operaciones públicas.
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma y conservación de fragmentos comprobados; no exporta operaciones públicas.
+
+- [REQ-010](../project-definition.md#req-010)
+  - [UC-001](iteration-8/visibilidad-en-buscadores.plan.md#uc-001)
+    - [T-001](iteration-8/visibilidad-en-buscadores.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — HTML estático revisado; sin operaciones públicas.
+  - [UC-002](iteration-8/visibilidad-en-buscadores.plan.md#uc-002)
+    - [T-002](iteration-8/visibilidad-en-buscadores.tasks.md#t-002)
+      - [docs/sitemap.xml](../../docs/sitemap.xml) — doce canónicas; sin operaciones públicas.
+      - [seo.py](../../tests/seo.py) — módulo de desarrollo: [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [main()](../../tests/seo.py); clase PageParser: [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py), [handle_data()](../../tests/seo.py).
+      - [test_seo.py](../../tests/test_seo.py) — SeoChecks: [setUp()](../../tests/test_seo.py), [change()](../../tests/test_seo.py), [assert_problem()](../../tests/test_seo.py), [test_current_site()](../../tests/test_seo.py), [test_broken_fragment_and_resource()](../../tests/test_seo.py), [test_missing_description_and_wrong_language()](../../tests/test_seo.py), [test_wrong_canonical_and_nonreciprocal_alternate()](../../tests/test_seo.py), [test_indexing_restrictions_and_generation_safety()](../../tests/test_seo.py), [test_stale_sitemap_and_regeneration()](../../tests/test_seo.py), [test_duplicate_sitemap()](../../tests/test_seo.py), [test_new_and_removed_pages_are_detected()](../../tests/test_seo.py), [test_invalid_xml()](../../tests/test_seo.py), [test_missing_primary_heading()](../../tests/test_seo.py), [test_damaged_text_encoding()](../../tests/test_seo.py).
+      - [tests/README.md](../../tests/README.md) — mantenimiento y límites del comprobador.
+  - [UC-003](iteration-8/visibilidad-en-buscadores.plan.md#uc-003)
+    - [T-002](iteration-8/visibilidad-en-buscadores.tasks.md#t-002)
+      - [seo.py](../../tests/seo.py) y [test_seo.py](../../tests/test_seo.py) — operaciones referidas en el caso de uso anterior.
+    - [T-003](iteration-8/visibilidad-en-buscadores.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — HTML estático revisado; sin operaciones públicas.
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — HTML estático revisado; sin operaciones públicas.
+      - [browser-seo.js](../../tests/browser-seo.js) — callback async anónimo; sin operaciones exportadas.
+      - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
+      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
+      - [seo.py](../../tests/seo.py) — check_site() y PageParser; operaciones detalladas en la tarea de mantenimiento.
+      - [test_seo.py](../../tests/test_seo.py) — suite SeoChecks, detallada en la tarea de mantenimiento.

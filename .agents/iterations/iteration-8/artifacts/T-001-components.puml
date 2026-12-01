@@ -1,0 +1,42 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-001 — Metadatos y contenido de las seis parejas
+left to right direction
+component "Sitio estático bilingüe" {
+  artifact "Portada EN\nindex.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENHome [[../../../../docs/index.html]]
+  artifact "Portada ES\nes/index.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESHome [[../../../../docs/es/index.html]]
+  artifact "Flujo EN\nhow-it-works.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENFlow [[../../../../docs/how-it-works.html]]
+  artifact "Flujo ES\nes/como-funciona.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESFlow [[../../../../docs/es/como-funciona.html]]
+  artifact "Estructura EN\nstructure.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENStructure [[../../../../docs/structure.html]]
+  artifact "Estructura ES\nes/estructura.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESStructure [[../../../../docs/es/estructura.html]]
+  artifact "Skills EN\nskills.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENSkills [[../../../../docs/skills.html]]
+  artifact "Skills ES\nes/skills.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESSkills [[../../../../docs/es/skills.html]]
+  artifact "Instalación EN\ninstallation.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENInstall [[../../../../docs/installation.html]]
+  artifact "Instalación ES\nes/instalacion.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESInstall [[../../../../docs/es/instalacion.html]]
+  artifact "Ejemplos EN\nexamples.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ENExamples [[../../../../docs/examples.html]]
+  artifact "Ejemplos ES\nes/ejemplos.html\n----\nlang, title, meta description\ncanonical y hreflang\nencabezados e hipervínculos\nSin operaciones públicas" as ESExamples [[../../../../docs/es/ejemplos.html]]
+}
+ENHome <--> ESHome : enlaces HTML y alternas recíprocas
+ENFlow <--> ESFlow : enlaces HTML y alternas recíprocas
+ENStructure <--> ESStructure : enlaces HTML y alternas recíprocas
+ENSkills <--> ESSkills : enlaces HTML y alternas recíprocas
+ENInstall <--> ESInstall : enlaces HTML y alternas recíprocas
+ENExamples <--> ESExamples : enlaces HTML y alternas recíprocas
+ENHome --> ENFlow : enlace de navegación
+ESHome --> ESFlow : enlace de navegación
+ENHome --> ENStructure : enlace de navegación
+ESHome --> ESStructure : enlace de navegación
+ENHome --> ENSkills : enlace de navegación
+ESHome --> ESSkills : enlace de navegación
+ENHome --> ENInstall : enlace de navegación
+ESHome --> ESInstall : enlace de navegación
+ENHome --> ENExamples : enlace de navegación
+ESHome --> ESExamples : enlace de navegación
+legend bottom
+Las flechas representan enlaces declarados, no llamadas a operaciones.
+Se reutilizan las doce páginas; se precisan descripciones de portada,
+caracteres y referencias al repositorio sin alterar el diseño.
+endlegend
+@enduml
+

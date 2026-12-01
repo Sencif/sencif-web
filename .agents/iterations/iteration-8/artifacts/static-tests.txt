@@ -1,0 +1,18 @@
+Salida de unittest; se retira unicamente el envoltorio de stderr de PowerShell.
+
+test_broken_fragment_and_resource (test_seo.SeoChecks) ... ok
+test_current_site (test_seo.SeoChecks) ... ok
+test_damaged_text_encoding (test_seo.SeoChecks) ... ok
+test_duplicate_sitemap (test_seo.SeoChecks) ... ok
+test_indexing_restrictions_and_generation_safety (test_seo.SeoChecks) ... ok
+test_invalid_xml (test_seo.SeoChecks) ... ok
+test_missing_description_and_wrong_language (test_seo.SeoChecks) ... ok
+test_missing_primary_heading (test_seo.SeoChecks) ... ok
+test_new_and_removed_pages_are_detected (test_seo.SeoChecks) ... ok
+test_stale_sitemap_and_regeneration (test_seo.SeoChecks) ... ok
+test_wrong_canonical_and_nonreciprocal_alternate (test_seo.SeoChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 10.863s
+
+OK

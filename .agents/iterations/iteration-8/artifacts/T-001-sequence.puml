@@ -1,0 +1,56 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-001 — Revisión editorial del HTML existente
+actor "Agente que revisa" as Editor
+participant "Portada EN\nindex.html" as ENHome [[../../../../docs/index.html]]
+participant "Portada ES\nes/index.html" as ESHome [[../../../../docs/es/index.html]]
+participant "Flujo EN\nhow-it-works.html" as ENFlow [[../../../../docs/how-it-works.html]]
+participant "Flujo ES\nes/como-funciona.html" as ESFlow [[../../../../docs/es/como-funciona.html]]
+participant "Estructura EN\nstructure.html" as ENStructure [[../../../../docs/structure.html]]
+participant "Estructura ES\nes/estructura.html" as ESStructure [[../../../../docs/es/estructura.html]]
+participant "Skills EN\nskills.html" as ENSkills [[../../../../docs/skills.html]]
+participant "Skills ES\nes/skills.html" as ESSkills [[../../../../docs/es/skills.html]]
+participant "Instalación EN\ninstallation.html" as ENInstall [[../../../../docs/installation.html]]
+participant "Instalación ES\nes/instalacion.html" as ESInstall [[../../../../docs/es/instalacion.html]]
+participant "Ejemplos EN\nexamples.html" as ENExamples [[../../../../docs/examples.html]]
+participant "Ejemplos ES\nes/ejemplos.html" as ESExamples [[../../../../docs/es/ejemplos.html]]
+Editor -> ENHome : lee metadatos, encabezados, enlaces y contenido
+ENHome --> Editor : HTML estático de Portada EN
+Editor -> ESHome : lee metadatos, encabezados, enlaces y contenido
+ESHome --> Editor : HTML estático de Portada ES
+Editor -> ENFlow : lee metadatos, encabezados, enlaces y contenido
+ENFlow --> Editor : HTML estático de Flujo EN
+Editor -> ESFlow : lee metadatos, encabezados, enlaces y contenido
+ESFlow --> Editor : HTML estático de Flujo ES
+Editor -> ENStructure : lee metadatos, encabezados, enlaces y contenido
+ENStructure --> Editor : HTML estático de Estructura EN
+Editor -> ESStructure : lee metadatos, encabezados, enlaces y contenido
+ESStructure --> Editor : HTML estático de Estructura ES
+Editor -> ENSkills : lee metadatos, encabezados, enlaces y contenido
+ENSkills --> Editor : HTML estático de Skills EN
+Editor -> ESSkills : lee metadatos, encabezados, enlaces y contenido
+ESSkills --> Editor : HTML estático de Skills ES
+Editor -> ENInstall : lee metadatos, encabezados, enlaces y contenido
+ENInstall --> Editor : HTML estático de Instalación EN
+Editor -> ESInstall : lee metadatos, encabezados, enlaces y contenido
+ESInstall --> Editor : HTML estático de Instalación ES
+Editor -> ENExamples : lee metadatos, encabezados, enlaces y contenido
+ENExamples --> Editor : HTML estático de Ejemplos EN
+Editor -> ESExamples : lee metadatos, encabezados, enlaces y contenido
+ESExamples --> Editor : HTML estático de Ejemplos ES
+Editor -> Editor : compara tema, idioma, equivalencia y exactitud
+Editor -> ENHome : precisa la descripción del desarrollo por intenciones
+Editor -> ESHome : precisa la descripción del desarrollo por intenciones
+Editor -> ENFlow : corrige caracteres deteriorados
+Editor -> ENStructure : corrige caracteres deteriorados
+Editor -> ENSkills : corrige caracteres deteriorados
+Editor -> ENInstall : corrige caracteres deteriorados
+Editor -> ENStructure : retira afirmaciones actuales de repositorio privado
+Editor -> ESStructure : retira afirmaciones actuales de repositorio privado
+note over Editor
+Flujo de edición documental real;
+no representa métodos de las páginas HTML.
+end note
+@enduml
+

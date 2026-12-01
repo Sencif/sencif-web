@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "method": "anonymous HTTPS GET",
+  "results": [
+    {
+      "url": "https://sencif.github.io/sencif-web/",
+      "status": 404,
+      "final_url": "https://sencif.github.io/sencif-web/",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "X-Robots-Tag": null,
+        "Link": null,
+        "Location": null
+      }
+    },
+    {
+      "url": "https://sencif.github.io/sencif-web/sitemap.xml",
+      "status": 404,
+      "final_url": "https://sencif.github.io/sencif-web/sitemap.xml",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "X-Robots-Tag": null,
+        "Link": null,
+        "Location": null
+      }
+    },
+    {
+      "url": "https://sencif.github.io/robots.txt",
+      "status": 404,
+      "final_url": "https://sencif.github.io/robots.txt",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "X-Robots-Tag": null,
+        "Link": null,
+        "Location": null
+      }
+    }
+  ]
+}

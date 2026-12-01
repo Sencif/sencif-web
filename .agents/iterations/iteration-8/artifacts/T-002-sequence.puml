@@ -1,0 +1,38 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-002 — Generación segura y detección de desajustes
+actor "Persona que mantiene el sitio" as Person
+participant "seo.py" as SEO [[../../../../tests/seo.py]]
+participant "PageParser\nseo.py" as Parser [[../../../../tests/seo.py]]
+participant "sitemap.xml" as Sitemap [[../../../../docs/sitemap.xml]]
+participant "SeoChecks\ntest_seo.py" as Tests [[../../../../tests/test_seo.py]]
+Person -> SEO : main() con --write-sitemap
+SEO -> SEO : write_sitemap(root, base_url)
+SEO -> SEO : check_site(..., check_sitemap=False)
+SEO -> SEO : load_pages(root)
+loop Cada HTML público, incluidos futuros documentos
+ SEO -> Parser : PageParser() y feed(HTML) de HTMLParser
+ Parser -> Parser : handle_starttag(), handle_data(), handle_endtag()
+ Parser --> SEO : tags, titles, headings y text
+end
+SEO -> SEO : comprueba metadatos, canónicas, alternas,\nenlaces, fragmentos, recursos y alcance
+alt Fuentes incoherentes
+ SEO --> Person : errores y salida 1; conserva sitemap existente
+else Fuentes coherentes
+ SEO -> Sitemap : escribe urlset con una loc por canónica
+ Sitemap --> SEO : XML UTF-8 guardado
+ SEO --> Person : salida 0
+end
+Person -> Tests : ejecuta unittest en copias temporales
+Tests -> SEO : check_site() ante errores deliberados
+SEO --> Tests : lista de errores detectados
+Tests -> SEO : write_sitemap() ante noindex
+SEO --> Tests : errores; XML original conservado
+Tests -> SEO : write_sitemap() con alta de pareja enlazada
+SEO --> Tests : XML actualizado
+Tests -> SEO : check_site() después de retirar una página
+SEO --> Tests : detecta sitemap obsoleto y enlaces rotos
+Tests --> Person : 11 pruebas correctas
+@enduml
+

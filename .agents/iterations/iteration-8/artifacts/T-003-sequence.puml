@@ -1,0 +1,44 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-003 — Regresión en escenarios locales reales
+actor "Agente que valida" as Reviewer
+participant "Playwright CLI" as CLI
+participant "browser-seo.js" as Test [[../../../../tests/browser-seo.js]]
+participant "Edge 158" as Browser
+participant "Servidor HTTP local\npreview.py" as Host [[../../../../tests/preview.py]]
+participant "language-switcher.js" as Switcher [[../../../../docs/assets/language-switcher.js]]
+participant "sitemap.xml" as Sitemap [[../../../../docs/sitemap.xml]]
+Reviewer -> CLI : run-code --filename tests/browser-seo.js
+CLI -> Test : invoca callback async(page)
+loop / y /sencif-web/ × JavaScript sí/no × 390/1440 px
+ Test -> Browser : crea contexto aislado y abre portada
+ Browser -> Host : GET HTML y recursos locales
+ Host --> Browser : HTTP 200 y contenido estático
+ loop Seis parejas de páginas
+  Test -> Browser : abre menú con Espacio en móvil; sigue enlace HTML
+  Browser -> Host : GET guía EN
+  Host --> Browser : HTML con título, descripción, idioma y contenido
+  Test -> Browser : comprueba canónica, H1, imágenes y anchura
+  Test -> Browser : abre #main y pulsa selector ES
+  alt JavaScript habilitado
+   Browser -> Switcher : ejecuta listener interno de clic
+   Switcher --> Browser : href de destino conserva #main
+  else JavaScript desactivado
+   Browser -> Browser : sigue href HTML al documento equivalente
+  end
+  Browser -> Host : GET documento ES sin fragmento
+  Host --> Browser : HTML español y recursos
+  Browser -> Browser : aplica fragmento cuando existe
+  Test -> Browser : comprueba ES; cambia a EN; prueba navegación ES
+ end
+ Test -> Host : GET sitemap.xml mediante contexto HTTP
+ Host -> Sitemap : lee XML estático
+ Sitemap --> Host : inventario de canónicas
+ Host --> Test : HTTP 200 y XML
+ Test -> Browser : cierra solo el contexto de prueba
+end
+Test --> CLI : 96 escenarios; cero errores de carga o consola
+CLI --> Reviewer : resultado Edge 158.0.4370.45
+@enduml
+
