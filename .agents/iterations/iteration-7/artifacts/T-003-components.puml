@@ -1,0 +1,26 @@
+@startuml
+title T-003 — Verificación local de ejemplos y navegación
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+component "Portada inglesa\n[docs/index.html]\n----\nNav Examples y tarjeta activa\nlang=en y enlaces alternos\nOperaciones públicas: ninguna" as ENHome [[../../../../docs/index.html]]
+component "Portada española\n[docs/es/index.html]\n----\nNav Ejemplos y tarjeta activa\nlang=es y enlaces alternos\nOperaciones públicas: ninguna" as ESHome [[../../../../docs/es/index.html]]
+component "Ejemplos inglés\n[docs/examples.html]\n----\nTraza real e ilustración\nIDs y enlaces revisados\nOperaciones públicas: ninguna" as ENExamples [[../../../../docs/examples.html]]
+component "Ejemplos español\n[docs/es/ejemplos.html]\n----\nContenido equivalente\nIDs y enlaces revisados\nOperaciones públicas: ninguna" as ESExamples [[../../../../docs/es/ejemplos.html]]
+component "CSS compartido\n[docs/assets/site.css]\n----\nReglas responsive y foco visible\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nListener interno de clic\nConserva el fragmento\nNo exporta operaciones públicas" as Switcher [[../../../../docs/assets/language-switcher.js]]
+component "Edge 158 · Playwright CLI 0.1.25\nPruebas locales de navegador\nNo pertenece al código publicado" as BrowserCheck
+
+BrowserCheck --> ENHome : comprueba enlaces y navegación móvil
+BrowserCheck --> ESHome : verifica lang y navegación enlazada
+BrowserCheck --> ENExamples : examina contenido, fragmentos y anchuras
+BrowserCheck --> ESExamples : examina idioma equivalente y selector
+ENHome ..> CSS : depende de estilos compartidos
+ESHome ..> CSS : depende de estilos compartidos
+ENExamples ..> CSS : depende de estilos compartidos
+ESExamples ..> CSS : depende de estilos compartidos
+ENExamples ..> Switcher : carga script de idioma
+ESExamples ..> Switcher : carga script de idioma
+@enduml

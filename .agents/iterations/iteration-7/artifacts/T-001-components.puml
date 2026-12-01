@@ -1,0 +1,26 @@
+@startuml
+title T-001 — Guía bilingüe de ejemplos prácticos
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+component "Navegador" as Browser
+component "Alojamiento estático" as Host
+component "Guía de ejemplos inglesa\n[docs/examples.html]\n----\nHTML lang=en; traza real e ilustración\ncanonical y hreflang\nOperaciones públicas: ninguna" as EN [[../../../../docs/examples.html]]
+component "Guía de ejemplos española\n[docs/es/ejemplos.html]\n----\nHTML lang=es; contenido equivalente\ncanonical y hreflang\nOperaciones públicas: ninguna" as ES [[../../../../docs/es/ejemplos.html]]
+component "Estilos compartidos\n[docs/assets/site.css]\n----\nPresentación de guías y ejemplos\nOperaciones públicas: ninguna" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\n[docs/assets/language-switcher.js]\n----\nListener interno de clic\nConserva el fragmento actual\nNo exporta operaciones públicas" as Switcher [[../../../../docs/assets/language-switcher.js]]
+
+Visitor --> Browser : abre una guía o un enlace de sección
+Browser --> Host : solicita HTML y recursos estáticos
+Host ..> EN : sirve la guía inglesa
+Host ..> ES : sirve la guía española
+EN ..> CSS : depende de los estilos compartidos
+ES ..> CSS : depende de los estilos compartidos
+EN ..> Switcher : carga el script diferido
+ES ..> Switcher : carga el script diferido
+EN --> ES : enlace alternativo hreflang=es
+ES --> EN : enlace alternativo hreflang=en
+@enduml

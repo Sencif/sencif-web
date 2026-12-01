@@ -96,7 +96,7 @@ def validate(document, template, draft):
             section = text
         if not re.match(r"REQ(?:[-\s]|$)", text, re.IGNORECASE):
             continue
-        match = re.fullmatch(r"REQ-([0-9]{3,}) — (\S.*)", text)
+        match = re.fullmatch(r"REQ-([0-9]{3}) — (\S.*)", text)
         if depth != 3 or not match or int(match[1]) == 0:
             errors.append(f"Invalid requirement heading on line {line + 1}.")
             continue

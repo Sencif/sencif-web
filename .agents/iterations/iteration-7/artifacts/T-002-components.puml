@@ -1,0 +1,43 @@
+@startuml
+title T-002 — Acceso bilingüe a ejemplos desde la navegación
+top to bottom direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+package "Páginas inglesas" {
+  component "Portada\n[docs/index.html]\nMenú y tarjeta enlazan" as ENHome [[../../../../docs/index.html]]
+  component "Ciclo\n[docs/how-it-works.html]\nEnlace en menús" as ENFlow [[../../../../docs/how-it-works.html]]
+  component "Estructura\n[docs/structure.html]\nEnlace en menús" as ENStructure [[../../../../docs/structure.html]]
+  component "Skills\n[docs/skills.html]\nEnlace en menús" as ENSkills [[../../../../docs/skills.html]]
+  component "Instalación\n[docs/installation.html]\nEnlace en menús" as ENInstall [[../../../../docs/installation.html]]
+  component "Ejemplos\n[docs/examples.html]\nDestino y selector de idioma" as ENExamples [[../../../../docs/examples.html]]
+}
+package "Páginas españolas" {
+  component "Portada\n[docs/es/index.html]\nMenú y tarjeta enlazan" as ESHome [[../../../../docs/es/index.html]]
+  component "Ciclo\n[docs/es/como-funciona.html]\nEnlace en menús" as ESFlow [[../../../../docs/es/como-funciona.html]]
+  component "Estructura\n[docs/es/estructura.html]\nEnlace en menús" as ESStructure [[../../../../docs/es/estructura.html]]
+  component "Skills\n[docs/es/skills.html]\nEnlace en menús" as ESSkills [[../../../../docs/es/skills.html]]
+  component "Instalación\n[docs/es/instalacion.html]\nEnlace en menús" as ESInstall [[../../../../docs/es/instalacion.html]]
+  component "Ejemplos\n[docs/es/ejemplos.html]\nDestino y selector de idioma" as ESExamples [[../../../../docs/es/ejemplos.html]]
+}
+component "Selector de idioma\n[docs/assets/language-switcher.js]\nListener click; conserva fragmento\nNo exporta operaciones públicas" as Switcher [[../../../../docs/assets/language-switcher.js]]
+
+Visitor --> ENHome : navegación o tarjeta
+Visitor --> ESHome : navegación o tarjeta
+ENHome --> ENExamples : href examples.html
+ENFlow --> ENExamples : href examples.html
+ENStructure --> ENExamples : href examples.html
+ENSkills --> ENExamples : href examples.html
+ENInstall --> ENExamples : href examples.html
+ESHome --> ESExamples : href ejemplos.html
+ESFlow --> ESExamples : href ejemplos.html
+ESStructure --> ESExamples : href ejemplos.html
+ESSkills --> ESExamples : href ejemplos.html
+ESInstall --> ESExamples : href ejemplos.html
+ENExamples ..> Switcher : carga diferida
+ESExamples ..> Switcher : carga diferida
+ENExamples --> ESExamples : selector y hreflang
+ESExamples --> ENExamples : selector y hreflang
+@enduml

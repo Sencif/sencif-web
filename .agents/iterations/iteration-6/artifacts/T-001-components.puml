@@ -12,7 +12,8 @@ component "Hoja de estilos compartida\n[docs/assets/site.css]\n.selectores .guid
 component "Selector de idioma\n[docs/assets/language-switcher.js]\nListener click; conserva el fragmento\nNo exporta operaciones públicas" as Switcher [[../../../../docs/assets/language-switcher.js]]
 component "Logotipo\n[docs/assets/sencif-logo-dark.svg]" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
 component "Favicon\n[docs/assets/favicon.ico]" as Icon [[../../../../docs/assets/favicon.ico]]
-component "Repositorio oficial\nGitHub: Sencif/Sencif\nAcceso privado según la definición global" as Repository
+component "Repositorio oficial\nGitHub: Sencif/Sencif\nPúblico, comprobado el 2026-12-01\nRelease v1.0.0 sin assets; ZIP/TAR generados\nDescarga directa pendiente de comprobación" as Repository
+component "Registros de Sencif Web\nRepositorio y cuatro registros seleccionados\nAcceso público no confirmado; URL del repositorio devuelve 404" as Records
 
 English ..> Styles : dependencia de hoja de estilos
 Spanish ..> Styles : dependencia de hoja de estilos
@@ -26,6 +27,8 @@ English ..> Spanish : href alternativo de idioma
 Spanish ..> English : href alternativo de idioma
 English ..> Repository : hipervínculo de disponibilidad; no llamada de API
 Spanish ..> Repository : hipervínculo de disponibilidad; no llamada de API
+English ..> Records : hipervínculos a registros de ejemplo
+Spanish ..> Records : hipervínculos a registros de ejemplo
 
 note bottom of English
   Anclas: #availability, #prerequisites,

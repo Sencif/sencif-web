@@ -1,0 +1,39 @@
+@startuml
+title T-003 — Comprobación local de la guía bilingüe
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Revisión de la iteración" as Reviewer
+participant "Playwright CLI 0.1.25" as CLI
+participant "Edge 158" as Browser
+participant "Servidor HTTP local" as Host
+participant "Portada\n[docs/index.html]" as Home [[../../../../docs/index.html]]
+participant "Ejemplos EN\n[docs/examples.html]" as EN [[../../../../docs/examples.html]]
+participant "Ejemplos ES\n[docs/es/ejemplos.html]" as ES [[../../../../docs/es/ejemplos.html]]
+participant "Selector\n[docs/assets/language-switcher.js]" as Switcher [[../../../../docs/assets/language-switcher.js]]
+
+Reviewer -> CLI : inicia sesión con canal msedge
+CLI -> Browser : abre URL local
+Browser -> Host : GET /index.html
+Host -> Home : sirve HTML inglés
+Home --> Host : navegación desktop y móvil
+Host --> Browser : código y recursos HTTP 200
+Reviewer -> CLI : establece viewport 390 × 844 y abre menú
+CLI -> Browser : activa summary y enlace Examples
+Browser -> Host : GET /examples.html
+Host -> EN : sirve la guía
+EN --> Host : contenido real e ilustrativo
+Host --> Browser : HTML con CSS y selector
+Reviewer -> CLI : abre #illustrative y cambia a ES
+CLI -> Browser : clic en data-language-link
+Browser -> Switcher : ejecuta listener de clic
+Switcher --> Browser : conserva el fragmento existente
+Browser -> Host : GET /es/ejemplos.html#illustrative
+Host -> ES : sirve la guía española
+ES --> Host : lang=es y contenido equivalente
+Host --> Browser : documento español
+Reviewer -> CLI : compara clientWidth y scrollWidth
+CLI -> Browser : mide 320, 390 y 1440 px
+Browser --> CLI : sin desbordamiento horizontal en páginas comprobadas
+CLI --> Reviewer : sin errores ni avisos de consola
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+title T-002 — Acceso a ejemplos desde las páginas de entrada
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Portada inglesa\n[docs/index.html]" as EN [[../../../../docs/index.html]]
+participant "Guía de ejemplos inglesa\n[docs/examples.html]" as ExEN [[../../../../docs/examples.html]]
+participant "Portada española\n[docs/es/index.html]" as ES [[../../../../docs/es/index.html]]
+participant "Guía de ejemplos española\n[docs/es/ejemplos.html]" as ExES [[../../../../docs/es/ejemplos.html]]
+
+alt visita en inglés
+  Visitor -> Browser : abre /index.html
+  Browser -> EN : carga la portada
+  Visitor -> Browser : activa Examples en nav o tarjeta
+  Browser -> ExEN : navega a examples.html
+else visita en español
+  Visitor -> Browser : abre /es/index.html
+  Browser -> ES : carga la portada
+  Visitor -> Browser : activa Ejemplos en nav o tarjeta
+  Browser -> ExES : navega a ejemplos.html
+end
+@enduml

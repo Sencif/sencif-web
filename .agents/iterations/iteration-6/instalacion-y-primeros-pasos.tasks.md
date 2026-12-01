@@ -69,6 +69,15 @@ Las tareas siguen el [plan de trabajo](instalacion-y-primeros-pasos.plan.md) y e
 
 **Casos de uso:** [UC-003](instalacion-y-primeros-pasos.plan.md#uc-003).
 
-- [ ] Verificar en GitHub que el repositorio, la release y sus paquetes y los cuatro registros del ejemplo son accesibles públicamente; actualizar solo los estados respaldados por esa comprobación.
+- [x] Confirmar que `Sencif/Sencif` es público y actualizar en las páginas bilingües el estado del repositorio oficial.
+- [x] Confirmar que la release `v1.0.0` está publicada, que no tiene assets adicionales y que GitHub devuelve las URLs de los archivos fuente ZIP/TAR; enlazar la release y sus archivos fuente en ambas guías.
+- [ ] Comprobar la descarga directa de los archivos fuente ZIP/TAR y confirmar el acceso público al repositorio de Sencif Web y a sus cuatro registros; actualizar solo los estados respaldados por esa comprobación.
 
-**Estado pendiente:** esta comprobación es una puerta previa a la publicación. La definición global indica que el repositorio continúa privado y que la release se publicará después de completar Sencif Web. La accesibilidad pública no se pudo confirmar en esta ejecución; volver a comprobarla antes de publicar y dejar el contenido y los enlaces sujetos a esa evidencia.
+**Componentes y elementos modificados:**
+
+- Páginas inglesas: [docs/index.html](../../../docs/index.html), [docs/how-it-works.html](../../../docs/how-it-works.html), [docs/structure.html](../../../docs/structure.html), [docs/skills.html](../../../docs/skills.html) y [docs/installation.html](../../../docs/installation.html) — estado público del repositorio oficial en navegación y pie; la portada también lo indica en su mensaje de acceso. La guía de instalación incluye el estado de la release v1.0.0 y sus enlaces de descarga de fuentes. Páginas estáticas, sin operaciones públicas.
+- Páginas españolas: [docs/es/index.html](../../../docs/es/index.html), [docs/es/como-funciona.html](../../../docs/es/como-funciona.html), [docs/es/estructura.html](../../../docs/es/estructura.html), [docs/es/skills.html](../../../docs/es/skills.html) y [docs/es/instalacion.html](../../../docs/es/instalacion.html) — estado público del repositorio oficial en navegación y pie; la portada también lo indica en su mensaje de acceso. La guía de instalación incluye el estado de la release v1.0.0 y sus enlaces de descarga de fuentes. Páginas estáticas, sin operaciones públicas.
+
+**Comprobación parcial (2026-12-01):** la página pública de [Sencif/Sencif](https://github.com/Sencif/Sencif) confirma que el repositorio está marcado como público; la comprobación previa de la API confirma que la release `v1.0.0` está publicada, no tiene assets adicionales y ofrece URLs ZIP/TAR para sus fuentes. La petición HTTP HEAD actual no llegó a GitHub porque el entorno intenta usar un proxy local en `127.0.0.1:9`; por tanto, la descarga directa sigue sin verificar. La URL pública de [Sencif/sencif-web](https://github.com/Sencif/sencif-web) devuelve 404 y no confirma acceso a los cuatro registros seleccionados. La interacción posterior a la última actualización de las guías tampoco se pudo repetir: Playwright CLI terminó con `EPERM` al iniciar su proceso.
+
+**Estado pendiente:** esta comprobación es una puerta previa a la publicación. Confirmar la descarga directa de los archivos fuente y el acceso al repositorio de Sencif Web y a los cuatro registros antes de publicar. Mantener esta tarea sin marcar y los estados sujetos a evidencia pública.

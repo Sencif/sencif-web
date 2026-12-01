@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -28,8 +28,8 @@
         <a href="structure.html">Structure</a>
         <a href="skills.html">Skills</a>
         <a href="installation.html" aria-current="page">Installation</a>
-        <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
-        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+        <a href="examples.html">Examples</a>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Public</span></a>
       </nav>
       <nav class="language-switcher desktop-language" aria-label="Language">
         <span lang="en" aria-current="page">EN</span>
@@ -47,14 +47,14 @@
             <a href="structure.html">Structure</a>
             <a href="skills.html">Skills</a>
             <a href="installation.html" aria-current="page">Installation</a>
-            <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
-            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+            <a href="examples.html">Examples</a>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Public</span></a>
           </nav>
         </div>
       </details>
     </div>
   </header>
-  <span id="repository-status" class="sr-only">Private repository; public access is pending.</span>
+  <span id="repository-status" class="sr-only">The official Sencif repository is publicly accessible.</span>
 
   <main id="main" class="guide-main">
     <section class="guide-hero" id="top" aria-labelledby="guide-title">
@@ -66,7 +66,7 @@
           <a class="button button-primary" href="#prerequisites">Check prerequisites</a>
           <a class="button button-secondary" href="#first-iteration">Start an iteration</a>
         </div>
-        <p class="guide-reference">The instructions reflect the Sencif 1.0.0 reference documentation and must be checked against the official package before public release. Public access to the repository and release is still pending. This site does not host or mirror a distribution package.</p>
+        <p class="guide-reference">This guide is based on the verified Sencif v1.0.0 source. Its public release has no separately uploaded assets; GitHub's generated source archives are linked below. This site does not host or mirror those files.</p>
       </div>
     </section>
 
@@ -74,12 +74,12 @@
       <div class="shell">
         <div class="guide-section-heading">
           <p class="section-kicker">Use the official source</p>
-          <h2 id="availability-heading">Check access before you download</h2>
-          <p>The Sencif repository is currently private. The first public release is planned after Sencif Web is complete.</p>
+          <h2 id="availability-heading">Download the published source</h2>
+          <p>The official Sencif repository and its v1.0.0 release are public. The release has no separately uploaded package assets; GitHub generates ZIP and TAR.GZ source archives from the tagged source.</p>
         </div>
         <aside class="guide-callout" id="distribution-status">
-          <strong>No public package is available from this page.</strong>
-          <p>Before installing, check the <a href="https://github.com/Sencif/Sencif/releases">official Releases page</a> for a published package and verify that the repository is accessible. A release link is a place to check availability, not evidence that a download is ready.</p>
+          <strong>No installer or pre-built package is attached to this release.</strong>
+          <p>Open the <a href="https://github.com/Sencif/Sencif/releases/tag/v1.0.0">published v1.0.0 release</a>, or use GitHub's generated tag source archives: <a href="https://api.github.com/repos/Sencif/Sencif/zipball/v1.0.0">Source code (ZIP)</a> and <a href="https://api.github.com/repos/Sencif/Sencif/tarball/v1.0.0">Source code (TAR.GZ)</a>. These archives contain the source tree, not a separately prepared installer. Direct archive retrieval has not yet been verified from this environment; confirm access before publishing this guide.</p>
         </aside>
       </div>
     </section>
@@ -123,7 +123,7 @@
         <div class="guide-section-heading">
           <p class="section-kicker">Keep one project and one history</p>
           <h2 id="incorporate-heading">Add Sencif to a new or existing project</h2>
-          <p>When the official ZIP is available, download it from GitHub Releases and extract it into a temporary directory first. The package does not include a <code>.git</code> directory.</p>
+          <p>Download either GitHub source archive from the v1.0.0 release and extract it into a temporary directory first. The archive does not include a <code>.git</code> directory.</p>
         </div>
         <div class="responsibility-grid">
           <article class="responsibility-card">
@@ -218,7 +218,7 @@ approved-plan=false</code></pre>
           </div>
           <div class="guide-reference-grid">
             <article class="guide-reference-card guide-reference-procedure">
-              <p class="card-label">Intention: Portada bilingüe de Sencif</p>
+              <p class="card-label">Intention: Portada bilingÃ¼e de Sencif</p>
               <h3>From a bilingual landing page to a verified increment</h3>
               <p>The intention defined the first public-facing outcome. Its plan organized the work around understanding Sencif, navigating in both languages and identifying available resources. The tasks created the English and Spanish home pages, shared styling and navigation, then recorded the checks against the success criteria.</p>
               <p>The validation report records local browser checks across both languages and 22 viewport combinations. It also distinguishes unavailable Firefox and WebKit runs and the fact that the website had not been published.</p>
@@ -232,7 +232,7 @@ approved-plan=false</code></pre>
                 <li><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.tasks.md">Tasks and diagrams</a></li>
                 <li><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.validation.md">Validation report</a></li>
               </ul>
-              <p>These files are in the Sencif Web repository. Public access to them remains pending while that repository is private.</p>
+              <p>Public access to these files has not been confirmed. Recheck their links when the Sencif Web repository and its records can be viewed publicly.</p>
             </article>
           </div>
         </section>
@@ -243,9 +243,9 @@ approved-plan=false</code></pre>
   <footer class="site-footer">
     <div class="shell footer-inner">
       <a class="footer-brand" href="index.html#top">Sencif</a>
-      <p>Simplicity · Iteration · Traceability</p>
+      <p>Simplicity Â· Iteration Â· Traceability</p>
       <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
-      <span id="footer-repository-status" class="sr-only">Private repository; public access is pending.</span>
+      <span id="footer-repository-status" class="sr-only">The official Sencif repository is publicly accessible.</span>
     </div>
   </footer>
 </body>

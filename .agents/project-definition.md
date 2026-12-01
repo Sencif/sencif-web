@@ -37,7 +37,7 @@ Mostrar los dos modos de ejecución: con revisión y aprobación previa del plan
 <a id="req-003"></a>
 ### REQ-003 — Descarga, instalación y primeros pasos
 
-Facilitar el acceso al repositorio oficial de Sencif y, cuando estén publicados, a sus paquetes de distribución en GitHub Releases. Las direcciones oficiales y la secuencia de publicación se establecen en el apartado 8.
+Facilitar el acceso al repositorio oficial público de Sencif y a su primera release, ya publicada en GitHub Releases, así como a futuras releases y paquetes de distribución cuando estén disponibles. Las direcciones oficiales y la secuencia de publicación se establecen en el apartado 8.
 
 Explicar cómo incorporar el framework a un proyecto nuevo o existente, conservando el repositorio Git del proyecto, y cómo comenzar la primera iteración. Identificar los prerrequisitos reales y las herramientas opcionales. Explicar la conservación de la licencia y la política de marca de Sencif, la adaptación o retirada de sus ejemplos y la configuración de la primera intención e iteración. Diferenciar las dependencias del proyecto de las herramientas necesarias para ejecutar el procedimiento de Sencif.
 
@@ -206,15 +206,15 @@ Cada incremento deberá poder ejecutarse localmente mediante un servidor HTTP es
 
 ### Repositorios oficiales
 
-- **Sencif:** `https://github.com/Sencif/Sencif.git` (URL Git); página del repositorio: `https://github.com/Sencif/Sencif`. El repositorio es actualmente privado y se hará público por decisión del responsable.
+- **Sencif:** `https://github.com/Sencif/Sencif.git` (URL Git); página del repositorio: `https://github.com/Sencif/Sencif`. El repositorio es público.
 - **Sencif Web:** `https://github.com/Sencif/sencif-web.git` (URL Git); página del repositorio: `https://github.com/Sencif/sencif-web`. Contendrá el código fuente del sitio y toda la documentación y los artefactos generados con Sencif en `.agents`.
-- **Releases de Sencif:** se utilizará la sección de GitHub Releases del repositorio oficial (`https://github.com/Sencif/Sencif/releases`). Esta ruta identifica la sección prevista, no una versión ya publicada.
+- **Releases de Sencif:** la primera release está publicada en la sección de GitHub Releases del repositorio oficial (`https://github.com/Sencif/Sencif/releases`). Las releases posteriores y los paquetes concretos se enlazarán cuando estén disponibles y se hayan verificado.
 
 La URL inicial prevista del sitio es `https://sencif.github.io/sencif-web/`, una vez configurado GitHub Pages y efectuada la publicación autorizada. No se presupone que esté disponible actualmente.
 
 ### Secuencia de publicación
 
-La primera release de Sencif se creará después de terminar el desarrollo de Sencif Web. La inexistencia de esa release no bloquea el desarrollo ni la validación local del sitio. Los enlaces a versiones o paquetes concretos se incorporarán y verificarán cuando estén disponibles; mientras tanto, no se presentará ninguna descarga como operativa. Los enlaces a repositorios todavía privados no se presentarán como accesibles públicamente.
+La primera release de Sencif ya está publicada y disponible en la sección de Releases del repositorio oficial. El desarrollo de Sencif Web y su validación local pueden continuar con independencia de releases posteriores. Los enlaces a versiones o paquetes concretos se incorporarán y verificarán cuando estén disponibles; no se presentará ninguna descarga como operativa sin comprobarla. Los repositorios que sean públicos podrán presentarse como accesibles una vez verificados sus enlaces.
 
 La publicación inicial y las actualizaciones públicas requerirán autorización expresa del responsable del proyecto. Antes de la publicación se verificará la disponibilidad efectiva de los repositorios, los enlaces de descarga que se anuncien y los recursos públicos. No se inventarán URLs de versiones ni dominios.
 

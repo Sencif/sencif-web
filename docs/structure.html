@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -28,8 +28,8 @@
         <a href="structure.html" aria-current="page">Structure</a>
         <a href="skills.html">Skills</a>
         <a href="installation.html">Installation</a>
-        <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
-        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+        <a href="examples.html">Examples</a>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Public</span></a>
       </nav>
       <nav class="language-switcher desktop-language" aria-label="Language">
         <span lang="en" aria-current="page">EN</span>
@@ -47,14 +47,14 @@
             <a href="structure.html" aria-current="page">Structure</a>
             <a href="skills.html">Skills</a>
             <a href="installation.html">Installation</a>
-            <span class="nav-pending"><span>Examples</span><small>Coming soon</small></span>
-            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Private</span></a>
+            <a href="examples.html">Examples</a>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" aria-describedby="repository-status">GitHub <span class="repository-tag">Public</span></a>
           </nav>
         </div>
       </details>
     </div>
   </header>
-  <span id="repository-status" class="sr-only">The Sencif framework repository is private; access is restricted.</span>
+  <span id="repository-status" class="sr-only">The official Sencif repository is publicly accessible.</span>
 
   <main id="main" class="guide-main">
     <section class="guide-hero" id="top" aria-labelledby="guide-title">
@@ -84,7 +84,7 @@
             <h3><code>AGENTS.md</code></h3>
             <p>Points the agent to <code>.agents/index.md</code> and requires it to be read before work begins.</p>
           </article>
-          <div class="document-connector" aria-hidden="true">↓</div>
+          <div class="document-connector" aria-hidden="true">â†“</div>
           <article class="document-card document-card-procedure">
             <p class="card-label">Operational instructions</p>
             <h3><code>.agents/index.md</code></h3>
@@ -126,24 +126,24 @@
       <div class="shell">
         <div class="guide-section-heading">
           <p class="section-kicker">Follow the evidence</p>
-          <h2 id="traceability-heading">Requirement → use case → task → code</h2>
+          <h2 id="traceability-heading">Requirement â†’ use case â†’ task â†’ code</h2>
           <p>The cumulative code map makes this path navigable. Here is one real, selected trace from the development of this website.</p>
         </div>
 
         <figure class="trace-example" id="real-example" aria-labelledby="trace-caption">
-          <p class="trace-example-label">Real project record · iteration 2 · Sencif Web</p>
+          <p class="trace-example-label">Real project record Â· iteration 2 Â· Sencif Web</p>
           <ol class="trace-tree">
             <li>
-              <a href="#source-req-002">REQ-002 · Explain the Sencif workflow</a>
+              <a href="#source-req-002">REQ-002 Â· Explain the Sencif workflow</a>
               <ol>
                 <li>
-                  <a href="#source-uc-001">UC-001 · Understand the workflow and traceability</a>
+                  <a href="#source-uc-001">UC-001 Â· Understand the workflow and traceability</a>
                   <ol>
                     <li>
-                      <a href="#source-t-001">T-001 · Create the bilingual workflow guide</a>
+                      <a href="#source-t-001">T-001 Â· Create the bilingual workflow guide</a>
                       <ol>
-                        <li><a href="how-it-works.html">docs/how-it-works.html</a> · English guide</li>
-                        <li><a href="es/como-funciona.html">docs/es/como-funciona.html</a> · Spanish guide</li>
+                        <li><a href="how-it-works.html">docs/how-it-works.html</a> Â· English guide</li>
+                        <li><a href="es/como-funciona.html">docs/es/como-funciona.html</a> Â· Spanish guide</li>
                       </ol>
                     </li>
                   </ol>
@@ -168,19 +168,19 @@
         <div class="selected-record-excerpts" aria-labelledby="selected-records-heading">
           <h3 id="selected-records-heading">Selected record excerpts</h3>
           <article class="selected-record" id="source-req-002">
-            <h4>Requirement · REQ-002</h4>
+            <h4>Requirement Â· REQ-002</h4>
             <p class="source-path">Source: <code>.agents/project-definition.md#req-002</code></p>
             <p>Explain the Sencif workflow from project definition and intention selection through planning, implementation, testing, validation and code-map updates.</p>
             <a class="record-backlink" href="#real-example">Back to the trace</a>
           </article>
           <article class="selected-record" id="source-uc-001">
-            <h4>Use case · UC-001</h4>
+            <h4>Use case Â· UC-001</h4>
             <p class="source-path">Source: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001</code></p>
             <p>The visitor follows the cycle from project guidance and intention to validation and the cumulative map, and learns that the map helps locate code that may be reused.</p>
             <a class="record-backlink" href="#real-example">Back to the trace</a>
           </article>
           <article class="selected-record" id="source-t-001">
-            <h4>Task · T-001</h4>
+            <h4>Task Â· T-001</h4>
             <p class="source-path">Source: <code>.agents/iterations/iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001</code></p>
             <p>The task created the English and Spanish workflow guides with the stages, planning modes, human and agent responsibilities, map reuse and documentary basis.</p>
             <a class="record-backlink" href="#real-example">Back to the trace</a>
@@ -203,7 +203,7 @@
           <article class="selected-record" id="source-code-map">
             <h4>Cumulative code map</h4>
             <p class="source-path">Source: <code>.agents/iterations/code-map.md</code></p>
-            <p>The REQ-002 → UC-001 → T-001 entry points to both guide pages, <code>site.css</code>, <code>language-switcher.js</code> and the shared brand assets.</p>
+            <p>The REQ-002 â†’ UC-001 â†’ T-001 entry points to both guide pages, <code>site.css</code>, <code>language-switcher.js</code> and the shared brand assets.</p>
           </article>
         </div>
       </div>
@@ -240,7 +240,7 @@
           <article class="iteration-record-card iteration-record-map">
             <span class="record-number" aria-hidden="true">05</span>
             <h3><code>code-map.md</code></h3>
-            <p>Maintains the cumulative REQ → UC → task → code tree. Reading the relevant entries helps the agent find existing elements to check for reuse.</p>
+            <p>Maintains the cumulative REQ â†’ UC â†’ task â†’ code tree. Reading the relevant entries helps the agent find existing elements to check for reuse.</p>
           </article>
         </div>
         <aside class="guide-callout">
@@ -293,7 +293,7 @@
         <figure class="context-recovery-figure" aria-labelledby="context-recovery-caption">
           <ol class="context-recovery-flow">
             <li class="context-session-card">
-              <span class="flow-card-kicker">Session A · illustrative</span>
+              <span class="flow-card-kicker">Session A Â· illustrative</span>
               <h3>Work is recorded</h3>
               <p>The task, code and validation status are saved with the project.</p>
             </li>
@@ -310,7 +310,7 @@
               </ul>
             </li>
             <li class="context-session-card">
-              <span class="flow-card-kicker">Session B · illustrative</span>
+              <span class="flow-card-kicker">Session B Â· illustrative</span>
               <h3>Work resumes from evidence</h3>
               <p>The next agent selects the records needed for the next activity.</p>
             </li>
@@ -334,17 +334,17 @@
 
           <div class="continuity-record-excerpts">
             <article class="continuity-record" id="continuity-record-req-004">
-              <h4>Project definition · REQ-004</h4>
+              <h4>Project definition Â· REQ-004</h4>
               <p class="source-path">Source: <code>.agents/project-definition.md#req-004</code></p>
               <p>Explains the purpose of the framework's project and iteration documents and how the trace links requirements to code.</p>
             </article>
             <article class="continuity-record" id="continuity-record-uc-001">
-              <h4>Use case · UC-001</h4>
+              <h4>Use case Â· UC-001</h4>
               <p class="source-path">Source: <code>.agents/iterations/iteration-3/estructura-documental-sencif.plan.md#uc-001</code></p>
               <p>Describes how a visitor understands the roles of the project definition, operational instructions, intentions and iteration records.</p>
             </article>
             <article class="continuity-record" id="continuity-record-t-001">
-              <h4>Task · T-001</h4>
+              <h4>Task Â· T-001</h4>
               <p class="source-path">Source: <code>.agents/iterations/iteration-3/estructura-documental-sencif.tasks.md#t-001</code></p>
               <p>Records the implementation of both guide pages, their selected examples and their task diagrams.</p>
             </article>
@@ -370,9 +370,9 @@
   <footer class="site-footer">
     <div class="shell footer-inner">
       <a class="footer-brand" href="index.html#top">Sencif</a>
-      <p>Simplicity · Iteration · Traceability</p>
+      <p>Simplicity Â· Iteration Â· Traceability</p>
       <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
-      <span id="footer-repository-status" class="sr-only">The Sencif framework repository is private; access is restricted.</span>
+      <span id="footer-repository-status" class="sr-only">The official Sencif repository is publicly accessible.</span>
     </div>
   </footer>
 </body>

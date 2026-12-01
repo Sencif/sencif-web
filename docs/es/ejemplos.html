@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Ejemplos prácticos de Sencif | Sencif</title>
+  <meta name="description" content="Sigue una traza real de Sencif Web desde la intención hasta las tareas, la validación y el código, y compárala con un ejemplo claramente ilustrativo.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/es/ejemplos.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/examples.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/ejemplos.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/examples.html">
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/language-switcher.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Inicio de Sencif"><img src="../assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif"></a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="index.html#about">Qué es Sencif</a><a href="como-funciona.html">Cómo funciona</a><a href="estructura.html">Estructura</a><a href="skills.html">Skills</a><a href="instalacion.html">Instalación</a><a href="ejemplos.html" aria-current="page">Ejemplos</a>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif">GitHub <span class="repository-tag">Público</span></a>
+      </nav>
+      <nav class="language-switcher desktop-language" aria-label="Idioma"><a href="../examples.html" lang="en" hreflang="en" data-language-link>EN</a><span lang="es" aria-current="page">ES</span></nav>
+      <details class="mobile-menu"><summary aria-controls="mobile-panel"><span class="sr-only">Abrir menú de navegación</span><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span></summary>
+        <div class="mobile-menu-panel" id="mobile-panel"><nav aria-label="Navegación móvil">
+          <a href="index.html#about">Qué es Sencif</a><a href="como-funciona.html">Cómo funciona</a><a href="estructura.html">Estructura</a><a href="skills.html">Skills</a><a href="instalacion.html">Instalación</a><a href="ejemplos.html" aria-current="page">Ejemplos</a><a class="nav-repository" href="https://github.com/Sencif/Sencif">GitHub <span class="repository-tag">Público</span></a>
+        </nav></div>
+      </details>
+    </div>
+  </header>
+  <main id="main" class="guide-main">
+    <section class="guide-hero" id="top" aria-labelledby="guide-title"><div class="shell guide-hero-content">
+      <p class="guide-eyebrow">Sigue los registros</p><h1 id="guide-title">Ejemplos prácticos</h1>
+      <p class="guide-lede">Observa cómo se relacionan una intención, sus casos de uso, las tareas técnicas, las pruebas de validación y el código. Una traza pertenece a Sencif Web; el segundo ejemplo es ilustrativo.</p>
+      <div class="guide-hero-actions"><a class="button button-primary" href="#real-trace">Seguir la traza real</a><a class="button button-secondary" href="#illustrative">Leer el ejemplo ilustrativo</a></div>
+      <p class="guide-reference">La traza real resume registros locales de Sencif Web. No se ha confirmado el acceso público al repositorio enlazado ni a sus registros. La validación local no demuestra que el sitio se publicara.</p>
+    </div></section>
+
+    <section class="guide-section" id="real-trace" aria-labelledby="trace-heading"><div class="shell">
+      <div class="guide-section-heading"><p class="section-kicker">Registro real del proyecto · iteración 1</p><h2 id="trace-heading">De una portada bilingüe a su implementación</h2><p>Esta traza seleccionada recorre la primera intención de Sencif Web. Cada enlace a registros indica su destino previsto en GitHub; consulta el aviso de acceso antes de considerarlo disponible.</p></div>
+      <figure class="trace-example" aria-labelledby="trace-caption">
+        <p class="trace-example-label">Traza real · registros de trabajo de Sencif Web</p>
+        <ol class="trace-tree"><li><a href="#record-req">REQ-001 · Presentación de Sencif</a><ol><li><a href="#record-intention">Intención · Portada bilingüe de Sencif</a><ol><li><a href="#record-use-case">UC-001 · Comprender qué es Sencif</a><ol><li><a href="#record-task">T-001 · Crear las dos portadas</a><ol><li><a href="index.html">docs/index.html · inglés</a></li><li><a href="index.html">docs/es/index.html · español</a></li><li><a href="../assets/site.css">docs/assets/site.css · presentación compartida</a></li></ol></li><li><a href="#record-validation">Validación · siete criterios revisados</a></li></ol></li></ol></li></ol></li></ol>
+        <figcaption>La traza enlaza un requisito y un caso de uso del proyecto con una tarea completada, su código y la validación de la iteración. El informe registra escenarios locales de navegador y sus límites.</figcaption>
+      </figure>
+      <aside class="guide-callout" aria-label="Estado del acceso público"><strong>No se ha confirmado el acceso público a los registros de Sencif Web.</strong><p>Estos enlaces de GitHub señalan destinos seleccionados, pero no demuestran que sean accesibles. Las consultas directas de esta revisión no pudieron recuperarlos. La traza real se basa en los registros de trabajo locales; no la consideres verificada públicamente hasta poder abrir el repositorio y sus archivos sin credenciales privadas.</p></aside>
+      <div class="example-context-grid">
+        <article class="example-context-card" id="record-req"><h3>Requisito e intención</h3><p><a href="https://github.com/Sencif/sencif-web/blob/main/.agents/project-definition.md#req-001">REQ-001 de la definición del proyecto</a> pide presentar Sencif. La <a href="https://github.com/Sencif/sencif-web/blob/main/.agents/intention-catalog/portada-bilingue/portada-bilingue.md">intención de la portada bilingüe</a> define el incremento.</p></article>
+        <article class="example-context-card" id="record-intention"><h3>Plan y caso de uso</h3><p>El <a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.plan.md">plan de iteración</a> organiza los resultados para visitantes. El <a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.plan.md#uc-001">UC-001</a> describe comprender qué es Sencif.</p></article>
+        <article class="example-context-card" id="record-use-case"><h3>Tarea e implementación</h3><p>La <a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.tasks.md#t-001">T-001</a> registra la creación de las dos portadas. Los enlaces de la traza abren las páginas de código y la hoja CSS compartida.</p></article>
+        <article class="example-context-card" id="record-task"><h3>Validación y mapa de código</h3><p>El <a id="record-validation" href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/iteration-1/portada-bilingue.validation.md">informe de validación</a> registra siete criterios cumplidos en escenarios locales, además de las comprobaciones de Firefox y WebKit no ejecutadas y los límites de no publicación. El <a href="https://github.com/Sencif/sencif-web/blob/main/.agents/iterations/code-map.md">mapa de código acumulado</a> conserva la traza de requisito a código.</p></article>
+      </div>
+      <p class="guide-normative-note">Los <a href="https://github.com/Sencif/sencif-web/tree/main/.agents/iterations/iteration-1/artifacts">diagramas de las tareas</a> muestran los componentes y sus interacciones. Forman parte de los registros seleccionados, pero tampoco se ha confirmado que sean accesibles públicamente.</p>
+    </div></section>
+
+    <section class="guide-section guide-section-tinted" id="illustrative" aria-labelledby="illustrative-heading"><div class="shell">
+      <div class="guide-section-heading"><p class="section-kicker">Ejemplo ilustrativo · no es un registro de Sencif Web</p><h2 id="illustrative-heading">Añadir una exportación CSV a una lista de tareas</h2><p>Este escenario inventado muestra cómo un equipo podría dividir un resultado pequeño. No describe funcionalidades implementadas ni resultados verificados en Sencif Web.</p></div>
+      <div class="example-context-grid">
+        <article class="example-context-card"><h3>Intención</h3><p>Permitir exportar las tareas visibles a un archivo CSV.</p></article>
+        <article class="example-context-card"><h3>Caso de uso</h3><p>Una persona del equipo selecciona «Exportar» y obtiene un CSV con los títulos y estados de las tareas visibles.</p></article>
+        <article class="example-context-card"><h3>Posibles tareas técnicas</h3><ul><li>Añadir un control de exportación accesible.</li><li>Convertir los datos visibles a CSV e iniciar la descarga.</li><li>Comprobar el escapado de campos, las listas vacías y el uso con teclado.</li></ul></article>
+        <article class="example-context-card"><h3>Evidencias y código</h3><p>En un proyecto real, el equipo registraría las comprobaciones y resultados observados en el informe de validación, enlazaría la tarea con la implementación y las pruebas, y actualizaría el mapa de código. Este ejemplo no afirma que exista código o resultados.</p></article>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="index.html#top">Sencif</a><p>Sencillez · Iteración · Trazabilidad</p><a href="https://github.com/Sencif/Sencif">Repositorio oficial</a></div></footer>
+</body>
+</html>
