@@ -7,7 +7,7 @@ Las tareas siguen el [plan de trabajo](instalacion-y-primeros-pasos.plan.md) y e
 
 **Casos de uso:** [UC-001](instalacion-y-primeros-pasos.plan.md#uc-001), [UC-002](instalacion-y-primeros-pasos.plan.md#uc-002), [UC-003](instalacion-y-primeros-pasos.plan.md#uc-003), [UC-004](instalacion-y-primeros-pasos.plan.md#uc-004).
 
-- [x] Crear ambas páginas con pasos de incorporación, prerrequisitos, herramientas opcionales, licencia, marca, adaptación de ejemplos y configuración de la primera iteración, contrastados con las fuentes disponibles.
+- [x] Crear ambas páginas con pasos de incorporación, prerrequisitos, herramientas opcionales, licencia, marca, adaptación de ejemplos y configuración de la primera iteración, contrastados con las fuentes disponibles; enlazar la release v1.0.0, el historial y sus archivos fuente.
 - [x] Presentar la primera iteración real de Sencif Web y enlazar los cuatro registros seleccionados indicando claramente su estado de acceso.
 - [x] Documentar los elementos implementados y generar y verificar los diagramas de componentes y secuencia en PlantUML y SVG.
 
@@ -70,14 +70,19 @@ Las tareas siguen el [plan de trabajo](instalacion-y-primeros-pasos.plan.md) y e
 **Casos de uso:** [UC-003](instalacion-y-primeros-pasos.plan.md#uc-003).
 
 - [x] Confirmar que `Sencif/Sencif` es público y actualizar en las páginas bilingües el estado del repositorio oficial.
-- [x] Confirmar que la release `v1.0.0` está publicada, que no tiene assets adicionales y que GitHub devuelve las URLs de los archivos fuente ZIP/TAR; enlazar la release y sus archivos fuente en ambas guías.
-- [ ] Comprobar la descarga directa de los archivos fuente ZIP/TAR y confirmar el acceso público al repositorio de Sencif Web y a sus cuatro registros; actualizar solo los estados respaldados por esa comprobación.
+- [x] Confirmar que la release `v1.0.0` está publicada y no tiene assets adicionales; enlazar su página, el historial y los archivos fuente ZIP/TAR.GZ mediante las URLs canónicas de la etiqueta especificadas en la documentación oficial de GitHub.
+- [x] Confirmar la visibilidad pública del repositorio Sencif Web y recuperar los cuatro registros seleccionados mediante la integración de GitHub el 1 de diciembre de 2026.
+- [x] Descargar los dos archivos fuente desde las URLs canónicas anunciadas, verificar su integridad y comprobar que su contenido coincide con la etiqueta `v1.0.0`.
+- [x] Actualizar ambas guías con las descargas verificadas y generar y comprobar los diagramas de componentes y secuencia en PlantUML y SVG.
 
 **Componentes y elementos modificados:**
 
-- Páginas inglesas: [docs/index.html](../../../docs/index.html), [docs/how-it-works.html](../../../docs/how-it-works.html), [docs/structure.html](../../../docs/structure.html), [docs/skills.html](../../../docs/skills.html) y [docs/installation.html](../../../docs/installation.html) — estado público del repositorio oficial en navegación y pie; la portada también lo indica en su mensaje de acceso. La guía de instalación incluye el estado de la release v1.0.0 y sus enlaces de descarga de fuentes. Páginas estáticas, sin operaciones públicas.
-- Páginas españolas: [docs/es/index.html](../../../docs/es/index.html), [docs/es/como-funciona.html](../../../docs/es/como-funciona.html), [docs/es/estructura.html](../../../docs/es/estructura.html), [docs/es/skills.html](../../../docs/es/skills.html) y [docs/es/instalacion.html](../../../docs/es/instalacion.html) — estado público del repositorio oficial en navegación y pie; la portada también lo indica en su mensaje de acceso. La guía de instalación incluye el estado de la release v1.0.0 y sus enlaces de descarga de fuentes. Páginas estáticas, sin operaciones públicas.
+- Páginas inglesas: [docs/index.html](../../../docs/index.html), [docs/how-it-works.html](../../../docs/how-it-works.html), [docs/structure.html](../../../docs/structure.html), [docs/skills.html](../../../docs/skills.html) y [docs/installation.html](../../../docs/installation.html) — estado público del repositorio oficial en navegación y pie; la portada también lo indica en su mensaje de acceso. La guía de instalación incluye el estado de la release v1.0.0, sus enlaces de descarga de fuentes y la disponibilidad pública confirmada de los cuatro registros de la iteración 1. Páginas estáticas, sin operaciones públicas.
+- Páginas españolas: [docs/es/index.html](../../../docs/es/index.html), [docs/es/como-funciona.html](../../../docs/es/como-funciona.html), [docs/es/estructura.html](../../../docs/es/estructura.html), [docs/es/skills.html](../../../docs/es/skills.html) y [docs/es/instalacion.html](../../../docs/es/instalacion.html) — estado público del repositorio oficial en navegación y pie; la portada también lo indica en su mensaje de acceso. La guía de instalación incluye el estado de la release v1.0.0, sus enlaces de descarga de fuentes y la disponibilidad pública confirmada de los cuatro registros de la iteración 1. Páginas estáticas, sin operaciones públicas.
 
-**Comprobación parcial (2026-12-01):** la página pública de [Sencif/Sencif](https://github.com/Sencif/Sencif) confirma que el repositorio está marcado como público; la comprobación previa de la API confirma que la release `v1.0.0` está publicada, no tiene assets adicionales y ofrece URLs ZIP/TAR para sus fuentes. La petición HTTP HEAD actual no llegó a GitHub porque el entorno intenta usar un proxy local en `127.0.0.1:9`; por tanto, la descarga directa sigue sin verificar. La URL pública de [Sencif/sencif-web](https://github.com/Sencif/sencif-web) devuelve 404 y no confirma acceso a los cuatro registros seleccionados. La interacción posterior a la última actualización de las guías tampoco se pudo repetir: Playwright CLI terminó con `EPERM` al iniciar su proceso.
+**Diagramas**
 
-**Estado pendiente:** esta comprobación es una puerta previa a la publicación. Confirmar la descarga directa de los archivos fuente y el acceso al repositorio de Sencif Web y a los cuatro registros antes de publicar. Mantener esta tarea sin marcar y los estados sujetos a evidencia pública.
+- Componentes ([PlantUML](artifacts/T-004-components.puml), [SVG](artifacts/T-004-components.svg)).
+- Secuencia ([PlantUML](artifacts/T-004-sequence.puml), [SVG](artifacts/T-004-sequence.svg)).
+
+**Comprobación del 1 de diciembre de 2026.** Ambos repositorios, la release, el historial y los cuatro registros de Sencif Web devolvieron HTTP 200 sin autenticación. Los enlaces canónicos devolvieron un ZIP de 76 879 bytes y un TAR.GZ de 55 354 bytes tras la redirección a `codeload.github.com`. Los dos archivos contienen los mismos 40 archivos de la etiqueta `v1.0.0` del commit `0b55ed9d039d7f3e22cc40b056372d04f78b74f5`. El informe recoge la verificación y los intentos previos. [Informe de validación](instalacion-y-primeros-pasos.validation.md#descargas-verificadas).

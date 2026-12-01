@@ -1,0 +1,25 @@
+@startuml
+title T-004 — Verificación del acceso público a la traza
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+
+actor "Revisión de la iteración" as Reviewer
+participant "Guía inglesa\n[docs/examples.html]" as EN [[../../../../docs/examples.html]]
+participant "Guía española\n[docs/es/ejemplos.html]" as ES [[../../../../docs/es/ejemplos.html]]
+participant "curl" as Curl
+participant "GitHub" as GitHub
+
+Reviewer -> EN : lee las rutas GitHub del HTML
+Reviewer -> ES : compara los destinos enlazados
+Reviewer -> Curl : solicita las rutas sin credenciales
+loop Repositorio y destinos de la traza
+  Curl -> GitHub : GET de la ruta sin fragmento
+  GitHub --> Curl : HTTP 200
+end
+loop Requisito, caso de uso y tarea
+  Curl -> GitHub : GET del Markdown de main
+  GitHub --> Curl : contenido del archivo
+  Curl --> Reviewer : devuelve el Markdown
+  Reviewer -> Reviewer : comprueba el identificador de ancla
+end
+@enduml

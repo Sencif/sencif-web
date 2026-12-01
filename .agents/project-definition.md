@@ -103,6 +103,17 @@ Ambos principios deberán tener presencia destacada en la página principal, jun
 
 Distinguir los ejemplos ilustrativos de la evidencia real. No presentar la independencia del contexto conversacional como ausencia de necesidad de contexto, ni la independencia del agente como garantía de compatibilidad universal o equivalencia de capacidades entre herramientas. No garantizar resultados idénticos entre agentes ni recuperación de información que no se haya registrado.
 
+<a id="req-010"></a>
+### REQ-010 — Visibilidad en buscadores (SEO)
+
+Preparar el sitio para facilitar el descubrimiento, rastreo e indexación de sus páginas públicas por los diferentes buscadores, incluidos Google y Bing, y favorecer que las personas interesadas en Sencif y en el desarrollo de software dirigido por intenciones puedan encontrar su contenido en inglés y español.
+
+Cada página deberá comunicar claramente su tema mediante contenido descriptivo, títulos y descripciones propios de su idioma y una estructura semántica comprensible. Las páginas estarán conectadas mediante enlaces navegables y permitirán identificar sus versiones lingüísticas equivalentes, conforme a REQ-007 y a las directrices de SEO del apartado 4.
+
+Una vez conocida la URL pública definitiva, las páginas publicadas que deban aparecer en buscadores tendrán URLs canónicas coherentes y estarán incluidas en un sitemap accesible y actualizado. No deberán existir bloqueos involuntarios al rastreo o a la indexación de ese contenido. El contenido esencial seguirá siendo accesible sin ejecutar JavaScript.
+
+La validación comprobará los metadatos de cada página, los enlaces internos, la correspondencia entre idiomas, las URLs canónicas, el sitemap y la ausencia de restricciones involuntarias de indexación. Las comprobaciones que requieran el alojamiento público se realizarán tras la publicación autorizada y se distinguirán de las verificaciones locales. El cumplimiento de este requisito acredita la preparación técnica y documental para los buscadores; la indexación efectiva y la posición en sus resultados dependen de cada buscador.
+
 ## 3. Conceptos principales
 
 - **Sencif:** framework que gobierna el desarrollo de software mediante intenciones e iteraciones asistidas por agentes de IA.
@@ -123,7 +134,7 @@ El sitio no sustituye los documentos normativos del framework. Las explicaciones
 - **Accesibilidad:** utilizar HTML semántico, navegación por teclado, foco visible, contraste adecuado, textos alternativos y etiquetas de idioma. Adoptar WCAG 2.2 AA como objetivo verificable.
 - **Rendimiento:** minimizar el peso de los recursos y las solicitudes de red; preferir SVG y recursos locales optimizados. El contenido esencial debe estar disponible sin ejecutar JavaScript.
 - **Compatibilidad:** comprobar el funcionamiento en navegadores modernos basados en Chromium, Firefox y WebKit, cuando los entornos de prueba estén disponibles.
-- **SEO:** proporcionar títulos, descripciones, encabezados semánticos y enlaces alternativos `hreflang` adecuados a cada idioma. Incorporar URLs canónicas propias de cada versión y un sitemap cuando se conozca la URL pública definitiva.
+- **SEO:** aplicar REQ-010 mediante títulos, descripciones, encabezados semánticos y enlaces alternativos `hreflang` adecuados a cada idioma. Incorporar URLs canónicas propias de cada versión y un sitemap cuando se conozca la URL pública definitiva.
 - **Privacidad y seguridad:** no incluir secretos, rastreadores, cookies no necesarias ni servicios de terceros que recopilen datos de visitantes sin una decisión expresa. Publicar mediante HTTPS.
 - **Mantenibilidad:** separar contenido, presentación y comportamiento; compartir estilos y recursos entre idiomas. Mantener sincronizados los cambios de contenido y comprobar los enlaces internos y los recursos publicados.
 - **Exactitud documental:** no atribuir a Sencif funcionalidades inexistentes ni presentar como realizadas pruebas, implementaciones o publicaciones pendientes. Revisar el contenido contra los documentos oficiales de la versión correspondiente.

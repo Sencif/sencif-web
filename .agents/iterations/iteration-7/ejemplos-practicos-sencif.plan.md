@@ -6,7 +6,7 @@
 - Definición global: [REQ-006](../../project-definition.md#req-006) y equivalencia bilingüe [REQ-007](../../project-definition.md#req-007).
 - Fecha de planificación: 1 de diciembre de 2026.
 
-Esta iteración añadirá una guía práctica en inglés y español. Presentará una traza real seleccionada de la iteración 1 de Sencif Web, desde la intención y el requisito hasta los casos de uso, tareas, validación, código y diagramas; también incluirá un ejemplo adicional expresamente ilustrativo. La guía diferenciará registros reales, explicaciones editoriales y resultados comprobados. Los enlaces a los registros de GitHub se mostrarán con su estado de acceso, sin afirmar que sean públicos hasta verificarlos. No publicará automáticamente el contenido de `.agents/` ni duplicará las guías del ciclo, la estructura, las skills o la instalación.
+Esta iteración añadirá una guía práctica en inglés y español. Presentará una traza real seleccionada de la iteración 1 de Sencif Web, desde la intención y el requisito hasta los casos de uso, tareas, validación, código y diagramas; también incluirá un ejemplo adicional expresamente ilustrativo. La guía diferenciará registros reales, explicaciones editoriales y resultados comprobados. Se comprobará el acceso a los registros de GitHub sin credenciales antes de presentarlos como públicos. No publicará automáticamente el contenido de `.agents/` ni duplicará las guías del ciclo, la estructura, las skills o la instalación.
 
 ## Reutilización y punto de partida
 
@@ -47,7 +47,7 @@ La persona accede a la guía desde la navegación del sitio, identifica el idiom
 
 **Casos de uso:** [UC-001](#uc-001), [UC-002](#uc-002).
 
-Crear las páginas de ejemplos en `docs/examples.html` y `docs/es/ejemplos.html`. Presentar la relación entre requisito, caso de uso, tarea y código con extractos seleccionados de la iteración 1 y con un ejemplo ilustrativo claramente rotulado. Enlazar la intención, el plan, las tareas, la validación, el mapa y el código; señalar que el acceso externo a los registros no está confirmado. Mantener el contenido exacto dentro de lo que documentan las fuentes locales.
+Crear las páginas de ejemplos en `docs/examples.html` y `docs/es/ejemplos.html`. Presentar la relación entre requisito, caso de uso, tarea y código con extractos seleccionados de la iteración 1 y con un ejemplo ilustrativo claramente rotulado. Enlazar la intención, el plan, las tareas, la validación, el mapa y el código seleccionados. Indicar el acceso público cuando se confirme mediante T-004. Mantener el contenido exacto dentro de lo que documentan las fuentes locales.
 
 ### T-002 — Integrar la guía en la navegación y las páginas de entrada
 
@@ -79,4 +79,4 @@ Comprobar el acceso público directo a la página del repositorio Sencif Web y a
 
 | Agent | Provider | Model | Activities | Date |
 |---|---|---|---|---|
-| Codex | OpenAI | GPT-6 | Revisión de configuración, requisitos, intención, mapa acumulado y fuentes existentes; preparación del plan | 2026-12-01 |
+| Codex | OpenAI | GPT-6 | Revisión de configuración, requisitos, intención, mapa acumulado y fuentes existentes. Preparación y revisión del plan | 2026-12-01 |

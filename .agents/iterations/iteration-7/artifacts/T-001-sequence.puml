@@ -10,7 +10,7 @@ participant "Guía inglesa\n[docs/examples.html]" as EN [[../../../../docs/examp
 participant "Guía española\n[docs/es/ejemplos.html]" as ES [[../../../../docs/es/ejemplos.html]]
 participant "Selector de idioma\n[docs/assets/language-switcher.js]" as Switcher [[../../../../docs/assets/language-switcher.js]]
 
-Visitor -> Browser : abre ejemplos.html
+Visitor -> Browser : abre examples.html
 Browser -> Host : GET /examples.html
 Host -> EN : lee documento estático
 EN --> Host : HTML con traza real e ilustración etiquetada
@@ -19,9 +19,9 @@ Browser -> Browser : muestra las secciones y enlaces seleccionados
 Visitor -> Browser : activa ES
 Browser -> Switcher : evento click de data-language-link
 Switcher -> Switcher : conserva window.location.hash si existe
-Browser -> Host : GET /es/ejemplos.html con el fragmento conservado
+Browser -> Host : GET /es/ejemplos.html
 Host -> ES : lee documento estático
 ES --> Host : HTML con contenido equivalente
 Host --> Browser : guía española
-Browser -> Browser : presenta el registro real y el ejemplo ilustrativo
+Browser -> Browser : presenta la guía y aplica el fragmento conservado
 @enduml

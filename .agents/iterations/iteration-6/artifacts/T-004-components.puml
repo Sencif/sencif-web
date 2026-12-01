@@ -1,0 +1,44 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Páginas estáticas en inglés" {
+  component "Portada\n[index.html]\nEstado del repositorio" as HomeEN [[../../../../docs/index.html]]
+  component "Funcionamiento\n[how-it-works.html]\nEstado del repositorio" as WorkEN [[../../../../docs/how-it-works.html]]
+  component "Estructura\n[structure.html]\nEstado del repositorio" as StructureEN [[../../../../docs/structure.html]]
+  component "Skills\n[skills.html]\nEstado del repositorio" as SkillsEN [[../../../../docs/skills.html]]
+  component "Guía de instalación\n[installation.html]\nRelease, ZIP, TAR.GZ y registros" as GuideEN [[../../../../docs/installation.html]]
+}
+
+package "Páginas estáticas en español" {
+  component "Portada\n[es/index.html]\nEstado del repositorio" as HomeES [[../../../../docs/es/index.html]]
+  component "Funcionamiento\n[es/como-funciona.html]\nEstado del repositorio" as WorkES [[../../../../docs/es/como-funciona.html]]
+  component "Estructura\n[es/estructura.html]\nEstado del repositorio" as StructureES [[../../../../docs/es/estructura.html]]
+  component "Skills\n[es/skills.html]\nEstado del repositorio" as SkillsES [[../../../../docs/es/skills.html]]
+  component "Guía de instalación\n[es/instalacion.html]\nRelease, ZIP, TAR.GZ y registros" as GuideES [[../../../../docs/es/instalacion.html]]
+}
+
+component "Repositorio oficial de Sencif\nGitHub: release, historial y URLs de archivo" as Framework
+component "Archivos de la etiqueta v1.0.0\nGitHub: ZIP y TAR.GZ" as Archives
+component "Repositorio de Sencif Web\nGitHub: cuatro registros públicos" as Records
+
+HomeEN ..> Framework : hipervínculo
+WorkEN ..> Framework : hipervínculo
+StructureEN ..> Framework : hipervínculo
+SkillsEN ..> Framework : hipervínculo
+HomeES ..> Framework : hipervínculo
+WorkES ..> Framework : hipervínculo
+StructureES ..> Framework : hipervínculo
+SkillsES ..> Framework : hipervínculo
+GuideEN ..> Framework : hipervínculos de release y descarga
+GuideES ..> Framework : hipervínculos de release y descarga
+GuideEN ..> Records : hipervínculos del ejemplo real
+GuideES ..> Records : hipervínculos del ejemplo real
+Framework ..> Archives : destino de redirección
+
+note bottom of GuideES
+  Las páginas HTML exponen enlaces y estados de acceso.
+  Ninguna exporta operaciones públicas.
+end note
+@enduml

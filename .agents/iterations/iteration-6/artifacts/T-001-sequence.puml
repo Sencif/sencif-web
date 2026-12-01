@@ -7,6 +7,7 @@ participant "Estilos\n[docs/assets/site.css]" as Styles [[../../../../docs/asset
 participant "Selector\n[docs/assets/language-switcher.js]" as Switcher [[../../../../docs/assets/language-switcher.js]]
 participant "Guía española\n[docs/es/instalacion.html]" as Spanish [[../../../../docs/es/instalacion.html]]
 participant "GitHub Releases" as Releases
+participant "Archivos fuente de GitHub\ncodeload.github.com" as Archives
 participant "Registros públicos de Sencif Web" as Records
 
 Visitante -> Navegador : Abre la guía inglesa
@@ -32,22 +33,27 @@ Spanish --> Server : Contenido equivalente en español
 Server --> Navegador : Respuesta HTML
 Navegador --> Visitante : Renderiza la guía española
 
-Visitante -> Navegador : Abre el enlace a la release
-Navegador -> Releases : GET release/tag/v1.0.0
-Releases --> Navegador : Release pública; sin assets adicionales; URLs ZIP/TAR generadas
-Navegador --> Visitante : Muestra la release y los enlaces fuente con estado pendiente
-note over Navegador,Releases
-  La descarga directa no se pudo verificar desde este entorno.
-  Confirmarla antes de publicar la guía.
-end note
+alt Visitante abre la release v1.0.0
+  Visitante -> Navegador : Abre el enlace a la release fijada
+  Navegador -> Releases : GET /Sencif/Sencif/releases/tag/v1.0.0
+  Releases --> Navegador : Release pública; sin assets adicionales; URLs ZIP/TAR generadas
+  Navegador --> Visitante : Muestra la release y sus enlaces a las fuentes
+else Visitante consulta otras versiones
+  Visitante -> Navegador : Abre el historial de releases
+  Navegador -> Releases : GET /Sencif/Sencif/releases
+  Releases --> Navegador : Versiones publicadas disponibles
+  Navegador --> Visitante : Muestra el historial de releases
+else Visitante abre un archivo fuente
+  Visitante -> Navegador : Selecciona el ZIP o TAR.GZ
+  Navegador -> Releases : GET /Sencif/Sencif/archive/refs/tags/v1.0.0.zip o .tar.gz
+  Releases --> Navegador : Redirección a codeload.github.com
+  Navegador -> Archives : GET al archivo de la etiqueta
+  Archives --> Navegador : 200 OK con el ZIP o TAR.GZ íntegro
+  Navegador --> Visitante : Descarga el archivo seleccionado
+end
 
 Visitante -> Navegador : Abre uno de los registros del ejemplo
-Navegador -> Records : GET al enlace seleccionado
-alt Repositorio y registro accesibles públicamente
-  Records --> Navegador : Registro de la iteración 1
-  Navegador --> Visitante : Muestra el documento
-else Acceso público no confirmado; la URL del repositorio devuelve 404
-  Records --> Navegador : No se obtiene el documento
-  Navegador --> Visitante : La guía indica que el acceso está pendiente
-end
+Navegador -> Records : GET al enlace directo del archivo en main
+Records --> Navegador : Página pública con el contenido del registro
+Navegador --> Visitante : Muestra el documento de la iteración 1
 @enduml

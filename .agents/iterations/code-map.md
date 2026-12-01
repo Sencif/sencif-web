@@ -18,6 +18,13 @@
     - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
       - [docs/index.html](../../docs/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
       - [docs/es/index.html](../../docs/es/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
+  - [UC-001](iteration-7/ejemplos-practicos-sencif.plan.md#uc-001)
+    - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — presentación de la traza de la portada bilingüe.
+    - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — recorrido de la traza de la portada verificado.
+    - [T-004](iteration-7/ejemplos-practicos-sencif.tasks.md#t-004)
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — enlaces públicos a la traza y sus archivos fuente.
 
 - [REQ-002](../project-definition.md#req-002)
   - [UC-001](iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001)
@@ -56,7 +63,7 @@
 - [REQ-003](../project-definition.md#req-003)
   - [UC-001](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-001)
     - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
-      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — guía bilingüe estática; sin operaciones públicas.
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — guía bilingüe estática con la release v1.0.0, el historial de releases y los enlaces a fuentes; sin operaciones públicas.
       - [docs/assets/site.css](../../docs/assets/site.css) — estilos compartidos de guía.
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno; no exporta operaciones públicas.
       - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico).
@@ -83,8 +90,7 @@
     - [T-004](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-004)
       - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html) y [docs/installation.html](../../docs/installation.html) — estado público del repositorio oficial en inglés; páginas estáticas, sin operaciones públicas.
       - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — estado público del repositorio oficial en español; páginas estáticas, sin operaciones públicas.
-      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — release pública v1.0.0, sin assets adjuntos, con enlaces a los archivos fuente ZIP/TAR generados por GitHub.
-      - La descarga directa de los archivos fuente ZIP/TAR sigue sin comprobarse por el proxy local; la URL pública de Sencif Web devuelve 404 y sus cuatro registros siguen sin acceso público confirmado.
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — release pública v1.0.0, historial oficial, descargas ZIP/TAR.GZ verificadas y enlaces públicos a los cuatro registros del ejemplo.
   - [UC-004](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-004)
     - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
       - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — contenido equivalente y selector visible; sin operaciones públicas.
@@ -161,6 +167,8 @@
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno que conserva el fragmento; no exporta operaciones públicas.
     - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — trazabilidad, enlaces internos y etiquetas de evidencia comprobados; sin operaciones públicas.
+    - [T-004](iteration-7/ejemplos-practicos-sencif.tasks.md#t-004)
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — enlaces públicos a la traza y sus archivos fuente.
   - [UC-002](iteration-7/ejemplos-practicos-sencif.plan.md#uc-002)
     - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — escenario CSV rotulado como ilustrativo; sin operaciones públicas.
@@ -181,11 +189,21 @@
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — contenido bilingüe y acceso al selector.
     - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — equivalencia, alternates, selector y fragmentos comprobados.
+    - [T-004](iteration-7/ejemplos-practicos-sencif.tasks.md#t-004)
+      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — enlaces públicos a la traza y sus archivos fuente.
   - [UC-002](iteration-7/ejemplos-practicos-sencif.plan.md#uc-002)
     - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — ejemplo ilustrativo presente en ambas lenguas.
     - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — rótulos bilingües revisados.
+  - [UC-003](iteration-7/ejemplos-practicos-sencif.plan.md#uc-003)
+    - [T-002](iteration-7/ejemplos-practicos-sencif.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html), [docs/installation.html](../../docs/installation.html) y [docs/examples.html](../../docs/examples.html) — navegación inglesa y destino de ejemplos.
+      - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html), [docs/es/instalacion.html](../../docs/es/instalacion.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — navegación española y destino de ejemplos.
+      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener existente de selector, conserva el fragmento; no exporta operaciones públicas.
+    - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — acceso bilingüe, fragmentos y navegación móvil comprobados; sin operaciones públicas.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos responsive, selector y conservación de fragmentos comprobados.
   - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
     - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
       - [docs/index.html](../../docs/index.html) — contenido y metadatos en inglés; sin operaciones públicas.
@@ -205,6 +223,18 @@
       - [docs/assets/site.css](../../docs/assets/site.css) — foco, contraste y presentación en once anchuras comprobados; sin operaciones públicas.
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma con fragmento comprobado; no exporta funciones públicas.
 
+  - [UC-004](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-004)
+    - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
+      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — contenido bilingüe y equivalencia de idioma.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — presentación compartida y selector de idioma; el script no exporta operaciones públicas.
+    - [T-002](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-002)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html) y [docs/installation.html](../../docs/installation.html) — navegación inglesa y destino de instalación.
+      - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — navegación española y destino de instalación.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — navegación adaptable y alternancia de idioma.
+    - [T-003](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-003)
+      - [docs/installation.html](../../docs/installation.html), [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html) y [docs/skills.html](../../docs/skills.html) — contenido y rutas inglesas comprobados.
+      - [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html) y [docs/es/skills.html](../../docs/es/skills.html) — equivalencia, idioma y rutas españolas comprobados.
+      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — presentación adaptable y selector comprobados.
 - [REQ-008](../project-definition.md#req-008)
   - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
     - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)

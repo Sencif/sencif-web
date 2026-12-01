@@ -28,10 +28,11 @@ Reviewer -> CLI : abre #illustrative y cambia a ES
 CLI -> Browser : clic en data-language-link
 Browser -> Switcher : ejecuta listener de clic
 Switcher --> Browser : conserva el fragmento existente
-Browser -> Host : GET /es/ejemplos.html#illustrative
+Browser -> Host : GET /es/ejemplos.html
 Host -> ES : sirve la guía española
 ES --> Host : lang=es y contenido equivalente
 Host --> Browser : documento español
+Browser -> Browser : aplica #illustrative en el documento
 Reviewer -> CLI : compara clientWidth y scrollWidth
 CLI -> Browser : mide 320, 390 y 1440 px
 Browser --> CLI : sin desbordamiento horizontal en páginas comprobadas

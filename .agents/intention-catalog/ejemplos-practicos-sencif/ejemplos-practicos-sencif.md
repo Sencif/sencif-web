@@ -11,7 +11,7 @@ Crear una sección bilingüe de ejemplos prácticos que ayude a desarrolladores 
 - Los ejemplos adicionales a la traza real serán ilustrativos; no se presentarán como funcionalidades, tareas o resultados implementados en Sencif Web.
 - La traza real principal será la primera iteración de Sencif Web, “Portada bilingüe de Sencif”: [intención](../portada-bilingue/portada-bilingue.md), [plan](../../iterations/iteration-1/portada-bilingue.plan.md), [tareas T-001 a T-003](../../iterations/iteration-1/portada-bilingue.tasks.md), [informe de validación](../../iterations/iteration-1/portada-bilingue.validation.md), [mapa acumulado](../../iterations/code-map.md) y páginas fuente [inglesa](../../../docs/index.html), [española](../../../docs/es/index.html), [estilos compartidos](../../../docs/assets/site.css) y [selector de idioma](../../../docs/assets/language-switcher.js).
 - El informe local de la iteración registra siete criterios cumplidos en los escenarios comprobados el 29 de noviembre de 2026. La guía conservará los límites de esa evidencia y no la presentará como validación de la versión publicada.
-- [Pendiente de verificación: el acceso público al repositorio Sencif Web y a los registros seleccionados aún no está confirmado; la última consulta de GitHub devolvió 404 para el repositorio y para el artefacto consultado.]
+- El repositorio y los registros seleccionados se abrieron en GitHub sin credenciales. La [validación de la iteración 7](../../iterations/iteration-7/ejemplos-practicos-sencif.validation.md) documenta la comprobación y el antecedente de respuestas 404.
 
 ## 3. Criterios de éxito
 
@@ -33,6 +33,7 @@ Crear una sección bilingüe de ejemplos prácticos que ayude a desarrolladores 
 - Mantener el sitio estático y bilingüe conforme a la tecnología y arquitectura globales, sin añadir dependencias de ejecución a la web.
 - Limitar esta intención a ejemplos prácticos de Sencif. No duplicar las instrucciones de instalación ni sustituir las guías existentes sobre el ciclo de trabajo, la estructura documental o las skills.
 - Seleccionar explícitamente los documentos y elementos de código que se enlacen; no exponer automáticamente el catálogo ni los artefactos internos completos.
+- Las descargas ZIP/TAR corresponden exclusivamente a la release `v1.0.0` del framework Sencif. Para Sencif Web, el único requisito de disponibilidad pública es el acceso a su repositorio y a los registros seleccionados. Las releases y los enlaces de descarga de Sencif Web quedan fuera del alcance de esta intención.
 
 ## 6. Consideraciones éticas
 

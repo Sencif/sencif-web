@@ -89,8 +89,8 @@ loop Fuentes de diagramas T-001 a T-003
   SVG --> Revisor : Raíz svg y enlaces al código conservados
 end
 
-Revisor -> Report : Relaciona criterios, evidencias y límites
-Report --> Revisor : T-001 a T-003 locales verificados; T-004 pendiente
+Revisor -> Report : Relaciona los criterios locales con sus evidencias y límites
+Report --> Revisor : Registra la verificación local de T-001 a T-003
 Revisor -> Map : Añade REQ-003 → UC → T → código
 Map --> Revisor : Enlaces navegables a tareas y fuentes
 @enduml

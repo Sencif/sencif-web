@@ -12,9 +12,9 @@ Las tareas siguen el [plan de trabajo](ejemplos-practicos-sencif.plan.md) y cubr
 
 **Componentes y elementos**
 
-- [docs/examples.html](../../../docs/examples.html): guía inglesa estática con la traza local y el ejemplo ilustrativo; sin operaciones públicas.
-- [docs/es/ejemplos.html](../../../docs/es/ejemplos.html): guía española equivalente; sin operaciones públicas.
-- [docs/assets/site.css](../../../docs/assets/site.css): estilos de `.guide-hero`, `.guide-section`, `.trace-example`, `.trace-tree`, `.guide-callout` y `.example-context-grid`; sin operaciones públicas.
+- [docs/examples.html](../../../docs/examples.html): guía inglesa estática con la traza real, los enlaces públicos a registros y código, y el ejemplo ilustrativo; sin operaciones públicas.
+- [docs/es/ejemplos.html](../../../docs/es/ejemplos.html): guía española equivalente con vistas previas de las portadas inglesa y española; sin operaciones públicas.
+- [docs/assets/site.css](../../../docs/assets/site.css): estilos de `.guide-hero`, `.guide-section`, `.trace-example`, `.trace-tree` y `.example-context-grid`; sin operaciones públicas.
 - [docs/assets/language-switcher.js](../../../docs/assets/language-switcher.js): listener interno de clic en `data-language-link`, conserva el fragmento actual; no exporta operaciones públicas.
 - [docs/assets/sencif-logo-dark.svg](../../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../../docs/assets/favicon.ico): recursos de marca referenciados por ambas páginas.
 
@@ -68,6 +68,16 @@ Las tareas siguen el [plan de trabajo](ejemplos-practicos-sencif.plan.md) y cubr
 
 **Casos de uso:** [UC-001](ejemplos-practicos-sencif.plan.md#uc-001).
 
-- [ ] Confirmar por acceso directo que el repositorio y los registros enlazados son públicos. Si algún destino no está disponible o no se puede comprobar, documentar el resultado y mantener pendiente este criterio.
+- [x] Confirmar el acceso al repositorio y a los registros enlazados mediante solicitudes HTTPS sin credenciales y verificar las anclas de la traza.
+- [x] Generar los diagramas de componentes y secuencia y comprobar sus SVG y enlaces relativos.
 
-**Resultado parcial (2026-12-01):** la consulta a la API pública de GitHub del repositorio `Sencif/sencif-web` y de la intención, el plan, las tareas, el informe de validación y el mapa acumulado devolvió 404 en los seis destinos. No se pudo confirmar su acceso público. No se cambiaron permisos ni se publicó contenido. Mantener la tarea pendiente.
+**Resultado (2026-12-01).** Las doce rutas distintas de la traza respondieron HTTP 200. Los Markdown públicos contienen las anclas de requisito, caso de uso y tarea. El [informe de validación](ejemplos-practicos-sencif.validation.md) conserva el resultado anterior de 404 y la comprobación posterior.
+
+**Componentes y elementos**
+
+- [docs/examples.html](../../../docs/examples.html) y [docs/es/ejemplos.html](../../../docs/es/ejemplos.html) contienen los mismos destinos públicos para el repositorio, los registros y los archivos fuente. Son páginas estáticas sin operaciones públicas.
+
+**Diagramas**
+
+- Componentes. [PlantUML](artifacts/T-004-components.puml) y [SVG](artifacts/T-004-components.svg).
+- Secuencia. [PlantUML](artifacts/T-004-sequence.puml) y [SVG](artifacts/T-004-sequence.svg).

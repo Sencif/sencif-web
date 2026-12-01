@@ -1,0 +1,31 @@
+@startuml
+actor Revisor
+participant "Guía inglesa\n[installation.html]" as GuideEN [[../../../../docs/installation.html]]
+participant "Guía española\n[es/instalacion.html]" as GuideES [[../../../../docs/es/instalacion.html]]
+participant "Python 3.10\nurllib, zipfile y tarfile" as Python
+participant "GitHub\npáginas y API públicas" as GitHub
+participant "codeload.github.com" as Codeload
+participant "Git\ncopia local de Sencif" as Git
+participant "Informe de validación" as Report [[../instalacion-y-primeros-pasos.validation.md]]
+
+Revisor -> GuideEN : Lee las URLs anunciadas
+Revisor -> Python : Solicita los enlaces sin autenticación
+Python -> GitHub : GET a ambos repositorios, release, historial y cuatro registros
+GitHub --> Python : 200 OK con las páginas públicas
+Python -> GitHub : GET a la API de repositorios, release y commit
+GitHub --> Python : Visibilidad pública, cero assets añadidos y SHA de v1.0.0
+loop URLs canónicas ZIP y TAR.GZ
+  Python -> GitHub : GET /Sencif/Sencif/archive/refs/tags/v1.0.0
+  GitHub --> Python : Redirección al archivo de la etiqueta
+  Python -> Codeload : GET al destino de descarga
+  Codeload --> Python : 200 OK y archivo fuente completo
+end
+Python -> Python : zipfile.testzip(), lectura TAR.GZ y comparación SHA-256 por archivo
+Python -> Git : git ls-tree -r -z v1.0.0
+Git --> Python : Identificadores Git de los archivos de la etiqueta
+Python -> Python : Compara el hash Git de los 40 archivos con la etiqueta
+Python --> Revisor : Ambos formatos válidos y 40 archivos coincidentes
+Revisor -> GuideEN : Actualiza el texto de descarga
+Revisor -> GuideES : Actualiza el texto equivalente
+Revisor -> Report : Registra respuestas HTTP e integridad de los archivos
+@enduml
