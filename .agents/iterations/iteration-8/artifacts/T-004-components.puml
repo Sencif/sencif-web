@@ -1,0 +1,59 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-004 — Comprobación HTTPS de la web publicada
+left to right direction
+component "Herramientas de validación (fuera de docs/)" {
+  artifact "public_seo.py\nfetch(url, user_agent), main()\n----\nRespuesta, cabeceras, redirecciones y SHA-256\nCopia temporal; comparación de CRLF en texto\nRedirects local: redirect_request()" as Public [[../../../../tests/public_seo.py]]
+  artifact "seo.py\ncheck_site(), load_pages()\nPageParser: tags, titles, headings, text\nhandle_starttag(), handle_endtag(), handle_data()\nBASE_URL, DOCS, NS" as SEO [[../../../../tests/seo.py]]
+}
+component "GitHub Pages — HTTPS público" as Host
+artifact "robots.txt del origen\n404 sin reglas suministradas\nAgente genérico, Googlebot y Bingbot" as Robots
+artifact "public-validation.json\nRespuestas y huellas; errores; passed" as Evidence [[./public-validation.json]]
+component "Incremento estático (sin operaciones públicas)" {
+  artifact "index.html\nlang, title, description, canonical, hreflang, enlaces" as HomeEN [[../../../../docs/index.html]]
+  artifact "es/index.html\nPortada española equivalente" as HomeES [[../../../../docs/es/index.html]]
+  artifact "how-it-works.html" as FlowEN [[../../../../docs/how-it-works.html]]
+  artifact "es/como-funciona.html" as FlowES [[../../../../docs/es/como-funciona.html]]
+  artifact "structure.html" as StructureEN [[../../../../docs/structure.html]]
+  artifact "es/estructura.html" as StructureES [[../../../../docs/es/estructura.html]]
+  artifact "skills.html" as SkillsEN [[../../../../docs/skills.html]]
+  artifact "es/skills.html" as SkillsES [[../../../../docs/es/skills.html]]
+  artifact "installation.html" as InstallEN [[../../../../docs/installation.html]]
+  artifact "es/instalacion.html" as InstallES [[../../../../docs/es/instalacion.html]]
+  artifact "examples.html" as ExamplesEN [[../../../../docs/examples.html]]
+  artifact "es/ejemplos.html" as ExamplesES [[../../../../docs/es/ejemplos.html]]
+  artifact "sitemap.xml\nDoce URL canónicas" as Sitemap [[../../../../docs/sitemap.xml]]
+  artifact "site.css" as CSS [[../../../../docs/assets/site.css]]
+  artifact "language-switcher.js\nListener interno, sin operaciones exportadas" as JS [[../../../../docs/assets/language-switcher.js]]
+  artifact "sencif-logo-dark.svg" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+  artifact "favicon.ico" as Icon [[../../../../docs/assets/favicon.ico]]
+}
+Public --> SEO : main() invoca check_site()\npara fuentes y copia descargada
+SEO --> SEO : check_site() invoca load_pages()\ny callbacks de PageParser
+Public ..> Host : fetch(): GET sin credenciales\nNo modifica el alojamiento
+Host ..> Robots : sirve 404 desde la raíz del origen
+Public ..> Evidence : main() escribe resultados JSON
+Public ..> HomeEN : compara copia pública y local (lectura de datos)
+Public ..> HomeES : compara copia pública y local (lectura de datos)
+Public ..> FlowEN : compara copia pública y local (lectura de datos)
+Public ..> FlowES : compara copia pública y local (lectura de datos)
+Public ..> StructureEN : compara copia pública y local (lectura de datos)
+Public ..> StructureES : compara copia pública y local (lectura de datos)
+Public ..> SkillsEN : compara copia pública y local (lectura de datos)
+Public ..> SkillsES : compara copia pública y local (lectura de datos)
+Public ..> InstallEN : compara copia pública y local (lectura de datos)
+Public ..> InstallES : compara copia pública y local (lectura de datos)
+Public ..> ExamplesEN : compara copia pública y local (lectura de datos)
+Public ..> ExamplesES : compara copia pública y local (lectura de datos)
+Public ..> Sitemap : compara copia pública y local (lectura de datos)
+Public ..> CSS : compara copia pública y local (lectura de datos)
+Public ..> JS : compara copia pública y local (lectura de datos)
+Public ..> Logo : compara copia pública y local (lectura de datos)
+Public ..> Icon : compara copia pública y local (lectura de datos)
+note bottom of Public
+Diecisiete respuestas 200 con URL final propia.
+Sin X-Robots-Tag ni Link; Content-Type correcto.
+Tres consultas robots 404; no emula rastreadores reales.
+end note
+@enduml

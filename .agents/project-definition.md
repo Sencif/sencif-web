@@ -110,9 +110,9 @@ Preparar el sitio para facilitar el descubrimiento, rastreo e indexación de sus
 
 Cada página deberá comunicar claramente su tema mediante contenido descriptivo, títulos y descripciones propios de su idioma y una estructura semántica comprensible. Las páginas estarán conectadas mediante enlaces navegables y permitirán identificar sus versiones lingüísticas equivalentes, conforme a REQ-007 y a las directrices de SEO del apartado 4.
 
-Una vez conocida la URL pública definitiva, las páginas publicadas que deban aparecer en buscadores tendrán URLs canónicas coherentes y estarán incluidas en un sitemap accesible y actualizado. No deberán existir bloqueos involuntarios al rastreo o a la indexación de ese contenido. El contenido esencial seguirá siendo accesible sin ejecutar JavaScript.
+Las páginas publicadas que deban aparecer en buscadores tendrán URLs canónicas coherentes con la URL pública indicada en el apartado 8 y estarán incluidas en un sitemap accesible y actualizado. No deberán existir bloqueos involuntarios al rastreo o a la indexación de ese contenido. El contenido esencial seguirá siendo accesible sin ejecutar JavaScript.
 
-La validación comprobará los metadatos de cada página, los enlaces internos, la correspondencia entre idiomas, las URLs canónicas, el sitemap y la ausencia de restricciones involuntarias de indexación. Las comprobaciones que requieran el alojamiento público se realizarán tras la publicación autorizada y se distinguirán de las verificaciones locales. El cumplimiento de este requisito acredita la preparación técnica y documental para los buscadores; la indexación efectiva y la posición en sus resultados dependen de cada buscador.
+La validación comprobará los metadatos de cada página, los enlaces internos, la correspondencia entre idiomas, las URLs canónicas, el sitemap y la ausencia de restricciones involuntarias de indexación. El sitio ya está publicado: las comprobaciones que requieran el alojamiento público se realizarán sobre la web existente, sin requerir una nueva autorización de publicación, y se distinguirán de las verificaciones locales. Se contrastará el contenido publicado con el incremento que se valida; cualquier diferencia o comprobación fallida o no ejecutada se registrará sin darla por superada. El cumplimiento de este requisito acredita la preparación técnica y documental para los buscadores; la indexación efectiva y la posición en sus resultados dependen de cada buscador.
 
 ## 3. Conceptos principales
 
@@ -134,7 +134,7 @@ El sitio no sustituye los documentos normativos del framework. Las explicaciones
 - **Accesibilidad:** utilizar HTML semántico, navegación por teclado, foco visible, contraste adecuado, textos alternativos y etiquetas de idioma. Adoptar WCAG 2.2 AA como objetivo verificable.
 - **Rendimiento:** minimizar el peso de los recursos y las solicitudes de red; preferir SVG y recursos locales optimizados. El contenido esencial debe estar disponible sin ejecutar JavaScript.
 - **Compatibilidad:** comprobar el funcionamiento en navegadores modernos basados en Chromium, Firefox y WebKit, cuando los entornos de prueba estén disponibles.
-- **SEO:** aplicar REQ-010 mediante títulos, descripciones, encabezados semánticos y enlaces alternativos `hreflang` adecuados a cada idioma. Incorporar URLs canónicas propias de cada versión y un sitemap cuando se conozca la URL pública definitiva.
+- **SEO:** aplicar REQ-010 mediante títulos, descripciones, encabezados semánticos y enlaces alternativos `hreflang` adecuados a cada idioma. Incorporar URLs canónicas propias de cada versión y un sitemap coherentes con la URL pública indicada en el apartado 8.
 - **Privacidad y seguridad:** no incluir secretos, rastreadores, cookies no necesarias ni servicios de terceros que recopilen datos de visitantes sin una decisión expresa. Publicar mediante HTTPS.
 - **Mantenibilidad:** separar contenido, presentación y comportamiento; compartir estilos y recursos entre idiomas. Mantener sincronizados los cambios de contenido y comprobar los enlaces internos y los recursos publicados.
 - **Exactitud documental:** no atribuir a Sencif funcionalidades inexistentes ni presentar como realizadas pruebas, implementaciones o publicaciones pendientes. Revisar el contenido contra los documentos oficiales de la versión correspondiente.
@@ -211,7 +211,7 @@ La identidad visual, la navegación y los contenidos evolucionarán incrementalm
 
 ## 8. Despliegue
 
-El sitio se alojará inicialmente en GitHub Pages desde el repositorio independiente de Sencif Web, utilizando la carpeta `docs` de la rama de publicación configurada. No se requerirá un servidor de aplicaciones ni la compilación del código fuente. La publicación no dependerá de Jekyll; se utilizará `.nojekyll` en la raíz de publicación cuando corresponda.
+El sitio está publicado en GitHub Pages desde el repositorio independiente de Sencif Web, utilizando la carpeta `docs` de la rama de publicación configurada. No se requerirá un servidor de aplicaciones ni la compilación del código fuente. La publicación no dependerá de Jekyll; se utilizará `.nojekyll` en la raíz de publicación cuando corresponda.
 
 Cada incremento deberá poder ejecutarse localmente mediante un servidor HTTP estático sencillo. La web deberá funcionar tanto bajo una ruta de proyecto de GitHub Pages como bajo un dominio propio si se configura posteriormente.
 
@@ -221,11 +221,11 @@ Cada incremento deberá poder ejecutarse localmente mediante un servidor HTTP es
 - **Sencif Web:** `https://github.com/Sencif/sencif-web.git` (URL Git); página del repositorio: `https://github.com/Sencif/sencif-web`. Contendrá el código fuente del sitio y toda la documentación y los artefactos generados con Sencif en `.agents`.
 - **Releases de Sencif:** la primera release está publicada en la sección de GitHub Releases del repositorio oficial (`https://github.com/Sencif/Sencif/releases`). Las releases posteriores y los paquetes concretos se enlazarán cuando estén disponibles y se hayan verificado.
 
-La URL inicial prevista del sitio es `https://sencif.github.io/sencif-web/`, una vez configurado GitHub Pages y efectuada la publicación autorizada. No se presupone que esté disponible actualmente.
+La URL pública del sitio es `https://sencif.github.io/sencif-web/`. El responsable del proyecto confirma el 1 de diciembre de 2026 que la web ya está publicada. Esta confirmación permite continuar las comprobaciones públicas; los resultados efectivos se documentarán en la validación de la iteración correspondiente.
 
 ### Secuencia de publicación
 
 La primera release de Sencif ya está publicada y disponible en la sección de Releases del repositorio oficial. El desarrollo de Sencif Web y su validación local pueden continuar con independencia de releases posteriores. Los enlaces a versiones o paquetes concretos se incorporarán y verificarán cuando estén disponibles; no se presentará ninguna descarga como operativa sin comprobarla. Los repositorios que sean públicos podrán presentarse como accesibles una vez verificados sus enlaces.
 
-La publicación inicial y las actualizaciones públicas requerirán autorización expresa del responsable del proyecto. Antes de la publicación se verificará la disponibilidad efectiva de los repositorios, los enlaces de descarga que se anuncien y los recursos públicos. No se inventarán URLs de versiones ni dominios.
+Las futuras actualizaciones públicas requerirán autorización expresa del responsable del proyecto. Las comprobaciones de solo lectura sobre la web ya publicada, incluidas las necesarias para completar la validación pública de la iteración 8, pueden ejecutarse sin solicitar una nueva autorización de publicación. Antes de publicar actualizaciones se verificará la disponibilidad efectiva de los repositorios, los enlaces de descarga que se anuncien y los recursos públicos. No se inventarán URLs de versiones ni dominios.
 

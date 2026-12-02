@@ -1,0 +1,47 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+title T-004 — Validación pública sin publicar cambios
+actor "Agente que valida" as Agent
+participant "public_seo.py" as Public [[../../../../tests/public_seo.py]]
+participant "seo.py" as SEO [[../../../../tests/seo.py]]
+participant "docs/\nFuentes locales" as Local [[../../../../docs/index.html]]
+participant "GitHub Pages\nHTTPS sin credenciales" as Host
+participant "Copia temporal" as Snapshot
+participant "public-validation.json" as Evidence [[./public-validation.json]]
+Agent -> Public : main() con --output
+Public -> SEO : check_site()
+SEO -> Local : lee HTML, recursos y sitemap
+Local --> SEO : doce páginas coherentes
+SEO --> Public : lista de errores vacía
+loop Doce HTML + sitemap + cuatro recursos
+ Public -> Public : fetch(url)
+ Public -> Host : GET URL canónica o recurso
+ alt Redirección
+  Host --> Public : Location y estado 3xx
+  Public -> Public : Redirects.redirect_request()\nregistra salto y exige HTTPS sin credenciales
+  Public -> Host : GET destino seguro
+ end
+ Host --> Public : respuesta, cabeceras y bytes
+ Public -> Local : lee bytes de referencia
+ Local --> Public : contenido local
+ Public -> Public : comprueba HTTP 200, URL, Content-Type,\nX-Robots-Tag/Link y coincidencia de contenido
+ Public -> Snapshot : guarda cuerpo de respuesta
+end
+Public -> SEO : check_site(copia temporal)
+SEO -> Snapshot : lee contenido realmente servido
+Snapshot --> SEO : HTML, recursos y sitemap descargados
+SEO --> Public : metadatos, alternas, enlaces y XML coherentes
+Public -> Public : elimina copia temporal
+loop Agente genérico, Googlebot y Bingbot
+ Public -> Public : fetch(robots del origen, user_agent)
+ Public -> Host : GET https://sencif.github.io/robots.txt
+ Host --> Public : HTTP 404, sin reglas suministradas
+end
+Public -> Evidence : escribe respuestas, huellas y errores
+alt Sin errores (resultado observado)
+ Public --> Agent : passed=true, salida 0
+else Fallos o política robots que requiere revisión
+ Public --> Agent : passed=false, salida 1; tarea pendiente
+end
+@enduml

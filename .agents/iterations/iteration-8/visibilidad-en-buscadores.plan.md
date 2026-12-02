@@ -5,11 +5,11 @@
 - Intención: [Visibilidad en buscadores](../../intention-catalog/visibilidad-en-buscadores/visibilidad-en-buscadores.md).
 - Requisitos: [REQ-010](../../project-definition.md#req-010), [REQ-007](../../project-definition.md#req-007) y [REQ-008](../../project-definition.md#req-008).
 - Configuración: `first-work-plan=false`; ejecución continua. No modificar `approved-plan`.
-- Fecha: 2026-12-01. El responsable confirma en esta sesión `https://sencif.github.io/sencif-web/` como URL pública definitiva. Esta confirmación no autoriza publicar ni modificar el alojamiento.
+- Fecha: 2026-12-01. La definición global recoge la confirmación del responsable de `https://sencif.github.io/sencif-web/` como URL pública definitiva. Esta confirmación no autoriza publicar ni modificar el alojamiento.
 
 ## Reutilización y punto de partida
 
-Se ha leído el [mapa acumulado](../code-map.md) y contrastado con las doce páginas HTML existentes, los estilos y el selector de idioma. Las seis parejas de páginas ya incluyen títulos, descripciones, canónicas propias, alternas absolutas `en`, `es` y `x-default`, navegación HTML y contenido estático. No existe sitemap ni herramienta persistente para comprobar su actualización. Se conservarán el diseño, los archivos y los identificadores existentes. No se requiere modificar la interfaz, el CSS ni el comportamiento del selector.
+Se ha leído el [mapa acumulado](../code-map.md) y contrastado con las doce páginas HTML existentes, los estilos y el selector de idioma. Las seis parejas de páginas ya incluyen títulos, descripciones, canónicas propias, alternas absolutas `en`, `es` y `x-default`, navegación HTML y contenido estático. Al iniciar la iteración no existían sitemap ni herramienta persistente para comprobar su actualización; T-002 los incorporó. Se conservarán el diseño, los archivos y los identificadores existentes. No se requiere modificar la interfaz, el CSS ni el comportamiento del selector.
 
 Los diez requisitos tienen identificadores únicos y anclas explícitas coherentes; los requisitos de la intención existen. Hay cambios previos del usuario en el repositorio que deben preservarse.
 
@@ -40,7 +40,7 @@ El sitemap XML incluye exactamente las canónicas de las páginas HTML públicas
 
 **Requisitos:** [REQ-010](../../project-definition.md#req-010), [REQ-007](../../project-definition.md#req-007), [REQ-008](../../project-definition.md#req-008).
 
-Las comprobaciones reproducibles detectan metadatos, enlaces, fragmentos, recursos, idioma, canónicas, alternas y sitemap incoherentes, así como restricciones HTML de indexación. La navegación de escritorio y móvil se prueba con y sin JavaScript en las dos bases locales. Tras la publicación autorizada se verifican por HTTPS las respuestas, redirecciones, recursos, cabeceras y reglas de robots efectivas del origen. Se distinguen resultados locales, públicos y pendientes.
+Las comprobaciones reproducibles detectan metadatos, enlaces, fragmentos, recursos, idioma, canónicas, alternas y sitemap incoherentes, así como restricciones HTML de indexación. La navegación de escritorio y móvil se prueba con y sin JavaScript en las dos bases locales. Sobre la web ya publicada se verifican por HTTPS las respuestas, redirecciones, recursos, cabeceras y reglas de robots efectivas del origen. Se distinguen resultados locales, públicos y pendientes.
 
 ## Tareas
 
@@ -64,18 +64,18 @@ No añadir un `docs/robots.txt` que se presente como política efectiva del orig
 
 Verificar PlantUML y Playwright mediante la skill `environment`. Ejecutar comprobación estática, pruebas de detección de errores y regresión en navegador a 390 y 1440 px, desde la raíz y `/sencif-web/`, con y sin JavaScript. Revisar acceso HTML a las doce páginas, selector, fragmentos, menú móvil, recursos y ausencia de desbordamiento y errores. Conservar resultados, generar los diagramas/SVG de las tareas completadas, validar sus enlaces y actualizar informe y mapa acumulado.
 
-### T-004 — Validar el alojamiento público después de la publicación autorizada
+### T-004 — Validar el alojamiento público existente
 
 **Casos de uso:** [UC-003](#uc-003).
 
-Comprobar sin credenciales las doce canónicas, el sitemap y los recursos referenciados; respuestas HTTPS, redirecciones, canónicas/alternas efectivamente servidas, `X-Robots-Tag`, posibles cabeceras `Link` y reglas de `https://sencif.github.io/robots.txt` para Googlebot, Bingbot y agentes genéricos. Comparar lo publicado con este incremento. Si falta publicación autorizada o la versión pública no incluye el incremento, mantener la tarea pendiente y registrar el límite. No publicar, cambiar permisos ni configurar alojamiento por esta tarea.
+Comprobar sin credenciales las doce canónicas, el sitemap y los recursos referenciados; respuestas HTTPS, redirecciones, canónicas/alternas efectivamente servidas, `X-Robots-Tag`, posibles cabeceras `Link` y reglas de `https://sencif.github.io/robots.txt` para Googlebot, Bingbot y agentes genéricos. Comparar lo publicado con este incremento. La definición global confirma que el sitio ya está publicado y autoriza estas comprobaciones de solo lectura. Guardar evidencia reproducible con `tests/public_seo.py`, reutilizando `check_site()` sobre una copia descargada; comparar contenido y huellas con el incremento local. Si la versión pública no incluye el incremento o falla alguna comprobación, mantener la tarea pendiente y registrar el límite. Generar los diagramas y SVG de T-004 cuando se complete. No publicar, cambiar permisos ni configurar alojamiento por esta tarea.
 
 ## Criterios de éxito y comprobaciones
 
 1. T-001 y T-003: títulos y descripciones propios de cada página e idioma; revisión semántica frente al contenido existente, sin promesas nuevas.
 2. T-002 y T-003: resolución de enlaces/fragmentos y acceso desde la portada; navegación HTML con JavaScript desactivado.
 3. T-001 a T-003: idioma, canónica propia, alternas recíprocas y selector funcional en ambas direcciones.
-4. T-002 y T-004: XML con el conjunto exacto de canónicas confirmadas; generación reproducible y detección de altas/bajas. Accesibilidad pública pendiente hasta verificar alojamiento.
+4. T-002 y T-004: XML con el conjunto exacto de canónicas confirmadas; generación reproducible y detección de altas/bajas. Verificar también su accesibilidad pública en el alojamiento existente.
 5. T-002 a T-004: ausencia de restricciones HTML locales; cabeceras y robots efectivos sujetos a la comprobación pública.
 6. T-003: regresión bajo ambas bases locales y ambos tamaños, con y sin JavaScript; límites de motores de navegador explícitos.
 7. T-004: validación pública independiente; la intención seguirá parcialmente validada mientras esta tarea permanezca pendiente.
@@ -84,4 +84,5 @@ Comprobar sin credenciales las doce canónicas, el sitemap y los recursos refere
 
 | Agente | Proveedor | Modelo | Actividades | Fecha |
 |---|---|---|---|---|
-| Codex | OpenAI | GPT-6 | Lectura de configuración, definición, intención y mapa; verificación de requisitos y revisión del HTML existente; preparación del plan y registro de la URL confirmada por el responsable | 2026-12-01 |
+| Codex | OpenAI | GPT-6 | Lectura de configuración, definición, intención y mapa; verificación de requisitos y revisión del HTML existente; preparación del plan y registro de la URL confirmada por el responsable; revisión de continuidad del plan, sus criterios y la tarea pública pendiente; contraste del plan con la confirmación de publicación recogida en la definición | 2026-12-01 |
+| Codex | OpenAI | GPT-6 | Revisión final del plan, generación y revisión de diagramas/SVG de T-004, actualización de tareas, validación y mapa acumulado, verificación final de enlaces y evidencias | 2026-12-02 |

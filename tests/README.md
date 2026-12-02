@@ -40,6 +40,14 @@ playwright-cli -s=seo-check close
 
 La regresión recorre las páginas desde la portada, cambia de idioma y abre el menú por teclado, con y sin JavaScript y a 390/1440 px, bajo ambas bases. Se puede usar otro motor instalado; los resultados solo acreditan el motor ejecutado. La prueba requiere una sesión dedicada sin datos del usuario.
 
-Estas comprobaciones son locales. Tras publicar con autorización, comprobar por HTTPS y sin credenciales las doce canónicas, el sitemap y sus recursos; inspeccionar redirecciones, `Content-Type`, cabeceras `X-Robots-Tag` y `Link`, metadatos servidos y las reglas de robots para Googlebot y Bingbot. La ruta normativa de robots es `https://sencif.github.io/robots.txt`, en la raíz del origen; un archivo en `/sencif-web/robots.txt` no controla el rastreo de este alojamiento. La disponibilidad del sitemap puede comunicarse a las herramientas de Google y Bing después de la publicación; esta iteración no accede a cuentas ni envía solicitudes de indexación.
+Estas comprobaciones de navegador son locales. La web ya publicada se valida por HTTPS y sin credenciales con:
 
-La equivalencia semántica y la exactitud editorial requieren revisión humana o del agente. El comprobador no certifica WCAG, indexación efectiva, posiciones en resultados ni configuración del alojamiento. Las comprobaciones públicas pendientes se registran en la validación de la iteración 8.
+```sh
+python3 tests/public_seo.py --output .agents/iterations/iteration-8/artifacts/public-validation.json
+```
+
+El script descarga los doce HTML, el sitemap y los cuatro recursos de `docs/` a una copia temporal. Comprueba HTTP 200, URL final, `Content-Type`, coincidencia con el incremento local (normalizando únicamente CRLF en texto) y ejecuta `check_site()` sobre lo descargado. Conserva cabeceras, redirecciones y huellas SHA-256 en JSON; cualquier cabecera `X-Robots-Tag` o `Link` requiere revisión explícita y produce salida de error. No publica ni modifica el alojamiento.
+
+La ruta normativa de robots es `https://sencif.github.io/robots.txt`, en la raíz del origen; un archivo en `/sencif-web/robots.txt` no controla el rastreo de este alojamiento. Se consulta con un agente genérico y con las cadenas `Googlebot` y `Bingbot`; esto comprueba las respuestas a esas cabeceras, sin emular rastreadores reales. El 404 observado indica que no se suministran reglas, conforme al [RFC 9309, sección 2.3.1.3](https://www.rfc-editor.org/rfc/rfc9309.html#section-2.3.1.3) y al [tratamiento de errores de Google](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec#handling-of-errors-and-http-status-codes). Si robots pasa a responder con otro estado, el script exige revisar su política y no declara el resultado superado automáticamente. La disponibilidad del sitemap puede comunicarse a las herramientas de Google y Bing; esta iteración no accede a cuentas ni envía solicitudes de indexación.
+
+La equivalencia semántica y la exactitud editorial requieren revisión humana o del agente. Los comprobadores no certifican WCAG, indexación efectiva ni posiciones en resultados. La validación de la iteración 8 diferencia la evidencia local de las respuestas públicas observadas en ese momento.

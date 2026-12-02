@@ -1,5 +1,7 @@
 # Mapa acumulado de código
 
+Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HTTPS y su trazabilidad, con referencias y anclas válidas. T-004 completa la validación pública de los diecisiete archivos publicados y robots del origen; véase el [informe](iteration-8/visibilidad-en-buscadores.validation.md).
+
 - [REQ-001](../project-definition.md#req-001)
   - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
     - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
@@ -253,6 +255,12 @@
       - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
       - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
       - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
+    - [T-004](iteration-8/visibilidad-en-buscadores.tasks.md#t-004)
+      - [public_seo.py](../../tests/public_seo.py) — comprobación HTTPS: [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); respuesta, cabeceras, redirecciones y huellas.
+      - [seo.py](../../tests/seo.py) — [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py) y [PageParser](../../tests/seo.py) con [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py) y [handle_data()](../../tests/seo.py), sobre las respuestas descargadas.
+      - HTML contrastado: [index.html](../../docs/index.html), [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html), [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html), [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html), [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html), [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html), [es/ejemplos.html](../../docs/es/ejemplos.html); sin operaciones públicas.
+      - [sitemap.xml](../../docs/sitemap.xml), [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js), [logotipo](../../docs/assets/sencif-logo-dark.svg) y [favicon](../../docs/assets/favicon.ico) de T-001/T-003, contrastados con la publicación; sin nuevas operaciones públicas.
+
 
 - [REQ-008](../project-definition.md#req-008)
   - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
@@ -288,6 +296,12 @@
       - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
       - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
       - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
+    - [T-004](iteration-8/visibilidad-en-buscadores.tasks.md#t-004)
+      - [public_seo.py](../../tests/public_seo.py) — comprobación HTTPS: [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); respuesta, cabeceras, redirecciones y huellas.
+      - [seo.py](../../tests/seo.py) — [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py) y [PageParser](../../tests/seo.py) con [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py) y [handle_data()](../../tests/seo.py), sobre las respuestas descargadas.
+      - HTML contrastado: [index.html](../../docs/index.html), [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html), [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html), [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html), [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html), [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html), [es/ejemplos.html](../../docs/es/ejemplos.html); sin operaciones públicas.
+      - [sitemap.xml](../../docs/sitemap.xml), [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js), [logotipo](../../docs/assets/sencif-logo-dark.svg) y [favicon](../../docs/assets/favicon.ico) de T-001/T-003, contrastados con la publicación; sin nuevas operaciones públicas.
+
 
 - [REQ-009](../project-definition.md#req-009)
   - [UC-001](iteration-4/independencia-agente-contexto.plan.md#uc-001)
@@ -357,3 +371,8 @@
       - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
       - [seo.py](../../tests/seo.py) — check_site() y PageParser; operaciones detalladas en la tarea de mantenimiento.
       - [test_seo.py](../../tests/test_seo.py) — suite SeoChecks, detallada en la tarea de mantenimiento.
+    - [T-004](iteration-8/visibilidad-en-buscadores.tasks.md#t-004)
+      - [public_seo.py](../../tests/public_seo.py) — comprobación HTTPS: [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); respuesta, cabeceras, redirecciones y huellas.
+      - [seo.py](../../tests/seo.py) — [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py) y [PageParser](../../tests/seo.py) con [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py) y [handle_data()](../../tests/seo.py), sobre las respuestas descargadas.
+      - HTML contrastado: [index.html](../../docs/index.html), [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html), [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html), [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html), [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html), [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html), [es/ejemplos.html](../../docs/es/ejemplos.html); sin operaciones públicas.
+      - [sitemap.xml](../../docs/sitemap.xml), [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js), [logotipo](../../docs/assets/sencif-logo-dark.svg) y [favicon](../../docs/assets/favicon.ico) de T-001/T-003, contrastados con la publicación; sin nuevas operaciones públicas.
