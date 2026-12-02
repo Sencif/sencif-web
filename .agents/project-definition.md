@@ -108,11 +108,28 @@ Distinguir los ejemplos ilustrativos de la evidencia real. No presentar la indep
 
 Preparar el sitio para facilitar el descubrimiento, rastreo e indexación de sus páginas públicas por los diferentes buscadores, incluidos Google y Bing, y favorecer que las personas interesadas en Sencif y en el desarrollo de software dirigido por intenciones puedan encontrar su contenido en inglés y español.
 
+Reforzar la identificación inequívoca de Sencif como framework de desarrollo de software con agentes de IA, dirigido por intenciones y con trazabilidad documental. Mantener coherentes el nombre, la descripción, los títulos, los encabezados, los metadatos y los enlaces a sus recursos oficiales en ambos idiomas, facilitando su diferenciación respecto a otras entidades con denominaciones similares, como Sensif y Sensify. Estas denominaciones no se utilizarán como nombres alternativos de Sencif ni se les atribuirán relaciones, capacidades o afiliaciones no verificadas. No será necesario mencionarlas en el contenido público para establecer la identidad propia del framework.
+
 Cada página deberá comunicar claramente su tema mediante contenido descriptivo, títulos y descripciones propios de su idioma y una estructura semántica comprensible. Las páginas estarán conectadas mediante enlaces navegables y permitirán identificar sus versiones lingüísticas equivalentes, conforme a REQ-007 y a las directrices de SEO del apartado 4.
 
 Las páginas publicadas que deban aparecer en buscadores tendrán URLs canónicas coherentes con la URL pública indicada en el apartado 8 y estarán incluidas en un sitemap accesible y actualizado. No deberán existir bloqueos involuntarios al rastreo o a la indexación de ese contenido. El contenido esencial seguirá siendo accesible sin ejecutar JavaScript.
 
 La validación comprobará los metadatos de cada página, los enlaces internos, la correspondencia entre idiomas, las URLs canónicas, el sitemap y la ausencia de restricciones involuntarias de indexación. El sitio ya está publicado: las comprobaciones que requieran el alojamiento público se realizarán sobre la web existente, sin requerir una nueva autorización de publicación, y se distinguirán de las verificaciones locales. Se contrastará el contenido publicado con el incremento que se valida; cualquier diferencia o comprobación fallida o no ejecutada se registrará sin darla por superada. El cumplimiento de este requisito acredita la preparación técnica y documental para los buscadores; la indexación efectiva y la posición en sus resultados dependen de cada buscador.
+
+<a id="req-011"></a>
+### REQ-011 — Seguimiento de indexación y posicionamiento
+
+Proporcionar al responsable del proyecto mecanismos y un procedimiento documentado para conocer y evaluar la indexación y el posicionamiento del sitio, inicialmente en Google y Bing, mediante sus herramientas para propietarios de sitios. Este seguimiento será una actividad de gestión del proyecto y no requerirá cuentas de visitantes, un panel público ni servicios backend propios.
+
+Permitir preparar y comprobar la verificación de propiedad o los permisos de acceso correspondientes a la URL pública del sitio, comunicar su sitemap y consultar el estado de indexación de las páginas y los motivos de exclusión o errores disponibles. Diferenciar la disponibilidad pública, la posibilidad técnica de rastreo e indexación y la inclusión efectiva en el índice de cada buscador. Registrar por separado la preparación local de los mecanismos, su publicación y la confirmación obtenida del servicio externo; no dar por verificada una propiedad ni por enviado un sitemap sin evidencia.
+
+Permitir consultar y conservar evidencias de las consultas y páginas que generan visibilidad, con impresiones, clics, tasa de clics (CTR) y posición media cuando el buscador ofrezca esas métricas. Diferenciar las búsquedas de marca, como «Sencif», de las relacionadas con su categoría y propuesta, como «framework de desarrollo de software con agentes de IA» y sus equivalentes en inglés. Examinar los indicios de confusión con denominaciones similares cuando existan datos observables, sin deducir la intención del visitante únicamente de una consulta.
+
+Establecer una medición inicial con los datos disponibles y permitir repetirla y comparar períodos equivalentes. Registrar buscador, fuente, fecha de consulta, período analizado, consultas, páginas y filtros aplicados, incluidos país y dispositivo cuando proceda; distinguir las versiones inglesa y española mediante sus URLs. Documentar los cambios relevantes del sitio para contextualizar su evolución sin atribuirles automáticamente una relación causal con las variaciones observadas.
+
+Identificar expresamente la falta de acceso, los datos aún no disponibles, los retrasos, las limitaciones de cobertura y las métricas no ofrecidas; no confundir ausencia de datos con valores cero ni presentar la posición media como una posición fija o universal. Las búsquedas manuales podrán aportar observaciones con fecha y contexto, pero no sustituirán los informes de los buscadores ni se utilizarán como prueba exhaustiva de indexación.
+
+La validación comprobará que el procedimiento puede ejecutarse y que las consultas y evidencias disponibles permiten evaluar la evolución. Si faltan permisos, una publicación autorizada o datos externos, registrar el seguimiento como parcial y detallar lo pendiente. No exigir ni prometer una posición concreta, indexación inmediata o mejoras garantizadas para considerar operativos los mecanismos de seguimiento.
 
 ## 3. Conceptos principales
 
@@ -123,6 +140,8 @@ La validación comprobará los metadatos de cada página, los enlaces internos, 
 - **Mapa de código:** documento de trazabilidad que relaciona requisitos, casos de uso, tareas y código implementado, según las reglas del framework.
 - **Skill:** procedimiento de apoyo para realizar una actividad concreta siguiendo instrucciones especializadas.
 - **Visitante:** persona que consulta el sitio sin necesidad de registro o autenticación.
+- **Indexación:** inclusión de una página en el índice de un buscador; se distingue de su accesibilidad y de la posibilidad técnica de indexarla.
+- **Posicionamiento:** presencia y posición observadas en los resultados para determinadas consultas y condiciones; pueden variar entre buscadores, períodos, países y dispositivos.
 
 El sitio no sustituye los documentos normativos del framework. Las explicaciones publicadas deberán contrastarse con `AGENTS.md`, `.agents/index.md`, las plantillas, las skills, el README y las políticas de licencia y marca de la versión de Sencif que describan. No atribuir al README una autoridad normativa superior a `index.md`.
 
@@ -135,6 +154,8 @@ El sitio no sustituye los documentos normativos del framework. Las explicaciones
 - **Rendimiento:** minimizar el peso de los recursos y las solicitudes de red; preferir SVG y recursos locales optimizados. El contenido esencial debe estar disponible sin ejecutar JavaScript.
 - **Compatibilidad:** comprobar el funcionamiento en navegadores modernos basados en Chromium, Firefox y WebKit, cuando los entornos de prueba estén disponibles.
 - **SEO:** aplicar REQ-010 mediante títulos, descripciones, encabezados semánticos y enlaces alternativos `hreflang` adecuados a cada idioma. Incorporar URLs canónicas propias de cada versión y un sitemap coherentes con la URL pública indicada en el apartado 8.
+- **Identidad en buscadores:** describir de forma consistente el framework y sus recursos oficiales. Si se incorporan datos estructurados, deberán representar hechos verificables, concordar con el contenido visible y utilizar tipos adecuados a la entidad descrita, sin inventar una organización, perfiles o relaciones. Comprobar la aplicabilidad de las funciones del buscador a la URL publicada, incluidas sus restricciones para sitios alojados en subdirectorios.
+- **Evaluación de visibilidad:** aplicar REQ-011 mediante evidencias fechadas y comparables, diferenciando las comprobaciones técnicas del sitio de los datos de indexación y rendimiento proporcionados por cada buscador.
 - **Privacidad y seguridad:** no incluir secretos, rastreadores, cookies no necesarias ni servicios de terceros que recopilen datos de visitantes sin una decisión expresa. Publicar mediante HTTPS.
 - **Mantenibilidad:** separar contenido, presentación y comportamiento; compartir estilos y recursos entre idiomas. Mantener sincronizados los cambios de contenido y comprobar los enlaces internos y los recursos publicados.
 - **Exactitud documental:** no atribuir a Sencif funcionalidades inexistentes ni presentar como realizadas pruebas, implementaciones o publicaciones pendientes. Revisar el contenido contra los documentos oficiales de la versión correspondiente.
@@ -148,6 +169,7 @@ El sitio no sustituye los documentos normativos del framework. Las explicaciones
 - Playwright CLI (`playwright-cli`) o una invocación local compatible para las comprobaciones de navegador. Verificar su funcionamiento mediante la skill `environment` antes de confiar en sus resultados. Podrán utilizarse herramientas auxiliares de validación de HTML, accesibilidad y enlaces si aportan valor verificable.
 - Git y GitHub para el control de versiones y la publicación del código fuente.
 - GitHub Pages como plataforma inicial de alojamiento estático.
+- Herramientas para propietarios de sitios de los buscadores, como Google Search Console y Bing Webmaster Tools, para verificar la propiedad, consultar la indexación y evaluar el rendimiento de búsqueda conforme a REQ-011. Su utilización no añadirá dependencias de ejecución, scripts de seguimiento ni cookies al sitio. La selección del método de verificación respetará el alojamiento y los permisos efectivos del responsable.
 
 No utilizar frameworks de frontend como React, Angular, Vue o Blazor, ni frameworks CSS como Bootstrap o Tailwind. No incorporar backend, base de datos, gestor de contenidos ni pipeline de compilación para publicar el sitio. Las herramientas de desarrollo y pruebas podrán tener sus propias dependencias, sin incorporarlas a los archivos públicos ni convertirlas en requisitos de ejecución de la web.
 
@@ -228,4 +250,6 @@ La URL pública del sitio es `https://sencif.github.io/sencif-web/`. El responsa
 La primera release de Sencif ya está publicada y disponible en la sección de Releases del repositorio oficial. El desarrollo de Sencif Web y su validación local pueden continuar con independencia de releases posteriores. Los enlaces a versiones o paquetes concretos se incorporarán y verificarán cuando estén disponibles; no se presentará ninguna descarga como operativa sin comprobarla. Los repositorios que sean públicos podrán presentarse como accesibles una vez verificados sus enlaces.
 
 Las futuras actualizaciones públicas requerirán autorización expresa del responsable del proyecto. Las comprobaciones de solo lectura sobre la web ya publicada, incluidas las necesarias para completar la validación pública de la iteración 8, pueden ejecutarse sin solicitar una nueva autorización de publicación. Antes de publicar actualizaciones se verificará la disponibilidad efectiva de los repositorios, los enlaces de descarga que se anuncien y los recursos públicos. No se inventarán URLs de versiones ni dominios.
+
+Los mecanismos de verificación para buscadores se limitarán a la URL o propiedad que el responsable pueda acreditar, sin presuponer control sobre el dominio compartido de GitHub Pages. Las cuentas y los permisos de las herramientas externas se gestionarán fuera del sitio; no se almacenarán credenciales ni secretos en el repositorio. La preparación de archivos o metadatos de verificación no acreditará por sí sola su activación en el servicio externo ni autorizará una actualización pública. Los resultados y las limitaciones del seguimiento de REQ-011 se conservarán en la documentación interna de la iteración correspondiente.
 

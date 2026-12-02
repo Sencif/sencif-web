@@ -1,0 +1,20 @@
+@startuml
+skinparam shadowing false
+title T-002 — Procedimiento y registro interno
+left to right direction
+component "Gestión documental del seguimiento" {
+  artifact "seguimiento-en-buscadores.md\n----\nGoogle y Bing: propiedad, publicación, confirmación\nsitemap, inspección, rendimiento y comparación\nPasos personales; sin operaciones ejecutables" as Procedure [[../seguimiento-en-buscadores.md]]
+  artifact "medicion-inicial.json\n----\nservicios: Google, Bing\npropiedad, permisos y fases separados\n12 URL por buscador; métricas null\nperíodo, filtros, consultas y evidencias\nSin operaciones ejecutables" as Register [[./medicion-inicial.json]]
+}
+component "Inventario público reutilizado" {
+  artifact "sitemap.xml\n----\n12 canónicas; sin operaciones públicas" as Sitemap [[../../../../docs/sitemap.xml]]
+  artifact "index.html\n----\nhead preparado para una etiqueta auténtica posterior\nNo se ha incorporado ningún token" as Home [[../../../../docs/index.html]]
+}
+Procedure ..> Register : define cómo registrar y conservar evidencia
+Register ..> Sitemap : inventario contrastado de URL
+Procedure ..> Home : identifica el destino de las etiquetas reales
+note bottom of Procedure
+Dependencias documentales, sin llamadas a APIs.
+No se han configurado propiedades ni enviado sitemaps.
+end note
+@enduml

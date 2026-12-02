@@ -1,0 +1,30 @@
+@startuml
+skinparam shadowing false
+title T-003 — Verificaciones realizadas y límite pendiente
+left to right direction
+component "Regresión local" {
+  artifact "browser-seo.js\n----\ncallback async(page)\nsin operaciones exportadas\n96 escenarios" as Browser [[../../../../tests/browser-seo.js]]
+  artifact "site.css\n----\nreglas adaptables" as CSS [[../../../../docs/assets/site.css]]
+  artifact "language-switcher.js\n----\nlistener interno de clic\nsin operaciones exportadas" as Switch [[../../../../docs/assets/language-switcher.js]]
+}
+component "Evidencias internas" {
+  artifact "browser-results.json\n----\n96 escenarios, motor y huella del script" as Results [[./browser-results.json]]
+  artifact "public-validation.json\n----\n17 respuestas, robots, recursos oficiales\n12 diferencias con el incremento" as Public [[./public-validation.json]]
+}
+component "Comprobadores Python conservados" {
+  artifact "seo.py\n----\ncheck_site(), load_pages(), write_sitemap(), main()\nPageParser.handle_starttag(), handle_endtag(), handle_data()" as SEO [[../../../../tests/seo.py]]
+  artifact "test_seo.py\n----\nSeoChecks y pruebas de detección\nNo ejecutadas en esta sesión" as Tests [[../../../../tests/test_seo.py]]
+}
+Browser ..> CSS : comprueba distribución en HTML servido
+Browser ..> Switch : comprueba selector con y sin JavaScript
+Browser ..> Results : evidencia del resultado devuelto
+Tests ..> SEO : dependencia existente; no se ha ejecutado
+note bottom of Public
+GET HTTPS anónimo mediante Node.js en la terminal.
+Sin publicación ni acceso a cuentas.
+end note
+note bottom of SEO
+Python no arranca por acceso denegado.
+T-003 permanece sin marcar por la suite no ejecutada.
+end note
+@enduml

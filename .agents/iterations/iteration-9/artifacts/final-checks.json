@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-02T21:52:47.320Z",
+  "markdown_plantuml_svg_links_checked": 1002,
+  "link_errors": [],
+  "svg_xml_valid": 7,
+  "final_browser_scenarios": 96,
+  "browser_errors": [],
+  "source_hashes_current": true,
+  "public_http_files": 17,
+  "public_html_differences": 12,
+  "external_services_configured": false,
+  "python_suite_executed": false
+}

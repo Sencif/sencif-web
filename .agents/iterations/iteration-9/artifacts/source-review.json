@@ -1,0 +1,107 @@
+{
+  "checked_at_utc": "2026-12-02T21:51:41.848Z",
+  "method": "Node.js editorial-field review against git HEAD; not execution of Python suite",
+  "page_count": 12,
+  "unique_titles_and_descriptions": true,
+  "no_foreign_aliases_in_html": true,
+  "editorial_encoding_checked": true,
+  "pages": [
+    {
+      "file": "docs/examples.html",
+      "title": "Sencif examples — Intentions, AI agent work and code evidence",
+      "description": "See Sencif's intention-driven framework for software development with AI agents and document-based traceability in practice: a real web project trace and an illustrative example.",
+      "h1": "Practical Sencif examples",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "c96632e013451fd5bc23e684ef40ebfe2d8bad886ae5b0bb917ca639a5018832"
+    },
+    {
+      "file": "docs/how-it-works.html",
+      "title": "Sencif workflow — Intentions, AI agents and validation",
+      "description": "Follow Sencif's intention-driven software development workflow: human decisions, AI agent tasks, validation and document-based traceability across iterations.",
+      "h1": "How work moves through Sencif",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "14c92a8e8353fc65b465af5d891c9ad813c12b084f9e20580f6ddff6742ee658"
+    },
+    {
+      "file": "docs/index.html",
+      "title": "Sencif — Intention-driven framework for development with AI agents",
+      "description": "Sencif is a lightweight framework for intention-driven software development with AI agents, human direction and traceability through versioned project documents.",
+      "h1": "From intention to implementation.",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "2ab10f168f1ce9f43a8843a530c9bf8d0d2560f846812ea53e6a79daffc8a826"
+    },
+    {
+      "file": "docs/installation.html",
+      "title": "Install Sencif — Start intention-driven development with AI agents",
+      "description": "Add the Sencif framework to a new or existing software project: preserve Git history, prepare your first intention and use AI agents with document-based traceability.",
+      "h1": "Install Sencif and get started",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "4b72a2f0e6c17ca7006aed12c1f6159b52423831231a2bf6ee91ffc49aa1c9b3"
+    },
+    {
+      "file": "docs/skills.html",
+      "title": "Sencif skills — Support for development with AI agents",
+      "description": "Explore five optional skills in the Sencif framework for intention-driven software development with AI agents: projects, tools, documentation and traceability.",
+      "h1": "Sencif skills for focused work",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "c5a67585042a925631b6f17d171fc85cd7a6f651f64ce10a9edc632f5f58bad0"
+    },
+    {
+      "file": "docs/structure.html",
+      "title": "Sencif documents — Traceability from requirements to code",
+      "description": "Explore document-based traceability in Sencif, the intention-driven framework for software development with AI agents: requirements, plans, tasks, validation and code.",
+      "h1": "How Sencif documents fit together",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "d791b6a2dcd4a5a156a2a8d3d56be36a27f92cbe2d3cc2e3a7eb72f55061f00f"
+    },
+    {
+      "file": "docs/es/como-funciona.html",
+      "title": "Flujo de Sencif — Intenciones, agentes de IA y validación",
+      "description": "Recorre el desarrollo de software dirigido por intenciones con Sencif: decisiones humanas, tareas de agentes de IA, validación y trazabilidad documental entre iteraciones.",
+      "h1": "Cómo avanza el trabajo con Sencif",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "62cac5804e5fba53ec0d699152db39890d8cae825769ce8dd94ea7246b919941"
+    },
+    {
+      "file": "docs/es/ejemplos.html",
+      "title": "Ejemplos de Sencif — Intenciones, agentes de IA y evidencias",
+      "description": "Observa el framework Sencif de desarrollo de software dirigido por intenciones con agentes de IA y trazabilidad documental: una traza real y un ejemplo ilustrativo.",
+      "h1": "Ejemplos prácticos de Sencif",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "653b64ef0b88e19f4aa48401a0d666742489f6419c9d1f5d5700c952dc30a977"
+    },
+    {
+      "file": "docs/es/estructura.html",
+      "title": "Documentos de Sencif — Trazabilidad de requisitos a código",
+      "description": "Explora la trazabilidad documental de Sencif, el framework de desarrollo de software dirigido por intenciones con agentes de IA: requisitos, planes, tareas, validación y código.",
+      "h1": "Cómo se relacionan los documentos de Sencif",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "db5ac3aa02ce999b5a47b6544e65eb512c577594522b63cd899e5f81bbefa12a"
+    },
+    {
+      "file": "docs/es/index.html",
+      "title": "Sencif — Framework de desarrollo con agentes de IA e intenciones",
+      "description": "Sencif es un framework ligero de desarrollo de software dirigido por intenciones con agentes de IA, dirección humana y trazabilidad mediante documentos versionados.",
+      "h1": "De la intención a la implementación.",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "a2a811dfbc509a271c29c0656a4f9534ba631af0b8d98d44a5e1969a084e3b22"
+    },
+    {
+      "file": "docs/es/instalacion.html",
+      "title": "Instalar Sencif — Desarrollo por intenciones con agentes de IA",
+      "description": "Incorpora el framework Sencif a un proyecto de software nuevo o existente: conserva el historial Git, prepara la primera intención y usa agentes de IA con trazabilidad documental.",
+      "h1": "Instalar Sencif y dar los primeros pasos",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "860b5b8a31c172217d40caec51ae7283d0e1a7004e522e85927da613535d7135"
+    },
+    {
+      "file": "docs/es/skills.html",
+      "title": "Skills de Sencif — Apoyo al desarrollo con agentes de IA",
+      "description": "Explora cinco skills opcionales del framework Sencif de desarrollo de software dirigido por intenciones con agentes de IA: proyectos, herramientas y trazabilidad documental.",
+      "h1": "Skills de Sencif para un trabajo concreto",
+      "unchanged_outside_editorial_fields": true,
+      "sha256": "bce0a8def3209c21b8e49d685b9564ef95f7ef50bb9346eb9bf75e4f113d805a"
+    }
+  ],
+  "python_suite_executed": false
+}

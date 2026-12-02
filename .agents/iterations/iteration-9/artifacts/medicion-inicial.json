@@ -1,0 +1,402 @@
+{
+  "fecha_registro": "2026-12-02",
+  "zona_horaria_registro": "Atlantic/Canary",
+  "estado": "preparacion_sin_medicion_externa",
+  "origen_estado": "Confirmación expresa del responsable: ambos servicios todavía no están configurados.",
+  "base_url": "https://sencif.github.io/sencif-web/",
+  "significado_null": "desconocido o no disponible; nunca equivale a cero",
+  "significado_listas_vacias": "no se han incorporado observaciones; no demuestra que los informes están vacíos",
+  "servicios": [
+    {
+      "buscador": "Google",
+      "fuente": "Google Search Console",
+      "propiedad_solicitada": "https://sencif.github.io/sencif-web/",
+      "propiedad_confirmada": null,
+      "permiso_confirmado": null,
+      "estado_acceso": "no_configurado_confirmado_por_responsable",
+      "fecha_consulta_servicio": null,
+      "ultima_fecha_disponible": null,
+      "preparacion": {
+        "estado": "procedimiento_preparado_sin_token",
+        "metodo_previsto": "etiqueta_HTML_si_el_servicio_acepta_el_prefijo",
+        "token_incorporado": false,
+        "evidencia": null
+      },
+      "publicacion_verificacion": {
+        "estado": "no_preparada_sin_token",
+        "fecha": null,
+        "evidencia": null
+      },
+      "confirmacion_servicio": {
+        "estado": "no_ejecutada",
+        "fecha": null,
+        "evidencia": null
+      },
+      "sitemap": {
+        "url": "https://sencif.github.io/sencif-web/sitemap.xml",
+        "estado_envio": "no_ejecutado",
+        "estado_servicio": null,
+        "fecha_envio": null,
+        "fecha_lectura": null,
+        "errores": null,
+        "evidencia": null
+      },
+      "periodo": {
+        "inicio": null,
+        "fin": null,
+        "zona_horaria_fuente": null,
+        "provisional": null
+      },
+      "filtros": {
+        "tipo_o_fuente_trafico": null,
+        "pais": null,
+        "dispositivo": null,
+        "pagina": null,
+        "consulta": null,
+        "dimension": null,
+        "agregacion": null
+      },
+      "metricas": {
+        "impresiones": null,
+        "clics": null,
+        "ctr_porcentaje": null,
+        "posicion_media": null
+      },
+      "consultas": [],
+      "paginas": [],
+      "indexacion": [
+        {
+          "url": "https://sencif.github.io/sencif-web/",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/how-it-works.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/structure.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/skills.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/installation.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/examples.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/como-funciona.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/estructura.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/skills.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/instalacion.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/ejemplos.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        }
+      ],
+      "comparacion": {
+        "estado": "pendiente_sin_periodos",
+        "periodo_anterior": null,
+        "periodo_actual": null,
+        "evidencia": null
+      },
+      "evidencias": [],
+      "limitaciones": [
+        "El servicio no está configurado; no hay informes consultados ni exportaciones disponibles.",
+        "Las métricas null y listas vacías no indican resultados cero ni ausencia de búsquedas."
+      ]
+    },
+    {
+      "buscador": "Bing",
+      "fuente": "Bing Webmaster Tools",
+      "propiedad_solicitada": "https://sencif.github.io/sencif-web/",
+      "propiedad_confirmada": null,
+      "permiso_confirmado": null,
+      "estado_acceso": "no_configurado_confirmado_por_responsable",
+      "fecha_consulta_servicio": null,
+      "ultima_fecha_disponible": null,
+      "preparacion": {
+        "estado": "procedimiento_preparado_sin_token",
+        "metodo_previsto": "etiqueta_HTML_si_el_servicio_acepta_el_prefijo",
+        "token_incorporado": false,
+        "evidencia": null
+      },
+      "publicacion_verificacion": {
+        "estado": "no_preparada_sin_token",
+        "fecha": null,
+        "evidencia": null
+      },
+      "confirmacion_servicio": {
+        "estado": "no_ejecutada",
+        "fecha": null,
+        "evidencia": null
+      },
+      "sitemap": {
+        "url": "https://sencif.github.io/sencif-web/sitemap.xml",
+        "estado_envio": "no_ejecutado",
+        "estado_servicio": null,
+        "fecha_envio": null,
+        "fecha_lectura": null,
+        "errores": null,
+        "evidencia": null
+      },
+      "periodo": {
+        "inicio": null,
+        "fin": null,
+        "zona_horaria_fuente": null,
+        "provisional": null
+      },
+      "filtros": {
+        "tipo_o_fuente_trafico": null,
+        "pais": null,
+        "dispositivo": null,
+        "pagina": null,
+        "consulta": null,
+        "dimension": null,
+        "agregacion": null
+      },
+      "metricas": {
+        "impresiones": null,
+        "clics": null,
+        "ctr_porcentaje": null,
+        "posicion_media": null
+      },
+      "consultas": [],
+      "paginas": [],
+      "indexacion": [
+        {
+          "url": "https://sencif.github.io/sencif-web/",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/how-it-works.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/structure.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/skills.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/installation.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/examples.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/como-funciona.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/estructura.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/skills.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/instalacion.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/ejemplos.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        }
+      ],
+      "comparacion": {
+        "estado": "pendiente_sin_periodos",
+        "periodo_anterior": null,
+        "periodo_actual": null,
+        "evidencia": null
+      },
+      "evidencias": [],
+      "limitaciones": [
+        "El servicio no está configurado; no hay informes consultados ni exportaciones disponibles.",
+        "Las métricas null y listas vacías no indican resultados cero ni ausencia de búsquedas."
+      ]
+    }
+  ],
+  "cambios_sitio": [
+    {
+      "fecha_preparacion": "2026-12-02",
+      "descripcion": "Títulos, descripciones e introducciones bilingües precisados.",
+      "fecha_publicacion_confirmada": null,
+      "commit_publicado": null
+    }
+  ],
+  "observaciones_manuales": []
+}

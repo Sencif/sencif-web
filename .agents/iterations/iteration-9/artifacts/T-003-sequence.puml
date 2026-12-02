@@ -1,0 +1,30 @@
+@startuml
+skinparam shadowing false
+title T-003 — Validación parcial del incremento
+actor Agente
+participant "Python local" as Python
+participant "Playwright CLI" as CLI
+participant "browser-seo.js" as Browser [[../../../../tests/browser-seo.js]]
+participant "Servidor temporal Node.js\nloopback :8768" as Preview
+participant "Web publicada y recursos oficiales" as Public
+participant "Evidencias JSON" as Evidence [[./public-validation.json]]
+Agente -> Python : intentar ejecutar comprobadores existentes
+Python --> Agente : acceso denegado; py -3 no encuentra instalación
+Agente -> CLI : abrir muestra, introducir texto y pulsar Check
+CLI --> Agente : Result: environment-ok
+Agente -> CLI : run-code --filename tests/browser-seo.js
+CLI -> Browser : ejecutar callback async(page)
+loop dos bases, dos estados de JavaScript y dos anchuras
+  Browser -> Preview : GET páginas, recursos y sitemap; navegación
+  Preview --> Browser : contenido local y respuestas HTTP
+end
+Browser --> CLI : 96 escenarios, cero errores
+CLI --> Agente : resultado del motor Edge
+Agente -> Public : GET HTTPS anónimo: 17 archivos, robots y recursos oficiales
+Public --> Agente : 200 en archivos y recursos; robots 404
+Agente -> Evidence : guardar cabeceras, huellas y 12 diferencias HTML
+note over Agente, Evidence
+No se ejecuta la suite Python ni se actualiza el alojamiento.
+La tarea permanece pendiente de las comprobaciones Python.
+end note
+@enduml

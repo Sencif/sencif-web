@@ -1,0 +1,218 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Sencif home" [ref=e5]:
+        - /url: "#top"
+        - img "Sencif" [ref=e6]
+      - navigation "Primary navigation" [ref=e7]:
+        - link "What is Sencif" [ref=e8]:
+          - /url: "#about"
+        - link "How it works" [ref=e9]:
+          - /url: how-it-works.html
+        - link "Structure" [ref=e10]:
+          - /url: structure.html
+        - link "Skills" [ref=e11]:
+          - /url: skills.html
+        - link "Installation" [ref=e12]:
+          - /url: installation.html
+        - link "Examples" [ref=e13]:
+          - /url: examples.html
+        - link "GitHub Public" [ref=e14]:
+          - /url: https://github.com/Sencif/Sencif
+          - text: GitHub
+          - generic [ref=e15]: Public
+      - navigation "Language" [ref=e16]:
+        - generic [ref=e17]: EN
+        - link "ES" [ref=e18]:
+          - /url: es/
+  - main [ref=e19]:
+    - region "From intention to implementation." [ref=e20]:
+      - generic [ref=e21]:
+        - paragraph [ref=e22]: Simplicity by design
+        - heading "From intention to implementation." [level=1] [ref=e23]
+        - paragraph [ref=e24]: Sencif is a lightweight framework for intention-driven software development with AI agents. Human-directed. Iterative. Traceable through project documents.
+        - paragraph [ref=e25]: Switch agents. Start new sessions. Keep your project knowledge.
+        - generic [ref=e26]:
+          - link "Discover Sencif" [ref=e27]:
+            - /url: "#about"
+          - link "GitHub repository" [ref=e28]:
+            - /url: https://github.com/Sencif/Sencif
+        - paragraph [ref=e29]:
+          - strong [ref=e30]: Public repository.
+          - text: The official source is available on GitHub.
+        - region "A short view of the Sencif cycle" [ref=e31]:
+          - heading "A short view of the Sencif cycle" [level=2] [ref=e32]
+          - complementary [ref=e33]:
+            - generic [ref=e36]:
+              - paragraph [ref=e37]: Project-wide guidance
+              - heading "project-definition.md" [level=3] [ref=e38]
+              - paragraph [ref=e39]: Consulted throughout every intention and iteration.
+          - list "Workflow stages" [ref=e40]:
+            - listitem [ref=e41]:
+              - generic [aria-hidden] [ref=e42]: "01"
+              - strong [ref=e43]: Intention
+              - generic [aria-hidden] [ref=e44]: →
+            - listitem [ref=e45]:
+              - generic [aria-hidden] [ref=e46]: "02"
+              - strong [ref=e47]: Plan
+              - generic [aria-hidden] [ref=e48]: →
+            - listitem [ref=e49]:
+              - generic [aria-hidden] [ref=e50]: "03"
+              - strong [ref=e51]: Implement
+              - generic [aria-hidden] [ref=e52]: →
+            - listitem [ref=e53]:
+              - generic [aria-hidden] [ref=e54]: "04"
+              - strong [ref=e55]: Validate
+          - generic [ref=e56]:
+            - generic [aria-hidden] [ref=e57]: ↶
+            - paragraph [ref=e58]:
+              - strong [ref=e59]: Validation informs the next intention.
+              - generic [ref=e60]: Each increment gives the next cycle a clearer starting point.
+        - region "Five Sencif principles" [ref=e61]:
+          - heading "Five Sencif principles" [level=2] [ref=e62]
+          - article [ref=e63]:
+            - generic [aria-hidden] [ref=e64]: "01"
+            - generic [ref=e65]:
+              - heading "Document-driven" [level=3] [ref=e66]
+              - paragraph [ref=e67]: Project guidance shapes every intention.
+          - article [ref=e68]:
+            - generic [aria-hidden] [ref=e69]: "02"
+            - generic [ref=e70]:
+              - heading "Iterative" [level=3] [ref=e71]
+              - paragraph [ref=e72]: Build one useful increment at a time.
+          - article [ref=e73]:
+            - generic [aria-hidden] [ref=e74]: "03"
+            - generic [ref=e75]:
+              - heading "Traceable" [level=3] [ref=e76]
+              - paragraph [ref=e77]: Connect requirements, validation and code.
+          - article [ref=e78]:
+            - generic [aria-hidden] [ref=e79]: "04"
+            - generic [ref=e80]:
+              - heading [level=3] [ref=e81]:
+                - link "Agent-independent" [ref=e82]:
+                  - /url: how-it-works.html#agent-independence
+              - paragraph [ref=e83]: Continue with different compatible AI agents, models or providers.
+          - article [ref=e84]:
+            - generic [aria-hidden] [ref=e85]: "05"
+            - generic [ref=e86]:
+              - heading [level=3] [ref=e87]:
+                - link "Context-independent" [ref=e88]:
+                  - /url: structure.html#context-independence
+              - paragraph [ref=e89]: Recover project knowledge from versioned artifacts, not past conversations.
+    - region "What is Sencif?" [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - paragraph [ref=e93]: A framework for thoughtful software work
+          - heading "What is Sencif?" [level=2] [ref=e94]
+          - paragraph [ref=e95]: Sencif is a lightweight, intention-driven framework for software development with AI agents. It helps people turn a clear goal into small, reviewable increments, keeping requirements, implementation and validation connected through versioned project documents.
+        - complementary [ref=e96]:
+          - paragraph [ref=e97]: Made for teams
+          - heading "People lead. Agents assist." [level=3] [ref=e98]
+          - paragraph [ref=e99]: For developers and engineering teams who want AI-assisted work to stay understandable, directed and traceable.
+    - region "Agents change. Sessions end. Knowledge remains." [ref=e100]:
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - paragraph [ref=e103]: Your project, your choice
+          - heading "Agents change. Sessions end. Knowledge remains." [level=2] [ref=e104]
+          - paragraph [ref=e105]: Different compatible AI agents and independent sessions can continue the same project by consulting its versioned artifacts.
+        - figure "Illustrative scenario, not a record of tested compatibility or an actual agent handoff. Each agent must have the capabilities needed for the selected work and recover relevant documented evidence." [ref=e106]:
+          - generic "Illustrative sessions with different agents" [ref=e107]:
+            - article [ref=e108]:
+              - paragraph [ref=e109]: Session A · Iteration 1
+              - heading "Agent A" [level=3] [ref=e110]
+            - article [ref=e111]:
+              - paragraph [ref=e112]: Session B · Iteration 2
+              - heading "Agent B" [level=3] [ref=e113]
+            - article [ref=e114]:
+              - paragraph [ref=e115]: Session C · Iteration 3
+              - heading "Agent C" [level=3] [ref=e116]
+          - generic [aria-hidden] [ref=e117]:
+            - generic [ref=e118]: ↕
+            - generic [ref=e119]: ↕
+            - generic [ref=e120]: ↕
+          - generic [ref=e121]:
+            - paragraph [ref=e122]: One versioned repository
+            - heading "Persistent project knowledge" [level=3] [ref=e123]
+            - list [ref=e124]:
+              - listitem [ref=e125]: Project definition
+              - listitem [ref=e126]: Intentions
+              - listitem [ref=e127]: Plans
+              - listitem [ref=e128]: Tasks
+              - listitem [ref=e129]: Validations
+              - listitem [ref=e130]: Code map
+              - listitem [ref=e131]: Source code
+              - listitem [ref=e132]: Relevant tests
+        - generic [ref=e134]:
+          - article [ref=e135]:
+            - heading [level=3] [ref=e136]:
+              - link "Agent independence" [ref=e137]:
+                - /url: how-it-works.html#agent-independence
+            - paragraph [ref=e138]: Learn what an agent needs to continue project work and what this principle does not guarantee.
+          - article [ref=e139]:
+            - heading [level=3] [ref=e140]:
+              - link "Conversation context independence" [ref=e141]:
+                - /url: structure.html#context-independence
+            - paragraph [ref=e142]: See how a new session can consult relevant versioned documents, code and available evidence.
+    - region "Simple by design. Human by choice." [ref=e143]:
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - paragraph [ref=e146]: The way we work
+          - heading "Simple by design. Human by choice." [level=2] [ref=e147]
+        - generic [ref=e148]:
+          - article [ref=e149]:
+            - generic [aria-hidden] [ref=e150]: S
+            - generic [ref=e151]:
+              - heading "Simplicity" [level=3] [ref=e152]
+              - paragraph [ref=e153]: Keep the process clear, lightweight and focused on the intended result.
+          - article [ref=e154]:
+            - generic [aria-hidden] [ref=e155]: H
+            - generic [ref=e156]:
+              - heading "Human-directed" [level=3] [ref=e157]
+              - paragraph [ref=e158]: People define the goal, set the boundaries and guide the work.
+          - article [ref=e159]:
+            - generic [aria-hidden] [ref=e160]: V
+            - generic [ref=e161]:
+              - heading "Validated" [level=3] [ref=e162]
+              - paragraph [ref=e163]: Check each increment in its real execution scenarios and record the evidence.
+    - region "A first step into Sencif" [ref=e164]:
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - paragraph [ref=e167]: More to explore
+          - heading "A first step into Sencif" [level=2] [ref=e168]
+          - paragraph [ref=e169]: Explore the working cycle and follow a practical trace. More detailed guides will appear as the site grows.
+        - generic [ref=e170]:
+          - article [ref=e171]:
+            - heading [level=3] [ref=e172]:
+              - link "How it works" [ref=e173]:
+                - /url: how-it-works.html
+            - generic [ref=e174]: Read the guide
+          - article [ref=e175]:
+            - heading [level=3] [ref=e176]:
+              - link "Document structure" [ref=e177]:
+                - /url: structure.html
+            - generic [ref=e178]: Read the guide
+          - article [ref=e179]:
+            - heading [level=3] [ref=e180]:
+              - link "Supporting skills" [ref=e181]:
+                - /url: skills.html
+            - generic [ref=e182]: Read the guide
+          - article [ref=e183]:
+            - heading [level=3] [ref=e184]:
+              - link "Practical examples" [ref=e185]:
+                - /url: examples.html
+            - generic [ref=e186]: Read the guide
+          - article [ref=e187]:
+            - heading [level=3] [ref=e188]:
+              - link "Installation and first steps" [ref=e189]:
+                - /url: installation.html
+            - generic [ref=e190]: Read the guide
+  - contentinfo [ref=e191]:
+    - generic [ref=e192]:
+      - link "Sencif" [ref=e193]:
+        - /url: "#top"
+      - paragraph [ref=e194]: Simplicity · Iteration · Traceability
+      - link "Official repository" [ref=e195]:
+        - /url: https://github.com/Sencif/Sencif
+      - generic [ref=e196]: The official Sencif repository is publicly accessible.

@@ -1,0 +1,32 @@
+@startuml
+skinparam shadowing false
+title T-001 — Presentación HTML y navegación bilingüe
+actor Visitante
+participant "Portada inglesa" as EN [[../../../../docs/index.html]]
+participant "Portada española" as ES [[../../../../docs/es/index.html]]
+participant "CSS compartido" as CSS [[../../../../docs/assets/site.css]]
+participant "Selector de idioma" as JS [[../../../../docs/assets/language-switcher.js]]
+participant "Guía inglesa de flujo" as Guide [[../../../../docs/how-it-works.html]]
+Visitante -> EN : GET / — abrir portada
+EN --> Visitante : título, descripción, H1 y presentación de Sencif
+Visitante -> CSS : GET assets/site.css
+CSS --> Visitante : composición adaptable
+alt JavaScript activado
+  Visitante -> JS : GET assets/language-switcher.js
+  JS --> Visitante : listener interno de clic (sin operación exportada)
+  Visitante -> JS : clic en selector ES
+  JS --> Visitante : href con fragmento existente
+else JavaScript desactivado
+  note over Visitante, ES : El enlace HTML a ES funciona sin ejecutar scripts.
+end
+Visitante -> ES : GET /es/ — seguir enlace de idioma
+ES --> Visitante : contenido equivalente y metadatos españoles
+Visitante -> EN : volver mediante enlace EN
+EN --> Visitante : portada inglesa
+Visitante -> Guide : GET how-it-works.html — enlace de navegación
+Guide --> Visitante : flujo de intenciones, agentes y trazabilidad
+note over EN, Guide
+Las seis parejas se recorrieron en la regresión.
+Las flechas HTTP y de navegación no son métodos del HTML.
+end note
+@enduml

@@ -1,0 +1,6 @@
+- main [ref=e2]:
+  - heading "Browser check" [level=1] [ref=e3]
+  - text: Test text
+  - textbox "Test text" [ref=e4]: environment-ok
+  - button "Check" [active] [ref=e5]
+  - status [ref=e6]: "Result: environment-ok"

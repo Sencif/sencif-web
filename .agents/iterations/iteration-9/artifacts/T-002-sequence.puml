@@ -1,0 +1,22 @@
+@startuml
+skinparam shadowing false
+title T-002 — Preparación documental efectivamente realizada
+actor Responsable
+actor Agente
+participant "Fuentes oficiales de Google y Bing" as Sources
+participant "sitemap.xml" as Sitemap [[../../../../docs/sitemap.xml]]
+participant "Procedimiento interno" as Procedure [[../seguimiento-en-buscadores.md]]
+participant "Registro inicial JSON" as Register [[./medicion-inicial.json]]
+Responsable -> Agente : confirma que ambos servicios no están configurados
+Responsable -> Agente : pide preparar configuración y pasos personales
+Agente -> Sources : consultar métodos, informes y límites del alojamiento
+Sources --> Agente : documentación pública de ambos servicios
+Agente -> Sitemap : leer las canónicas existentes
+Sitemap --> Agente : doce URL en inglés y español
+Agente -> Procedure : redactar pasos de verificación, sitemap y medición
+Agente -> Register : registrar doce URL por buscador, fases y métricas null
+note over Procedure, Register
+Preparación realizada; no se ejecutan operaciones de cuenta.
+No hay tokens auténticos, publicación ni confirmaciones externas.
+end note
+@enduml
