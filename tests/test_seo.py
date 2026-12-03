@@ -5,7 +5,7 @@ import shutil
 import tempfile
 import unittest
 
-from seo import BASE_URL, DOCS, check_site, write_sitemap
+from seo import BASE_URL, DOCS, check_site, load_pages, write_sitemap
 
 
 class SeoChecks(unittest.TestCase):
@@ -26,6 +26,39 @@ class SeoChecks(unittest.TestCase):
 
     def test_current_site(self):
         self.assertEqual(check_site(self.root), [])
+
+    def test_google_verification_preserved_outside_sitemap(self):
+        name = "google0123abcdef.html"
+        path = self.root / name
+        content = ("google-site-verification: " + name + "\r\n\r\n").encode("ascii")
+        path.write_bytes(content)
+        self.assertNotIn(name, load_pages(self.root))
+        self.assertEqual(check_site(self.root), [])
+        self.assertEqual(write_sitemap(self.root), [])
+        self.assertNotIn(name, (self.root / "sitemap.xml").read_text(encoding="utf-8"))
+        self.assertEqual(path.read_bytes(), content)
+
+    def test_invalid_google_verification_blocks_sitemap_generation(self):
+        name = "google0123abcdef.html"
+        path = self.root / name
+        original = (self.root / "sitemap.xml").read_bytes()
+        for content in ("google-site-verification: googleffff.html",
+                        "<html><title>Hidden page</title></html>",
+                        "google-site-verification: " + name + " ",
+                        "\ufeffgoogle-site-verification: " + name):
+            with self.subTest(content=content):
+                path.write_text(content, encoding="utf-8")
+                self.assert_problem("verificacion Google con contenido incorrecto")
+                self.assertTrue(write_sitemap(self.root))
+                self.assertEqual((self.root / "sitemap.xml").read_bytes(), original)
+
+    def test_google_like_pages_still_require_content_metadata(self):
+        for name in ("googlenotes.html", "es/google0123abcdef.html"):
+            with self.subTest(name=name):
+                path = self.root / name
+                path.write_text("google-site-verification: " + path.name, encoding="utf-8")
+                self.assertIn(name, load_pages(self.root))
+                self.assert_problem("titulo no vacio")
 
     def test_broken_fragment_and_resource(self):
         self.change("index.html", 'href="#about"', 'href="#missing"')

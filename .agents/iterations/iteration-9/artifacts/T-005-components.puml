@@ -1,0 +1,30 @@
+@startuml
+skinparam shadowing false
+title T-005 — Archivo de verificación y comprobación SEO
+left to right direction
+component "Comprobación de contenido" {
+  artifact "seo.py\n----\nBASE_URL, DOCS, NS\nload_pages(root)\ncheck_site(root, base_url, check_sitemap)\nwrite_sitemap(root, base_url)\nmain()\nPageParser: tags, titles, headings, text\nhandle_starttag(), handle_endtag(), handle_data()" as SEO [[../../../../tests/seo.py]]
+}
+component "Regresión" {
+  artifact "test_seo.py / SeoChecks\n----\nroot, temp\nsetUp(), assert_problem()\ntest_google_verification_preserved_outside_sitemap()\ntest_invalid_google_verification_blocks_sitemap_generation()\ntest_google_like_pages_still_require_content_metadata()\n+ once pruebas existentes" as Tests [[../../../../tests/test_seo.py]]
+  artifact "public_seo.py\n----\nfetch(url, user_agent)\nmain()" as Public [[../../../../tests/public_seo.py]]
+  artifact "README.md\n----\nprocedimiento de comprobación; sin operaciones" as Guide [[../../../../tests/README.md]]
+}
+component "Archivos publicados" {
+  artifact "googlea8ff73be916657da.html\n----\nseñal existente; contenido intacto\nsin operaciones públicas" as Signal [[../../../../docs/googlea8ff73be916657da.html]]
+  artifact "sitemap.xml\n----\ndoce páginas; excluye la señal\nsin operaciones públicas" as Sitemap [[../../../../docs/sitemap.xml]]
+  artifact "index.html y páginas enlazadas\n----\nHTML editorial validado\nsin operaciones públicas" as HTML [[../../../../docs/index.html]]
+}
+Tests --> SEO : llama check_site(), load_pages(), write_sitemap()
+Public --> SEO : llama check_site() sobre fuente y descarga
+Guide ..> SEO : dependencia documental
+SEO --> Signal : load_pages(): validar nombre y bytes
+SEO --> HTML : load_pages(): analizar metadatos y enlaces
+SEO --> Sitemap : check_site(): contrastar; write_sitemap(): generar
+Public --> Signal : fetch(): GET y contraste con copia local
+Public --> Sitemap : fetch(): GET y contraste con copia local
+note bottom of Signal
+Se conserva el archivo original.
+Su presencia no acredita el resultado de Search Console.
+end note
+@enduml

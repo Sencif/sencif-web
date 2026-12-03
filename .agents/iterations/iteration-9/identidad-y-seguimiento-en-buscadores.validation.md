@@ -1,6 +1,31 @@
 # Validación: Identidad y seguimiento en buscadores
 
-## Resultado
+## Resultado vigente: 2026-12-03
+
+**Incremento técnico conforme; validación externa parcial.** T-001, T-002, T-003 y T-005 completadas; T-004 sigue parcial. El responsable comunica que ambos servicios están configurados y aporta [capturas resumidas](artifacts/2026-12-03-paneles.md). El [registro fechado](artifacts/2026-12-03-seguimiento.json) conserva estos datos sin sobrescribir el registro inicial. Los resultados externos pendientes se conservan como seguimiento, sin mantener una sesión activa esperando su procesamiento ni declarar todos los criterios superados.
+
+| Criterio | Resultado actualizado y límite |
+|---|---|
+| 1–2. Identidad y equivalencia | Se conserva la revisión anterior. No se modifican las páginas ni sus recursos en esta continuación. |
+| 3. Regresión y contraste | SEO local correcto; 14/14 pruebas unitarias. [Contraste HTTPS](artifacts/2026-12-03-public-validation.json): **18/18 archivos HTTP 200 y coincidentes con los locales**, incluido el archivo Google; doce páginas y sitemap válidos. La diferencia pública anterior ya no se observa. No se repiten los escenarios de navegador porque no cambia la interfaz. |
+| 4. Propiedad, sitemap e indexación | Acceso a ambos paneles observado en capturas; rol exacto y método no consultados. Bing: sitemap «Correcto», doce URLs descubiertas, cero errores/advertencias. Google: envío aceptado, informe con fallo de lectura, pero prueba en tiempo real del XML satisfactoria a las 13:33 del 3 dic 2026. Causa inicial desconocida; lectura correcta posterior pendiente. Ambas portadas indexadas en Google; diez páginas Google y todas las de Bing pendientes de estado individual. |
+| 5. Medición inicial | Hay evidencia parcial de indexación y sitemap. Se consultó rendimiento mediante capturas: Google indica procesamiento pendiente con ventana de 3 meses y búsqueda Web; Bing pide 48 horas. No existen métricas disponibles: impresiones, clics, CTR y posición media siguen desconocidos. El cero de páginas descubiertas en el sitemap de Google es un valor mostrado para ese informe con error, no un total del índice. |
+| 6. Comparación | Procedimiento disponible; sin períodos ni filtros observados para comparar. |
+| 7. Fidelidad | Preparación, publicación, acceso a panel, aceptación de envío, lectura e indexación separados. No se atribuye el fallo a una causa no demostrada ni se inventan métricas. |
+
+T-005 corrige la clasificación del archivo de verificación existente sin modificar sus bytes: `load_pages()` valida nombre y contenido exactos en la raíz y lo separa de las páginas editoriales; el sitemap conserva doce canónicas. Un archivo candidato alterado bloquea la validación y la regeneración. Las tres nuevas pruebas cubren conservación del archivo, generación segura ante alteraciones y comprobación ordinaria de nombres parecidos/subdirectorios. `py -3 tests/seo.py` y `py -3 -m unittest discover -s tests -p "test_*.py" -v` se ejecutaron con **Python 3.10.4**, sin instalaciones.
+
+El contraste público completo y las [tres solicitudes específicas al sitemap](artifacts/2026-12-03-sitemap-agents.json) requirieron acceso de red fuera del entorno restringido. Estas últimas devuelven HTTP 200 y doce URLs con cabeceras genérica, Googlebot y Bingbot; no emulan el origen de un rastreador real. La consulta pública del XML mediante la herramienta de navegación falló; el resultado HTTPS se obtuvo con el comprobador Python. La prueba en vivo real se acredita por la captura del responsable, no por las cabeceras simuladas.
+
+El navegador y la alternativa de la skill `computer-use` no pudieron conectarse al escritorio (canal nativo no disponible). No se automatizan cuentas; el responsable aporta las pantallas. Los originales permanecen en la conversación: el repositorio conserva su transcripción y esta limitación de revisión independiente. El [archivo de verificación Google](../../../docs/googlea8ff73be916657da.html) ya existía; su presencia no demuestra por sí sola el método o rol de la cuenta.
+
+PlantUML **1.2024.3**, disponible en la extensión del editor, generó ambos SVG de T-005; XML válido, sin mensajes de error y 24 enlaces relativos a fuentes existentes. No se utiliza la instalación 1.2026.10 del registro histórico, ausente de su antigua ruta en esta sesión. Se revisan los once identificadores y sus anclas y se actualiza el [mapa acumulado](../code-map.md). No se modifica `approved-plan`, la definición ni la intención; no se realiza ninguna publicación.
+
+La revisión final comprobó **1145 enlaces** Markdown, PlantUML y SVG de la documentación revisada, sin destinos o anclas rotos; cuatro raíces SVG válidas de T-003/T-005; doce URLs por buscador en el registro, coherentes con el sitemap; dieciocho respuestas públicas satisfactorias y ausencia de errores en `git diff --check`. Se corrigieron y regeneraron los diagramas de T-003 que aún describían el intento inicial fallido de Python, para reflejar las once pruebas finalmente ejecutadas y ya documentadas en su informe histórico. Las nuevas pruebas y el contraste de esta continuación se representan en T-005.
+
+**Continuación:** revisar si Google registra lectura correcta tras sus reintentos, obtener las inspecciones restantes y volver a consultar rendimiento de ambos servicios con fecha, período y filtros cuando se procese. Google solicita volver mañana; Bing, dentro de 48 horas. Son mensajes de los proveedores, no garantías de disponibilidad. La [ayuda oficial de Google](https://support.google.com/webmasters/answer/7451001?hl=en) explica los reintentos y la inspección en vivo del sitemap. No hay un defecto demostrado que justifique cambiar el XML actual.
+
+## Resultado histórico: 2026-12-02
 
 **Iteración 9 parcialmente validada el 2026-12-02.** T-001, T-002 y T-003 completadas: identidad precisada en doce páginas, [procedimiento personal de Google y Bing](seguimiento-en-buscadores.md) preparado con [registro inicial](artifacts/medicion-inicial.json), y comprobaciones locales y contraste público ejecutados. T-004 depende de la configuración externa y de los datos.
 
@@ -63,7 +88,7 @@ Las versiones se comprobaron directamente. Playwright necesitó permisos para es
 
 La revisión final detectó caracteres dañados al transmitir texto desde PowerShell a Node.js. Se corrigieron los archivos afectados usando Unicode explícito, se regeneró el SVG afectado y se repitieron los 96 escenarios con los textos definitivos, sin errores. La [revisión de fuentes](artifacts/source-review.json) comprueba también la codificación de los campos editoriales; las huellas de ambas evidencias corresponden a los archivos finales. Se verificaron **1002 enlaces** Markdown, PlantUML y SVG con sus anclas, sin errores, y las siete raíces XML SVG. [Resumen final](artifacts/final-checks.json), [muestra de navegador](artifacts/environment-browser.yml).
 
-## No ejecutado y continuación
+## No ejecutado y continuación al 2026-12-02 (histórico)
 
 1. **T-004, Google:** obtener la etiqueta auténtica para el prefijo, incorporarla, autorizar su publicación, confirmar la propiedad, comunicar el sitemap e inspeccionar las doce canónicas. Conservar los informes disponibles siguiendo el procedimiento.
 2. **T-004, Bing:** comprobar alcance y método aceptados, incorporar una señal auténtica si procede, publicarla con autorización, confirmar, comunicar el sitemap e inspeccionar URL. Si exige una raíz o permiso no disponible, conservar la limitación sin atribuir control del origen.
@@ -77,3 +102,4 @@ No se añade marcado `WebSite`: Google [no admite su función de nombre de sitio
 | Agente | Proveedor | Modelo | Actividades | Fecha |
 |---|---|---|---|---|
 | Codex | OpenAI | GPT-6 | Lectura normativa, comprobación de requisitos, intención y mapa; contraste de fuentes; planificación y revisión; diagnóstico funcional de herramientas y sesiones; consulta de fuentes oficiales; edición bilingüe de doce HTML; procedimiento y registro inicial; 96 escenarios Edge; `seo.py` y 11/11 pruebas unitarias; contraste HTTPS Python de 17 archivos con 12 diferencias HTML registradas; revisión de fuentes y recursos oficiales; generación y comprobación de PlantUML/SVG; actualización de tareas, validación y mapa; revisión de enlaces y evidencias | 2026-12-02 |
+| Codex | OpenAI | GPT-6 | Revisión de configuración comunicada y capturas; consulta de fuentes oficiales; diagnóstico de acceso al escritorio y del comprobador; planificación e implementación de T-005; SEO local y 14/14 pruebas; contraste público de 18 archivos y tres solicitudes al sitemap; transcripción de paneles y registro fechado; diagramas y SVG; actualización de procedimiento, tareas, validación y mapa y revisión de enlaces | 2026-12-03 |

@@ -1,6 +1,6 @@
 @startuml
 skinparam shadowing false
-title T-003 — Validación parcial del incremento
+title T-003 — Validación realizada el 2026-12-02
 actor Agente
 participant "Python local" as Python
 participant "Playwright CLI" as CLI
@@ -8,8 +8,8 @@ participant "browser-seo.js" as Browser [[../../../../tests/browser-seo.js]]
 participant "Servidor temporal Node.js\nloopback :8768" as Preview
 participant "Web publicada y recursos oficiales" as Public
 participant "Evidencias JSON" as Evidence [[./public-validation.json]]
-Agente -> Python : intentar ejecutar comprobadores existentes
-Python --> Agente : acceso denegado; py -3 no encuentra instalación
+Agente -> Python : py -3: ejecutar comprobador y suite
+Python --> Agente : SEO correcto; 11/11 pruebas correctas
 Agente -> CLI : abrir muestra, introducir texto y pulsar Check
 CLI --> Agente : Result: environment-ok
 Agente -> CLI : run-code --filename tests/browser-seo.js
@@ -24,7 +24,8 @@ Agente -> Public : GET HTTPS anónimo: 17 archivos, robots y recursos oficiales
 Public --> Agente : 200 en archivos y recursos; robots 404
 Agente -> Evidence : guardar cabeceras, huellas y 12 diferencias HTML
 note over Agente, Evidence
-No se ejecuta la suite Python ni se actualiza el alojamiento.
-La tarea permanece pendiente de las comprobaciones Python.
+La suite Python se ejecuta; no se actualiza el alojamiento.
+T-003 completada, con diferencias públicas documentadas.
+La continuación del 2026-12-03 se representa en T-005.
 end note
 @enduml

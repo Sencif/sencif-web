@@ -72,11 +72,21 @@ Verificar las herramientas mediante `environment`, reutilizar los comprobadores 
 
 Con los accesos efectivos, recorrer ambos servicios y conservar confirmaciones de propiedad/permisos, estado del sitemap, inspección de URLs y exportaciones de rendimiento. Completar el registro inicial con datos fieles a las fuentes; comparar períodos solo si existe historial. Si faltan acceso, token, publicación autorizada o datos, dejar esta tarea sin marcar y detallar la dependencia por buscador. No publicar por esta tarea ni atribuir estados externos sin evidencia. Generar diagramas y SVG cuando la tarea se complete.
 
+### Continuación del 2026-12-03
+
+El responsable comunica que Google y Bing ya están configurados y aporta capturas: acceso a ambos paneles, portadas inglesa y española indexadas en Google, sitemap correcto en Bing con doce URLs y envío aceptado en Google con fallo de lectura. La prueba en vivo del XML desde Google resulta satisfactoria. Rendimiento consultado: Google está procesando los datos y Bing pide 48 horas. Se conserva el registro del 2026-12-02 y se añade un registro fechado; T-004 permanece parcial por resultados externos pendientes.
+
+### T-005 — Compatibilidad del comprobador con el archivo de verificación
+
+**Casos de uso:** [UC-002](#uc-002), [UC-004](#uc-004).
+
+El archivo existente `docs/googlea8ff73be916657da.html` hace fallar el comprobador porque se interpreta como una página editorial. Adaptar `load_pages()` para separar exclusivamente archivos Google de la raíz cuyo nombre y contenido coincidan con el formato de verificación. Rechazar contenido incorrecto y conservar las comprobaciones ordinarias para cualquier otra página. No modificar la señal ni incluirla en el sitemap. Añadir regresiones de clasificación y generación segura; ejecutar la suite y el contraste público, documentar sus límites y generar diagramas/SVG. Actualizar procedimiento, tareas, validación y mapa sin atribuir estados externos no consultados.
+
 ## Correspondencia con los criterios de éxito
 
 1. Identidad coherente y equivalencia: T-001 y T-003, revisión de doce páginas y navegador.
 2. Identidad fiel y marcado aplicable: T-001, revisión de fuentes; sin marcado estructurado nuevo.
-3. Regresión y contraste público: T-003, resultados locales y públicos separados.
+3. Regresión y contraste público: T-003 y T-005, resultados locales y públicos separados; archivo de verificación compatible con los comprobadores.
 4. Procedimiento aplicable: T-002; confirmación efectiva en los servicios: T-004.
 5. Medición inicial con evidencias: T-004; T-002 prepara el registro sin inventar mediciones.
 6. Repetición y comparación: T-002; comparación real sujeta a historial en T-004.
@@ -87,3 +97,4 @@ Con los accesos efectivos, recorrer ambos servicios y conservar confirmaciones d
 | Agente | Proveedor | Modelo | Actividades | Fecha |
 |---|---|---|---|---|
 | Codex | OpenAI | GPT-6 | Lectura normativa, comprobación de requisitos, intención y mapa; contraste de fuentes reutilizables; planificación; diagnóstico inicial de herramientas y disponibilidad de sesiones; consulta de documentación oficial de buscadores | 2026-12-02 |
+| Codex | OpenAI | GPT-6 | Revisión de la continuación comunicada y las capturas del responsable; diagnóstico del archivo de verificación y planificación de T-005; revisión final de cobertura y dependencias externas | 2026-12-03 |

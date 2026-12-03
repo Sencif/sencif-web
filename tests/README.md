@@ -9,6 +9,8 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 
 El comprobador descubre todos los HTML bajo `docs/`, exige metadatos propios, un H1 descriptivo, jerarquía de encabezados, identificadores únicos, destinos y fragmentos válidos, recursos existentes y acceso por enlaces HTML desde la portada. Verifica `lang`, canónicas propias, alternas recíprocas `en`/`es`/`x-default`, ausencia de restricciones HTML de indexación y coincidencia exacta del sitemap con las páginas públicas. Detecta también los patrones de caracteres deteriorados encontrados en esta revisión.
 
+Los archivos de verificación de Google en la raíz (`google` + identificador hexadecimal en minúsculas + `.html`) se validan por su contenido exacto `google-site-verification: <nombre del archivo>`, permitiendo únicamente saltos de línea finales. Se conservan sin cambios y se excluyen del inventario de páginas y del sitemap. Un contenido incorrecto impide validar o regenerar el sitemap; otros nombres y archivos en subdirectorios mantienen todas las comprobaciones de contenido. Esta clasificación no confirma una propiedad en Search Console. El comprobador HTTPS sigue descargando y comparando también estos archivos. Google indica [conservar el nombre y contenido de su archivo](https://support.google.com/webmasters/answer/9008080?hl=en).
+
 Después de añadir, retirar o mover páginas, actualizar los enlaces, las canónicas y las alternas y ejecutar:
 
 ```sh

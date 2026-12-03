@@ -1,0 +1,447 @@
+{
+  "fecha_registro": "2026-12-03",
+  "zona_horaria_registro": "Atlantic/Canary",
+  "estado": "seguimiento_parcial_con_evidencias_paneles",
+  "origen_estado": "Declaración del responsable y capturas recibidas el 2026-12-03; véase 2026-12-03-paneles.md.",
+  "base_url": "https://sencif.github.io/sencif-web/",
+  "significado_null": "desconocido o no disponible; nunca equivale a cero",
+  "significado_listas_vacias": "no se han incorporado observaciones; no demuestra que los informes están vacíos",
+  "servicios": [
+    {
+      "buscador": "Google",
+      "fuente": "Google Search Console",
+      "propiedad_solicitada": "https://sencif.github.io/sencif-web/",
+      "propiedad_confirmada": "https://sencif.github.io/sencif-web/",
+      "permiso_confirmado": "acceso_al_panel; rol_exacto_no_consultado",
+      "estado_acceso": "acceso_panel_observado_en_capturas",
+      "fecha_consulta_servicio": "2026-12-03",
+      "ultima_fecha_disponible": null,
+      "preparacion": {
+        "estado": "archivo_verificacion_existente_validado",
+        "metodo_confirmado": null,
+        "evidencia": "2026-12-03-public-validation.json"
+      },
+      "publicacion_verificacion": {
+        "estado": "archivo_google_publicado_y_coincidente",
+        "fecha": "2026-12-03",
+        "evidencia": "2026-12-03-public-validation.json"
+      },
+      "confirmacion_servicio": {
+        "estado": "acceso_observado_en_capturas",
+        "fecha_evidencia": "2026-12-03",
+        "metodo_verificacion": null,
+        "evidencia": "2026-12-03-paneles.md"
+      },
+      "sitemap": {
+        "url": "https://sencif.github.io/sencif-web/sitemap.xml",
+        "estado_envio": "enviado_confirmado_por_captura",
+        "estado_servicio": "No se ha podido obtener / No se ha podido leer el sitemap",
+        "fecha_envio": "2026-12-03",
+        "fecha_lectura": "2026-12-03",
+        "errores": [
+          "Informe con fallo de obtención/lectura; prueba en vivo satisfactoria. Causa inicial desconocida y procesamiento correcto posterior pendiente."
+        ],
+        "evidencia": "2026-12-03-paneles.md",
+        "paginas_descubiertas": 0,
+        "videos_descubiertos": 0,
+        "fecha_lectura_observacion": "Fecha mostrada en detalle, sin lectura satisfactoria acreditada"
+      },
+      "periodo": {
+        "inicio": null,
+        "fin": null,
+        "zona_horaria_fuente": null,
+        "provisional": null,
+        "ventana_relativa_mostrada": "3 meses"
+      },
+      "filtros": {
+        "tipo_o_fuente_trafico": "Web",
+        "pais": null,
+        "dispositivo": null,
+        "pagina": null,
+        "consulta": null,
+        "dimension": null,
+        "agregacion": null
+      },
+      "metricas": {
+        "impresiones": null,
+        "clics": null,
+        "ctr_porcentaje": null,
+        "posicion_media": null
+      },
+      "consultas": [],
+      "paginas": [],
+      "indexacion": [
+        {
+          "url": "https://sencif.github.io/sencif-web/",
+          "idioma": "en",
+          "estado": "indexada",
+          "motivo": "La URL está en Google; la página está indexada",
+          "fecha_consulta": "2026-12-03",
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": "2026-12-03-paneles.md"
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/how-it-works.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/structure.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/skills.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/installation.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/examples.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/",
+          "idioma": "es",
+          "estado": "indexada",
+          "motivo": "La URL está en Google; la página está indexada",
+          "fecha_consulta": "2026-12-03",
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": "2026-12-03-paneles.md"
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/como-funciona.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/estructura.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/skills.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/instalacion.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/ejemplos.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        }
+      ],
+      "comparacion": {
+        "estado": "pendiente_sin_periodos",
+        "periodo_anterior": null,
+        "periodo_actual": null,
+        "evidencia": null
+      },
+      "evidencias": [
+        "2026-12-03-paneles.md",
+        "2026-12-03-public-validation.json",
+        "2026-12-03-sitemap-agents.json"
+      ],
+      "limitaciones": [
+        "Imágenes originales en la conversación; el repositorio conserva un resumen, no una exportación original.",
+        "Método de verificación y rol exacto no consultados.",
+        "Rendimiento consultado: datos en procesamiento; sin métricas ni período absoluto disponibles.",
+        "Comparación temporal pendiente de informes comparables.",
+        "Diez páginas editoriales sin inspección del índice; el XML del sitemap no forma parte del inventario editorial."
+      ],
+      "fecha_consulta_servicio_origen": "fecha_recepcion_capturas",
+      "estado_rendimiento": "consultado_sin_metricas_por_procesamiento",
+      "prueba_viva_sitemap": {
+        "estado": "La URL está disponible para Google",
+        "detalle": "La página se puede indexar",
+        "fecha_hora_mostrada": "2026-12-03 13:33",
+        "zona_horaria_fuente": null,
+        "evidencia": "2026-12-03-paneles.md#google-search-console"
+      },
+      "rendimiento_observacion": "Se están procesando los datos; vuelve a comprobar esta sección mañana",
+      "ultima_actualizacion_relativa_mostrada": "hace 3,5 horas"
+    },
+    {
+      "buscador": "Bing",
+      "fuente": "Bing Webmaster Tools",
+      "propiedad_solicitada": "https://sencif.github.io/sencif-web/",
+      "propiedad_confirmada": "https://sencif.github.io/sencif-web/",
+      "permiso_confirmado": "acceso_al_panel; rol_exacto_no_consultado",
+      "estado_acceso": "acceso_panel_observado_en_capturas",
+      "fecha_consulta_servicio": "2026-12-03",
+      "ultima_fecha_disponible": null,
+      "preparacion": {
+        "estado": "metodo_no_comunicado",
+        "metodo_confirmado": null,
+        "evidencia": null
+      },
+      "publicacion_verificacion": {
+        "estado": "metodo_no_consultado",
+        "fecha": null,
+        "evidencia": null
+      },
+      "confirmacion_servicio": {
+        "estado": "acceso_observado_en_capturas",
+        "fecha_evidencia": "2026-12-03",
+        "metodo_verificacion": null,
+        "evidencia": "2026-12-03-paneles.md"
+      },
+      "sitemap": {
+        "url": "https://sencif.github.io/sencif-web/sitemap.xml",
+        "estado_envio": "enviado_confirmado_por_captura",
+        "estado_servicio": "Correcto",
+        "fecha_envio": "2026-12-03",
+        "fecha_lectura": "2026-12-03",
+        "errores": 0,
+        "evidencia": "2026-12-03-paneles.md",
+        "urls_descubiertas": 12,
+        "advertencias": 0
+      },
+      "periodo": {
+        "inicio": null,
+        "fin": null,
+        "zona_horaria_fuente": null,
+        "provisional": null
+      },
+      "filtros": {
+        "tipo_o_fuente_trafico": null,
+        "pais": null,
+        "dispositivo": null,
+        "pagina": null,
+        "consulta": null,
+        "dimension": null,
+        "agregacion": null
+      },
+      "metricas": {
+        "impresiones": null,
+        "clics": null,
+        "ctr_porcentaje": null,
+        "posicion_media": null
+      },
+      "consultas": [],
+      "paginas": [],
+      "indexacion": [
+        {
+          "url": "https://sencif.github.io/sencif-web/",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/how-it-works.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/structure.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/skills.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/installation.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/examples.html",
+          "idioma": "en",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/como-funciona.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/estructura.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/skills.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/instalacion.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        },
+        {
+          "url": "https://sencif.github.io/sencif-web/es/ejemplos.html",
+          "idioma": "es",
+          "estado": "no_consultado",
+          "motivo": null,
+          "fecha_consulta": null,
+          "fecha_rastreo": null,
+          "canonica_seleccionada": null,
+          "evidencia": null
+        }
+      ],
+      "comparacion": {
+        "estado": "pendiente_sin_periodos",
+        "periodo_anterior": null,
+        "periodo_actual": null,
+        "evidencia": null
+      },
+      "evidencias": [
+        "2026-12-03-paneles.md",
+        "2026-12-03-public-validation.json",
+        "2026-12-03-sitemap-agents.json"
+      ],
+      "limitaciones": [
+        "Imágenes originales en la conversación; el repositorio conserva un resumen, no una exportación original.",
+        "Método de verificación y rol exacto no consultados.",
+        "Rendimiento consultado: datos en procesamiento; sin métricas ni período absoluto disponibles.",
+        "Comparación temporal pendiente de informes comparables.",
+        "La captura del historial de inspecciones no acredita indexación de las dos portadas ni del resto."
+      ],
+      "fecha_consulta_servicio_origen": "fecha_recepcion_capturas",
+      "estado_rendimiento": "consultado_sin_metricas_por_procesamiento",
+      "rendimiento_observacion": "Vuelve a comprobarlo dentro de 48 horas mientras preparamos los datos de tu sitio"
+    }
+  ],
+  "cambios_sitio": [
+    {
+      "fecha_preparacion": "2026-12-02",
+      "descripcion": "Títulos, descripciones e introducciones bilingües precisados.",
+      "fecha_publicacion_confirmada": null,
+      "commit_publicado": null,
+      "estado_publicacion": "contenido_publico_coincidente_comprobado_2026-12-03",
+      "evidencia_publicacion": "2026-12-03-public-validation.json"
+    }
+  ],
+  "observaciones_manuales": [],
+  "registro_anterior": "medicion-inicial.json",
+  "comprobacion_publica": {
+    "evidencia": "2026-12-03-public-validation.json",
+    "archivos_http_200_y_coincidentes": 18,
+    "sitemap": "HTTP 200; XML coherente con doce canónicas; no acredita envío a buscadores",
+    "google_verificacion": "HTTP 200 y contenido coincidente con el archivo local"
+  }
+}

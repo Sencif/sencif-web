@@ -43,9 +43,14 @@ class PageParser(HTMLParser):
 
 
 def load_pages(root):
-    """Discover every published HTML document, including future additions."""
+    """Discover content pages, validating root Google verification files separately."""
     pages = {}
     for path in sorted(root.rglob("*.html")):
+        if path.parent == root and re.fullmatch(r"google[0-9a-f]+\.html", path.name):
+            expected = ("google-site-verification: " + path.name).encode("ascii")
+            if path.read_bytes().rstrip(b"\r\n") != expected:
+                raise ValueError(path.name + ": archivo de verificacion Google con contenido incorrecto")
+            continue
         parser = PageParser()
         parser.feed(path.read_text(encoding="utf-8-sig"))
         pages[path.relative_to(root).as_posix()] = parser
@@ -80,7 +85,7 @@ def check_site(root=DOCS, base_url=BASE_URL, check_sitemap=True):
         return ["La base publica debe ser HTTPS, sin credenciales/query/fragmento y terminar en /. "]
     try:
         pages = load_pages(root)
-    except (OSError, UnicodeError) as exc:
+    except (OSError, UnicodeError, ValueError) as exc:
         return [str(exc)]
     if not pages or "index.html" not in pages:
         return ["Falta la portada HTML publica"]

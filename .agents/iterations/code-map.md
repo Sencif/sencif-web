@@ -1,6 +1,6 @@
 # Mapa acumulado de código
 
-Iteración 9 revisada el 2026-12-02: T-001, T-002 y T-003 completadas; las doce páginas HTML públicas aún difieren del incremento local; T-004 pendiente de configuración personal de Google y Bing. Véase la [validación](iteration-9/identidad-y-seguimiento-en-buscadores.validation.md). Se preserva la trazabilidad anterior.
+Iteración 9 revisada el 2026-12-03: incremento técnico conforme, T-001, T-002, T-003 y T-005 completadas; dieciocho archivos públicos coincidentes con los locales. Ambos servicios configurados y consultados mediante capturas; T-004 parcial por lectura del sitemap en Google, inspecciones restantes y rendimiento en procesamiento. Véase la [validación](iteration-9/identidad-y-seguimiento-en-buscadores.validation.md). Se preserva la trazabilidad anterior.
 
 Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HTTPS y su trazabilidad, con referencias y anclas válidas. T-004 completa la validación pública de los diecisiete archivos publicados y robots del origen; véase el [informe](iteration-8/visibilidad-en-buscadores.validation.md).
 
@@ -188,6 +188,10 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
       - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos responsive, selector y conservación de fragmentos comprobados.
 
 - [REQ-007](../project-definition.md#req-007)
+  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
+    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
+      - [seo.py](../../tests/seo.py) — [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [main()](../../tests/seo.py).
+      - [SeoChecks](../../tests/test_seo.py) y [public_seo.py](../../tests/public_seo.py) — regresiones y operaciones detalladas bajo la misma tarea de [REQ-010](../project-definition.md#req-010).
   - [UC-001](iteration-7/ejemplos-practicos-sencif.plan.md#uc-001)
     - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
       - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — contenido bilingüe y acceso al selector.
@@ -284,6 +288,9 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
 
 
 - [REQ-008](../project-definition.md#req-008)
+  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
+    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
+      - [seo.py](../../tests/seo.py), [SeoChecks](../../tests/test_seo.py) y [public_seo.py](../../tests/public_seo.py) — operaciones detalladas bajo la misma tarea de [REQ-010](../project-definition.md#req-010).
   - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
     - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
       - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — navegación de escritorio y móvil; sin operaciones públicas.
@@ -378,6 +385,15 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
       - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma y conservación de fragmentos comprobados; no exporta operaciones públicas.
 
 - [REQ-010](../project-definition.md#req-010)
+  - [UC-002](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-002)
+    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
+      - [seo.py](../../tests/seo.py) — [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [main()](../../tests/seo.py): clasificación y validación de la señal Google existente.
+      - [SeoChecks](../../tests/test_seo.py) — [setUp()](../../tests/test_seo.py), [assert_problem()](../../tests/test_seo.py), [test_google_verification_preserved_outside_sitemap()](../../tests/test_seo.py), [test_invalid_google_verification_blocks_sitemap_generation()](../../tests/test_seo.py), [test_google_like_pages_still_require_content_metadata()](../../tests/test_seo.py).
+      - [Archivo Google](../../docs/googlea8ff73be916657da.html), [sitemap](../../docs/sitemap.xml) y [procedimiento de pruebas](../../tests/README.md); sin operaciones ejecutables.
+  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
+    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
+      - [seo.py](../../tests/seo.py) y [SeoChecks](../../tests/test_seo.py) — operaciones referidas en el caso anterior.
+      - [public_seo.py](../../tests/public_seo.py) — [main()](../../tests/public_seo.py), [fetch()](../../tests/public_seo.py); [evidencia pública](iteration-9/artifacts/2026-12-03-public-validation.json) de dieciocho archivos coincidentes.
   - [UC-001](iteration-8/visibilidad-en-buscadores.plan.md#uc-001)
     - [T-001](iteration-8/visibilidad-en-buscadores.tasks.md#t-001)
       - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
@@ -433,6 +449,18 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
 
 
 - [REQ-011](../project-definition.md#req-011)
+  - [UC-002](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-002)
+    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
+      - [seo.py](../../tests/seo.py), [SeoChecks](../../tests/test_seo.py) y [archivo Google](../../docs/googlea8ff73be916657da.html) — operaciones detalladas bajo la misma tarea de [REQ-010](../project-definition.md#req-010).
+  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
+    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
+      - [public_seo.py](../../tests/public_seo.py) — [main()](../../tests/public_seo.py), [fetch()](../../tests/public_seo.py).
+  - [UC-002](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-002)
+    - [T-004](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-004) — parcial
+      - [Registro fechado](iteration-9/artifacts/2026-12-03-seguimiento.json), [resumen de paneles](iteration-9/artifacts/2026-12-03-paneles.md) y [procedimiento](iteration-9/seguimiento-en-buscadores.md); datos documentales, sin operaciones públicas.
+  - [UC-003](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-003)
+    - [T-004](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-004) — parcial
+      - [Registro fechado](iteration-9/artifacts/2026-12-03-seguimiento.json) y [resumen de paneles](iteration-9/artifacts/2026-12-03-paneles.md): indexación observada y rendimiento en procesamiento; sin operaciones ejecutables.
   - [UC-002](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-002)
     - [T-002](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-002)
       - [seguimiento-en-buscadores.md](iteration-9/seguimiento-en-buscadores.md) y [medicion-inicial.json](iteration-9/artifacts/medicion-inicial.json) — procedimiento y registro preparado sin mediciones externas; sin operaciones ejecutables.

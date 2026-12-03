@@ -13,18 +13,21 @@ component "Evidencias internas" {
 }
 component "Comprobadores Python conservados" {
   artifact "seo.py\n----\ncheck_site(), load_pages(), write_sitemap(), main()\nPageParser.handle_starttag(), handle_endtag(), handle_data()" as SEO [[../../../../tests/seo.py]]
-  artifact "test_seo.py\n----\nSeoChecks y pruebas de detección\nNo ejecutadas en esta sesión" as Tests [[../../../../tests/test_seo.py]]
+  artifact "test_seo.py\n----\nSeoChecks y pruebas de detección\n11/11 ejecutadas el 2026-12-02" as Tests [[../../../../tests/test_seo.py]]
+  artifact "public_seo.py\n----\nmain(), fetch()\n17 archivos contrastados" as PublicPython [[../../../../tests/public_seo.py]]
 }
 Browser ..> CSS : comprueba distribución en HTML servido
 Browser ..> Switch : comprueba selector con y sin JavaScript
 Browser ..> Results : evidencia del resultado devuelto
-Tests ..> SEO : dependencia existente; no se ha ejecutado
+Tests --> SEO : llama check_site() y write_sitemap()
+PublicPython --> SEO : llama check_site() sobre fuente y descarga
 note bottom of Public
 GET HTTPS anónimo mediante Node.js en la terminal.
 Sin publicación ni acceso a cuentas.
 end note
 note bottom of SEO
-Python no arranca por acceso denegado.
-T-003 permanece sin marcar por la suite no ejecutada.
+Python ejecutado mediante py -3.
+T-003 completada; once pruebas correctas.
+T-005 documenta la ampliación del 2026-12-03.
 end note
 @enduml

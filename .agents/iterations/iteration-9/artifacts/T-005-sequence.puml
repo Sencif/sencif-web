@@ -1,0 +1,47 @@
+@startuml
+skinparam shadowing false
+title T-005 — Validación local y contraste HTTPS
+actor Agente
+participant "SeoChecks" as Tests [[../../../../tests/test_seo.py]]
+participant "seo.py" as SEO [[../../../../tests/seo.py]]
+participant "Archivo Google" as Signal [[../../../../docs/googlea8ff73be916657da.html]]
+participant "HTML y sitemap" as Site [[../../../../docs/sitemap.xml]]
+participant "public_seo.py" as Public [[../../../../tests/public_seo.py]]
+participant "GitHub Pages" as Host
+Agente -> SEO : main(): comprobar fuente local
+SEO -> SEO : check_site() -> load_pages()
+SEO -> Signal : leer nombre y bytes
+alt señal raíz válida
+  Signal --> SEO : contenido exacto; permitir saltos finales
+  SEO -> Site : analizar doce páginas y contrastar sitemap
+  SEO --> Agente : SEO OK: doce páginas
+else señal candidata alterada
+  SEO --> Agente : error; no regenerar sitemap
+end
+Agente -> Tests : ejecutar suite unittest
+Tests -> Tests : setUp(): copias temporales
+Tests -> SEO : check_site(), load_pages(), write_sitemap()
+note over Tests, SEO
+Pruebas con señal válida, contenido alterado,
+nombres parecidos y subdirectorios;
+conservar bytes y generación segura.
+end note
+SEO --> Tests : resultados y errores esperados
+Tests --> Agente : 14/14 correctas
+Agente -> Public : main(): contraste anónimo HTTPS
+Public -> SEO : check_site(): validar fuente
+loop dieciocho archivos públicos
+  Public -> Public : fetch(url)
+  Public -> Host : GET HTTPS
+  Host --> Public : HTTP 200; bytes coincidentes
+end
+Public -> SEO : check_site(): validar copia descargada
+SEO --> Public : sin errores
+Public -> Host : GET robots con tres cabeceras
+Host --> Public : HTTP 404; sin reglas suministradas
+Public --> Agente : passed=true; evidencia JSON
+note over Agente, Host
+Sin publicación ni cambios de cuenta.
+La cabecera de agente no reproduce un rastreador real.
+end note
+@enduml
