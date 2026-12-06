@@ -1,0 +1,50 @@
+@startuml
+title T-001 · Logotipos y cabeceras públicas
+left to right direction
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam ArrowColor #087DF5
+skinparam ComponentBorderColor #081B36
+skinparam ComponentBackgroundColor #F0F6FF
+skinparam PackageBorderColor #8094AD
+skinparam PackageBackgroundColor #F7FAFF
+
+package "Páginas públicas en inglés" as PagesEN {
+  component "docs/index.html" as ENHome [[../../../../docs/index.html]]
+  component "docs/how-it-works.html" as ENHow [[../../../../docs/how-it-works.html]]
+  component "docs/installation.html" as ENInstall [[../../../../docs/installation.html]]
+  component "docs/structure.html" as ENStructure [[../../../../docs/structure.html]]
+  component "docs/skills.html" as ENSkills [[../../../../docs/skills.html]]
+  component "docs/examples.html" as ENExamples [[../../../../docs/examples.html]]
+}
+
+package "Páginas públicas en español" as PagesES {
+  component "docs/es/index.html" as ESHome [[../../../../docs/es/index.html]]
+  component "docs/es/como-funciona.html" as ESHow [[../../../../docs/es/como-funciona.html]]
+  component "docs/es/instalacion.html" as ESInstall [[../../../../docs/es/instalacion.html]]
+  component "docs/es/estructura.html" as ESStructure [[../../../../docs/es/estructura.html]]
+  component "docs/es/skills.html" as ESSkills [[../../../../docs/es/skills.html]]
+  component "docs/es/ejemplos.html" as ESExamples [[../../../../docs/es/ejemplos.html]]
+}
+
+component "CSS compartido\n.brand · .brand img" as CSS [[../../../../docs/assets/site.css]]
+component "SVG oscuro servido\nS gráfica + encif + punto azul\naria-label=\"Sencif\"" as WebLogo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "Fuente clara\nsencif-logo.svg" as LightSource [[../../../resources/brand/sencif-logo.svg]]
+component "Fuente oscura\nsencif-logo-dark.svg" as DarkSource [[../../../resources/brand/sencif-logo-dark.svg]]
+
+PagesEN ..> CSS : <link rel="stylesheet">
+PagesES ..> CSS : <link rel="stylesheet">
+PagesEN --> WebLogo : <img src> al cargar cada página
+PagesES --> WebLogo : <img src> al cargar cada página
+DarkSource ..> WebLogo : copia compartida del recurso
+LightSource ..> DarkSource : mismas rutas del símbolo
+
+note bottom of CSS
+  Las doce cabeceras contienen <a class="brand">
+  y una imagen con alt="Sencif". El SVG expone
+  el mismo nombre accesible en ambas variantes.
+  No hay operaciones públicas en estos recursos.
+end note
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+title T-002 · Actualización controlada de recursos visuales
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam sequenceArrowColor #087DF5
+skinparam actorBorderColor #081B36
+skinparam participantBorderColor #081B36
+skinparam participantBackgroundColor #F0F6FF
+
+actor "Agente" as Agent
+participant "Playwright CLI" as CLI
+participant "Editor Canvas temporal" as Editor
+participant "Fuente SVG oscura" as Logo [[../../../resources/brand/sencif-logo-dark.svg]]
+participant "Mockup escritorio" as Desktop [[../../../resources/landing-desktop.png]]
+participant "Mockup móvil" as Mobile [[../../../resources/landing-mobile.png]]
+participant "Guía de marca" as Guide [[../../../resources/brand/brand.md]]
+
+Agent -> CLI : ejecuta la captura local
+CLI -> Editor : abre el editor temporal del mockup
+Editor -> Desktop : lee PNG original de 1440 × 2397
+Editor -> Logo : carga la composición S + encif + punto
+Editor -> Editor : sustituye solo marca y estado público
+Editor -> Desktop : guarda captura PNG a 1440 × 2397
+Editor -> Mobile : lee PNG original de 780 × 6564
+Editor -> Logo : reutiliza el mismo SVG compartido
+Editor -> Editor : conserva el resto del lienzo
+Editor -> Mobile : guarda captura PNG a 780 × 6564
+Agent -> Guide : documenta la composición y el nombre accesible
+Guide --> Agent : guía actualizada
+@enduml

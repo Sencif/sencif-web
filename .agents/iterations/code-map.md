@@ -1,35 +1,34 @@
 # Mapa acumulado de código
 
+Iteración 10 revisada el 2026-12-06: T-001, T-002 y T-003 completadas; 12 páginas y 96 escenarios de navegador, 14 regresiones SEO y seis diagramas PlantUML generados. Véase la [validación](iteration-10/portada-bilingue.validation.md). Se preserva la trazabilidad anterior.
+
 Iteración 9 revisada el 2026-12-03: incremento técnico conforme, T-001, T-002, T-003 y T-005 completadas; dieciocho archivos públicos coincidentes con los locales. Ambos servicios configurados y consultados mediante capturas; T-004 parcial por lectura del sitemap en Google, inspecciones restantes y rendimiento en procesamiento. Véase la [validación](iteration-9/identidad-y-seguimiento-en-buscadores.validation.md). Se preserva la trazabilidad anterior.
 
 Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HTTPS y su trazabilidad, con referencias y anclas válidas. T-004 completa la validación pública de los diecisiete archivos publicados y robots del origen; véase el [informe](iteration-8/visibilidad-en-buscadores.validation.md).
 
 - [REQ-001](../project-definition.md#req-001)
-  - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
-    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
-      - [docs/index.html](../../docs/index.html) — portada inglesa y presentación de Sencif; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — portada española equivalente; sin operaciones públicas.
-    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
-      - [docs/assets/site.css](../../docs/assets/site.css) — estilos, composición adaptable y conexiones del ciclo; sin operaciones públicas.
-    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html) — contenido, destinatarios y principios verificados; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — contenido equivalente verificado; sin operaciones públicas.
-      - [docs/assets/site.css](../../docs/assets/site.css) — adaptación visual verificada; sin operaciones públicas.
-  - [UC-003](iteration-1/portada-bilingue.plan.md#uc-003)
-    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
-      - [docs/index.html](../../docs/index.html) — secciones próximas y acceso restringido; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — secciones próximas y acceso restringido; sin operaciones públicas.
-    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — enlaces internos y aviso de privacidad verificados; sin operaciones públicas.
-  - [UC-001](iteration-7/ejemplos-practicos-sencif.plan.md#uc-001)
-    - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — presentación de la traza de la portada bilingüe.
-    - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — recorrido de la traza de la portada verificado.
-    - [T-004](iteration-7/ejemplos-practicos-sencif.tasks.md#t-004)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — enlaces públicos a la traza y sus archivos fuente.
-
+  - [UC-001](iteration-10/portada-bilingue.plan.md#uc-001)
+    - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/installation.html](../../docs/installation.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html), [docs/examples.html](../../docs/examples.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — cabeceras públicas bilingües; sin operaciones públicas.
+      - [CSS compartido](../../docs/assets/site.css) — selectores `.brand` y `.brand img`; sin operaciones públicas.
+      - [SVG claro](../resources/brand/sencif-logo.svg), [SVG oscuro](../resources/brand/sencif-logo-dark.svg) y [copia web](../../docs/assets/sencif-logo-dark.svg) — marca accesible; sin operaciones públicas.
+    - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
+      - [Mockup de escritorio](../resources/landing-desktop.png), [mockup móvil](../resources/landing-mobile.png) y [guía de marca](../resources/brand/brand.md) — referencias vigentes; sin operaciones públicas.
+      - [SVG claro](../resources/brand/sencif-logo.svg) y [SVG oscuro](../resources/brand/sencif-logo-dark.svg) — variantes documentadas; sin operaciones públicas.
+    - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
+      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/installation.html](../../docs/installation.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html), [docs/examples.html](../../docs/examples.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — contenido y cabeceras inspeccionados; sin operaciones públicas.
+      - [CSS](../../docs/assets/site.css), [selector](../../docs/assets/language-switcher.js), [SVG compartido](../../docs/assets/sencif-logo-dark.svg), [icono](../resources/brand/sencif-icon.svg) y [favicon](../../docs/assets/favicon.ico) — recursos verificados; sin operaciones públicas.
+      - [seo.py](../../tests/seo.py) — [PageParser.__init__()](../../tests/seo.py), [PageParser.handle_starttag()](../../tests/seo.py), [PageParser.handle_endtag()](../../tests/seo.py), [PageParser.handle_data()](../../tests/seo.py), [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py) y [main()](../../tests/seo.py).
+      - [test_seo.py](../../tests/test_seo.py) — `SeoChecks`: [setUp()](../../tests/test_seo.py), [change()](../../tests/test_seo.py), [assert_problem()](../../tests/test_seo.py), [test_broken_fragment_and_resource()](../../tests/test_seo.py), [test_current_site()](../../tests/test_seo.py), [test_damaged_text_encoding()](../../tests/test_seo.py), [test_duplicate_sitemap()](../../tests/test_seo.py), [test_google_like_pages_still_require_content_metadata()](../../tests/test_seo.py), [test_google_verification_preserved_outside_sitemap()](../../tests/test_seo.py), [test_indexing_restrictions_and_generation_safety()](../../tests/test_seo.py), [test_invalid_google_verification_blocks_sitemap_generation()](../../tests/test_seo.py), [test_invalid_xml()](../../tests/test_seo.py), [test_missing_description_and_wrong_language()](../../tests/test_seo.py), [test_missing_primary_heading()](../../tests/test_seo.py), [test_new_and_removed_pages_are_detected()](../../tests/test_seo.py), [test_stale_sitemap_and_regeneration()](../../tests/test_seo.py), [test_wrong_canonical_and_nonreciprocal_alternate()](../../tests/test_seo.py).
+      - [browser-seo.js](../../tests/browser-seo.js) — callback `async(page)`; 96 escenarios Edge.
+      - [preview.py](../../tests/preview.py) — [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
+  - [UC-002](iteration-10/portada-bilingue.plan.md#uc-002)
+    - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
+      [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/installation.html](../../docs/installation.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html), [docs/examples.html](../../docs/examples.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) y [SVG compartido](../../docs/assets/sencif-logo-dark.svg) — cabeceras bilingües verificadas; sin operaciones públicas.
+    - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
+      - [Portada inglesa](../../docs/index.html), [portada española](../../docs/es/index.html), [mockups](../resources/landing-desktop.png) y [versión móvil](../resources/landing-mobile.png) — repositorio presentado como público; sin operaciones públicas.
+    - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — operaciones detalladas bajo [T-003 de UC-001](iteration-10/portada-bilingue.tasks.md#t-003); recorridos públicos comprobados localmente.
 - [REQ-002](../project-definition.md#req-002)
   - [UC-001](iteration-2/ciclo-de-trabajo-sencif.plan.md#uc-001)
     - [T-001](iteration-2/ciclo-de-trabajo-sencif.tasks.md#t-001)
@@ -188,165 +187,29 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
       - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos responsive, selector y conservación de fragmentos comprobados.
 
 - [REQ-007](../project-definition.md#req-007)
-  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
-    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
-      - [seo.py](../../tests/seo.py) — [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [main()](../../tests/seo.py).
-      - [SeoChecks](../../tests/test_seo.py) y [public_seo.py](../../tests/public_seo.py) — regresiones y operaciones detalladas bajo la misma tarea de [REQ-010](../project-definition.md#req-010).
-  - [UC-001](iteration-7/ejemplos-practicos-sencif.plan.md#uc-001)
-    - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — contenido bilingüe y acceso al selector.
-    - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — equivalencia, alternates, selector y fragmentos comprobados.
-    - [T-004](iteration-7/ejemplos-practicos-sencif.tasks.md#t-004)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — enlaces públicos a la traza y sus archivos fuente.
-  - [UC-002](iteration-7/ejemplos-practicos-sencif.plan.md#uc-002)
-    - [T-001](iteration-7/ejemplos-practicos-sencif.tasks.md#t-001)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — ejemplo ilustrativo presente en ambas lenguas.
-    - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — rótulos bilingües revisados.
-  - [UC-003](iteration-7/ejemplos-practicos-sencif.plan.md#uc-003)
-    - [T-002](iteration-7/ejemplos-practicos-sencif.tasks.md#t-002)
-      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html), [docs/installation.html](../../docs/installation.html) y [docs/examples.html](../../docs/examples.html) — navegación inglesa y destino de ejemplos.
-      - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html), [docs/es/instalacion.html](../../docs/es/instalacion.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — navegación española y destino de ejemplos.
-      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener existente de selector, conserva el fragmento; no exporta operaciones públicas.
-    - [T-003](iteration-7/ejemplos-practicos-sencif.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html), [docs/es/index.html](../../docs/es/index.html), [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — acceso bilingüe, fragmentos y navegación móvil comprobados; sin operaciones públicas.
-      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos responsive, selector y conservación de fragmentos comprobados.
-  - [UC-001](iteration-1/portada-bilingue.plan.md#uc-001)
-    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
-      - [docs/index.html](../../docs/index.html) — contenido y metadatos en inglés; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — contenido y metadatos en español; sin operaciones públicas.
-    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
-      - [docs/assets/site.css](../../docs/assets/site.css) — composición y conexiones del ciclo adaptadas a ambas lenguas; sin operaciones públicas.
-    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html) — idioma, metadatos y equivalencia comprobados; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — idioma, metadatos y equivalencia comprobados; sin operaciones públicas.
-  - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
-    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
-      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — selector y menú nativo; sin operaciones públicas.
-      - [docs/assets/site.css](../../docs/assets/site.css) — selector visible y navegación adaptable; sin operaciones públicas.
-      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno de click que conserva el fragmento; no exporta funciones públicas.
-    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — navegación e idioma comprobados; sin operaciones públicas.
-      - [docs/assets/site.css](../../docs/assets/site.css) — foco, contraste y presentación en once anchuras comprobados; sin operaciones públicas.
-      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — cambio de idioma con fragmento comprobado; no exporta funciones públicas.
-
-  - [UC-004](iteration-6/instalacion-y-primeros-pasos.plan.md#uc-004)
-    - [T-001](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-001)
-      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — contenido bilingüe y equivalencia de idioma.
-      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — presentación compartida y selector de idioma; el script no exporta operaciones públicas.
-    - [T-002](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-002)
-      - [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html) y [docs/installation.html](../../docs/installation.html) — navegación inglesa y destino de instalación.
-      - [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — navegación española y destino de instalación.
-      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — navegación adaptable y alternancia de idioma.
-    - [T-003](iteration-6/instalacion-y-primeros-pasos.tasks.md#t-003)
-      - [docs/installation.html](../../docs/installation.html), [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/structure.html](../../docs/structure.html) y [docs/skills.html](../../docs/skills.html) — contenido y rutas inglesas comprobados.
-      - [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/estructura.html](../../docs/es/estructura.html) y [docs/es/skills.html](../../docs/es/skills.html) — equivalencia, idioma y rutas españolas comprobados.
-      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — presentación adaptable y selector comprobados.
-  - [UC-001](iteration-8/visibilidad-en-buscadores.plan.md#uc-001)
-    - [T-001](iteration-8/visibilidad-en-buscadores.tasks.md#t-001)
-      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — HTML estático revisado; sin operaciones públicas.
-  - [UC-002](iteration-8/visibilidad-en-buscadores.plan.md#uc-002)
-    - [T-002](iteration-8/visibilidad-en-buscadores.tasks.md#t-002)
-      - [docs/sitemap.xml](../../docs/sitemap.xml) — doce canónicas; sin operaciones públicas.
-      - [seo.py](../../tests/seo.py) — módulo de desarrollo: [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [main()](../../tests/seo.py); clase PageParser: [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py), [handle_data()](../../tests/seo.py).
-  - [UC-003](iteration-8/visibilidad-en-buscadores.plan.md#uc-003)
-    - [T-003](iteration-8/visibilidad-en-buscadores.tasks.md#t-003)
-      - [browser-seo.js](../../tests/browser-seo.js) — callback async anónimo; sin operaciones exportadas.
-      - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
-      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
-      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
-    - [T-004](iteration-8/visibilidad-en-buscadores.tasks.md#t-004)
-      - [public_seo.py](../../tests/public_seo.py) — comprobación HTTPS: [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); respuesta, cabeceras, redirecciones y huellas.
-      - [seo.py](../../tests/seo.py) — [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py) y [PageParser](../../tests/seo.py) con [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py) y [handle_data()](../../tests/seo.py), sobre las respuestas descargadas.
-      - HTML contrastado: [index.html](../../docs/index.html), [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html), [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html), [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html), [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html), [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html), [es/ejemplos.html](../../docs/es/ejemplos.html); sin operaciones públicas.
-      - [sitemap.xml](../../docs/sitemap.xml), [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js), [logotipo](../../docs/assets/sencif-logo-dark.svg) y [favicon](../../docs/assets/favicon.ico) de T-001/T-003, contrastados con la publicación; sin nuevas operaciones públicas.
-  - [UC-001](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-001)
-    - [T-001](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-001)
-      - [index.html](../../docs/index.html) y [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html) y [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html) y [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html) y [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html) y [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html) y [es/ejemplos.html](../../docs/es/ejemplos.html) — identidad bilingüe; HTML sin operaciones públicas.
-    - [T-003](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-003)
-      - [seo.py](../../tests/seo.py) — [main()](../../tests/seo.py), [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py), [PageParser.handle_starttag()](../../tests/seo.py), [PageParser.handle_endtag()](../../tests/seo.py), [PageParser.handle_data()](../../tests/seo.py).
-      - [test_seo.py](../../tests/test_seo.py) — [SeoChecks.setUp()](../../tests/test_seo.py), [change()](../../tests/test_seo.py), [assert_problem()](../../tests/test_seo.py), [test_current_site()](../../tests/test_seo.py), [test_broken_fragment_and_resource()](../../tests/test_seo.py), [test_missing_description_and_wrong_language()](../../tests/test_seo.py), [test_wrong_canonical_and_nonreciprocal_alternate()](../../tests/test_seo.py), [test_indexing_restrictions_and_generation_safety()](../../tests/test_seo.py), [test_stale_sitemap_and_regeneration()](../../tests/test_seo.py), [test_duplicate_sitemap()](../../tests/test_seo.py), [test_new_and_removed_pages_are_detected()](../../tests/test_seo.py), [test_invalid_xml()](../../tests/test_seo.py), [test_missing_primary_heading()](../../tests/test_seo.py), [test_damaged_text_encoding()](../../tests/test_seo.py).
-      - [browser-seo.js](../../tests/browser-seo.js) — callback `async(page)`, sin operaciones exportadas; 96 escenarios Edge.
-      - [public_seo.py](../../tests/public_seo.py) — [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); [evidencia](iteration-9/artifacts/public-validation-python.json) con doce diferencias HTML.
-      - [site.css](../../docs/assets/site.css) y [language-switcher.js](../../docs/assets/language-switcher.js) — adaptación y selector comprobados; sin operaciones exportadas.
-  - [UC-003](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-003)
-    - [T-002](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-002)
-      - [seguimiento-en-buscadores.md](iteration-9/seguimiento-en-buscadores.md) y [medicion-inicial.json](iteration-9/artifacts/medicion-inicial.json) — procedimiento y registro preparado sin mediciones externas; sin operaciones ejecutables.
-
-  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
-    - [T-002](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-002)
-      - [seguimiento-en-buscadores.md](iteration-9/seguimiento-en-buscadores.md) y [medicion-inicial.json](iteration-9/artifacts/medicion-inicial.json) — procedimiento y registro para las URL e idiomas; sin operaciones ejecutables.
-    - [T-003](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-003)
-      - [browser-seo.js](../../tests/browser-seo.js) — callback `async(page)`, sin operaciones exportadas; 96 escenarios Edge.
-      - [public_seo.py](../../tests/public_seo.py) — [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); GET HTTPS anónimo de 17 archivos; el incremento HTML aún no está publicado.
-
-
+  - [UC-001](iteration-10/portada-bilingue.plan.md#uc-001)
+    - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
+      - [Doce páginas públicas](../../docs/index.html) y [SVG compartido](../../docs/assets/sencif-logo-dark.svg) — cabeceras verificadas; sin operaciones públicas.
+      - [SVG claro](../resources/brand/sencif-logo.svg) y [SVG oscuro](../resources/brand/sencif-logo-dark.svg) — variantes oficiales; sin operaciones públicas.
+    - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
+      - [Guía de marca](../resources/brand/brand.md), [mockup escritorio](../resources/landing-desktop.png) y [mockup móvil](../resources/landing-mobile.png) — identidad visual verificada; sin operaciones públicas.
+    - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de REQ-001](iteration-10/portada-bilingue.tasks.md#t-003); regresión de marca completada.
+  - [UC-002](iteration-10/portada-bilingue.plan.md#uc-002)
+    - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
+      - [Doce páginas de contenido](../../docs/index.html) y [logo compartido](../../docs/assets/sencif-logo-dark.svg) — marca accesible aplicada; sin operaciones públicas.
+    - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
+      - [Portadas](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html), [mockup escritorio](../resources/landing-desktop.png) y [mockup móvil](../resources/landing-mobile.png) — recursos y estado público verificados; sin operaciones públicas.
+    - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de REQ-001](iteration-10/portada-bilingue.tasks.md#t-003); navegación pública comprobada localmente.
 - [REQ-008](../project-definition.md#req-008)
-  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
-    - [T-005](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-005)
-      - [seo.py](../../tests/seo.py), [SeoChecks](../../tests/test_seo.py) y [public_seo.py](../../tests/public_seo.py) — operaciones detalladas bajo la misma tarea de [REQ-010](../project-definition.md#req-010).
-  - [UC-002](iteration-1/portada-bilingue.plan.md#uc-002)
-    - [T-002](iteration-1/portada-bilingue.tasks.md#t-002)
-      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — navegación de escritorio y móvil; sin operaciones públicas.
-      - [docs/assets/site.css](../../docs/assets/site.css) — disposición adaptable de la navegación; sin operaciones públicas.
-      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — listener interno del selector; no exporta funciones públicas.
-    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — recorridos y destinos comprobados; sin operaciones públicas.
-      - [docs/assets/site.css](../../docs/assets/site.css) — anchuras y foco comprobados; sin operaciones públicas.
-      - [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — interacción del idioma comprobada; no exporta funciones públicas.
-  - [UC-003](iteration-1/portada-bilingue.plan.md#uc-003)
-    - [T-001](iteration-1/portada-bilingue.tasks.md#t-001)
-      - [docs/index.html](../../docs/index.html) — destinos existentes, secciones próximas y repositorio; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — destinos existentes, secciones próximas y repositorio; sin operaciones públicas.
-    - [T-003](iteration-1/portada-bilingue.tasks.md#t-003)
-      - [docs/index.html](../../docs/index.html) — recursos y enlaces comprobados; sin operaciones públicas.
-      - [docs/es/index.html](../../docs/es/index.html) — recursos y enlaces comprobados; sin operaciones públicas.
-      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) — recurso gráfico de marca utilizado.
-      - [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recurso gráfico de marca utilizado.
-
-  - [UC-001](iteration-8/visibilidad-en-buscadores.plan.md#uc-001)
-    - [T-001](iteration-8/visibilidad-en-buscadores.tasks.md#t-001)
-      - [docs/index.html](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/how-it-works.html](../../docs/how-it-works.html) y [docs/es/como-funciona.html](../../docs/es/como-funciona.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/structure.html](../../docs/structure.html) y [docs/es/estructura.html](../../docs/es/estructura.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/skills.html](../../docs/skills.html) y [docs/es/skills.html](../../docs/es/skills.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/installation.html](../../docs/installation.html) y [docs/es/instalacion.html](../../docs/es/instalacion.html) — HTML estático revisado; sin operaciones públicas.
-      - [docs/examples.html](../../docs/examples.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) — HTML estático revisado; sin operaciones públicas.
-  - [UC-003](iteration-8/visibilidad-en-buscadores.plan.md#uc-003)
-    - [T-003](iteration-8/visibilidad-en-buscadores.tasks.md#t-003)
-      - [browser-seo.js](../../tests/browser-seo.js) — callback async anónimo; sin operaciones exportadas.
-      - [preview.py](../../tests/preview.py) — servidor local: [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
-      - [docs/assets/site.css](../../docs/assets/site.css) y [docs/assets/language-switcher.js](../../docs/assets/language-switcher.js) — estilos y selector comprobados; sin operaciones públicas exportadas.
-      - [docs/assets/sencif-logo-dark.svg](../../docs/assets/sencif-logo-dark.svg) y [docs/assets/favicon.ico](../../docs/assets/favicon.ico) — recursos locales comprobados.
-    - [T-004](iteration-8/visibilidad-en-buscadores.tasks.md#t-004)
-      - [public_seo.py](../../tests/public_seo.py) — comprobación HTTPS: [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); respuesta, cabeceras, redirecciones y huellas.
-      - [seo.py](../../tests/seo.py) — [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py) y [PageParser](../../tests/seo.py) con [handle_starttag()](../../tests/seo.py), [handle_endtag()](../../tests/seo.py) y [handle_data()](../../tests/seo.py), sobre las respuestas descargadas.
-      - HTML contrastado: [index.html](../../docs/index.html), [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html), [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html), [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html), [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html), [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html), [es/ejemplos.html](../../docs/es/ejemplos.html); sin operaciones públicas.
-      - [sitemap.xml](../../docs/sitemap.xml), [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js), [logotipo](../../docs/assets/sencif-logo-dark.svg) y [favicon](../../docs/assets/favicon.ico) de T-001/T-003, contrastados con la publicación; sin nuevas operaciones públicas.
-  - [UC-001](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-001)
-    - [T-001](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-001)
-      - [index.html](../../docs/index.html) y [es/index.html](../../docs/es/index.html), [how-it-works.html](../../docs/how-it-works.html) y [es/como-funciona.html](../../docs/es/como-funciona.html), [structure.html](../../docs/structure.html) y [es/estructura.html](../../docs/es/estructura.html), [skills.html](../../docs/skills.html) y [es/skills.html](../../docs/es/skills.html), [installation.html](../../docs/installation.html) y [es/instalacion.html](../../docs/es/instalacion.html), [examples.html](../../docs/examples.html) y [es/ejemplos.html](../../docs/es/ejemplos.html) — identidad bilingüe; HTML sin operaciones públicas.
-    - [T-003](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-003)
-      - [seo.py](../../tests/seo.py) — [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py), [PageParser.handle_starttag()](../../tests/seo.py), [PageParser.handle_endtag()](../../tests/seo.py), [PageParser.handle_data()](../../tests/seo.py).
-      - [test_seo.py](../../tests/test_seo.py) — once pruebas de [SeoChecks](../../tests/test_seo.py); detalles en [T-002 de iteración 8](iteration-8/visibilidad-en-buscadores.tasks.md#t-002).
-      - [browser-seo.js](../../tests/browser-seo.js) — callback `async(page)`, sin operaciones exportadas; 96 escenarios Edge.
-      - [public_seo.py](../../tests/public_seo.py) — [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); GET HTTPS anónimo de 17 archivos, con doce diferencias HTML.
-      - [site.css](../../docs/assets/site.css) y [language-switcher.js](../../docs/assets/language-switcher.js) — adaptación y selector comprobados; sin operaciones exportadas.
-
-
-  - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
-    - [T-002](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-002)
-      - [seguimiento-en-buscadores.md](iteration-9/seguimiento-en-buscadores.md) y [medicion-inicial.json](iteration-9/artifacts/medicion-inicial.json) — procedimiento y registro de URLs; sin operaciones ejecutables.
-    - [T-003](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-003)
-      - [browser-seo.js](../../tests/browser-seo.js) — callback `async(page)`, sin operaciones exportadas; 96 escenarios Edge.
-      - [public_seo.py](../../tests/public_seo.py) — [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); 17 respuestas HTTP 200 y doce diferencias HTML documentadas.
-
+  - [UC-002](iteration-10/portada-bilingue.plan.md#uc-002)
+    - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
+      - [Doce páginas de contenido](../../docs/index.html) y [SVG compartido](../../docs/assets/sencif-logo-dark.svg) — acceso al sitio conservado; sin operaciones públicas.
+    - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
+      - [Estado público en portada](../../docs/index.html), [portada española](../../docs/es/index.html), [mockup escritorio](../resources/landing-desktop.png) y [mockup móvil](../resources/landing-mobile.png) — acceso público indicado; sin operaciones públicas.
+    - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de REQ-001](iteration-10/portada-bilingue.tasks.md#t-003); enlaces y navegación comprobados.
 - [REQ-009](../project-definition.md#req-009)
   - [UC-001](iteration-4/independencia-agente-contexto.plan.md#uc-001)
     - [T-001](iteration-4/independencia-agente-contexto.tasks.md#t-001)
@@ -444,7 +307,7 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
   - [UC-004](iteration-9/identidad-y-seguimiento-en-buscadores.plan.md#uc-004)
     - [T-003](iteration-9/identidad-y-seguimiento-en-buscadores.tasks.md#t-003)
       - [browser-seo.js](../../tests/browser-seo.js) — callback `async(page)`, sin operaciones exportadas; 96 escenarios Edge.
-      - [public_seo.py](../../tests/public_seo.py) — [fetch()](../../tests/public_seo.py), [main()](../../tests/public_seo.py); GET HTTPS anónimo de 17 archivos. Las doce páginas HTML difieren del incremento local; sin publicación.
+      [docs/index.html](../../docs/index.html), [docs/how-it-works.html](../../docs/how-it-works.html), [docs/installation.html](../../docs/installation.html), [docs/structure.html](../../docs/structure.html), [docs/skills.html](../../docs/skills.html), [docs/examples.html](../../docs/examples.html), [docs/es/index.html](../../docs/es/index.html), [docs/es/como-funciona.html](../../docs/es/como-funciona.html), [docs/es/instalacion.html](../../docs/es/instalacion.html), [docs/es/estructura.html](../../docs/es/estructura.html), [docs/es/skills.html](../../docs/es/skills.html) y [docs/es/ejemplos.html](../../docs/es/ejemplos.html) y [SVG compartido](../../docs/assets/sencif-logo-dark.svg) — cabeceras bilingües verificadas; sin operaciones públicas.
       - [sitemap.xml](../../docs/sitemap.xml) y cuatro recursos estáticos — respuestas públicas coincidentes con las locales.
 
 

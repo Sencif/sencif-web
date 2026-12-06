@@ -1,0 +1,53 @@
+@startuml
+title T-003 · Ejecución de comprobaciones y regresión
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam sequenceArrowColor #087DF5
+skinparam actorBorderColor #081B36
+skinparam participantBorderColor #081B36
+skinparam participantBackgroundColor #F0F6FF
+
+actor "Agente" as Agent
+participant "Comprobador SEO\ncheck_site() · PageParser" as SEO [[../../../../tests/seo.py]]
+participant "Suite SeoChecks\n14 pruebas" as Tests [[../../../../tests/test_seo.py]]
+participant "Servidor local\ntranslate_path() · main()" as Preview [[../../../../tests/preview.py]]
+participant "Callback de navegador\nasync(page)" as Runner [[../../../../tests/browser-seo.js]]
+participant "Edge 158" as Browser
+participant "docs/index.html" as Home [[../../../../docs/index.html]]
+participant "docs/es/index.html" as HomeES [[../../../../docs/es/index.html]]
+participant "CSS compartido" as CSS [[../../../../docs/assets/site.css]]
+participant "SVG oscuro" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+participant "Icono aislado" as Icon [[../../../resources/brand/sencif-icon.svg]]
+participant "Favicon web" as Favicon [[../../../../docs/assets/favicon.ico]]
+
+Agent -> SEO : py -3 tests/seo.py
+SEO -> Home : descubre portada y recursos locales
+SEO -> HomeES : comprueba idioma y enlaces
+SEO -> Logo : valida la ruta compartida
+SEO --> Agent : SEO OK · 12 páginas
+Agent -> Tests : unittest discover -s tests -p test_*.py
+Tests -> SEO : ejercita validación y errores controlados
+Tests --> Agent : 14/14 pruebas correctas
+Agent -> Preview : inicia servidor en loopback
+Preview --> Agent : / y /sencif-web/ disponibles
+Agent -> Runner : playwright-cli run-code browser-seo.js
+Runner -> Browser : crea contextos Edge 158
+loop prefijo × JavaScript × ancho × seis pares de páginas
+  Browser -> Home : GET portada y rutas inglesas
+  Home --> Browser : HTML con alt="Sencif"
+  Browser -> HomeES : GET equivalentes españoles
+  HomeES --> Browser : HTML con lang="es"
+  Browser -> CSS : solicita estilos compartidos
+  Browser -> Logo : solicita SVG
+  Browser -> Favicon : solicita favicon
+  Browser --> Browser : idioma, teclado, enlaces y overflow
+end
+Runner --> Agent : 96 escenarios, sin errores
+Agent -> Browser : inspecciona las doce cabeceras y estado público
+Browser --> Agent : 12/12 nombres accesibles y recursos cargados
+Agent -> Icon : compara símbolo aislado con git HEAD
+Icon --> Agent : geometría y colores sin cambios
+Agent -> Favicon : compara ambos favicons con git HEAD
+Favicon --> Agent : favicons sin cambios
+Agent --> Agent : actualiza informe y mapa de código
+@enduml

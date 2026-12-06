@@ -1,0 +1,34 @@
+@startuml
+title T-001 · Carga de la marca en cabeceras bilingües
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam sequenceArrowColor #087DF5
+skinparam actorBorderColor #081B36
+skinparam participantBorderColor #081B36
+skinparam participantBackgroundColor #F0F6FF
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "docs/index.html" as EN [[../../../../docs/index.html]]
+participant "docs/es/index.html" as ES [[../../../../docs/es/index.html]]
+participant "docs/assets/site.css" as CSS [[../../../../docs/assets/site.css]]
+participant "docs/assets/sencif-logo-dark.svg" as Logo [[../../../../docs/assets/sencif-logo-dark.svg]]
+
+Visitor -> Browser : abre una página pública
+alt ruta inglesa
+  Browser -> EN : GET documento HTML
+  EN --> Browser : cabecera con img alt="Sencif"
+else ruta española
+  Browser -> ES : GET documento HTML
+  ES --> Browser : cabecera con img alt="Sencif"
+end
+Browser -> CSS : GET hoja enlazada por cada documento
+CSS --> Browser : reglas .brand y .brand img
+Browser -> Logo : GET recurso de la imagen
+Logo --> Browser : SVG con S gráfica, «encif», punto azul
+note right of Logo
+  role="img" y aria-label="Sencif".
+  El mismo patrón se usa en las doce rutas.
+end note
+Browser --> Visitor : presenta la identidad en el idioma de la ruta
+@enduml

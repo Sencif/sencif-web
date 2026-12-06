@@ -1,0 +1,79 @@
+@startuml
+title T-003 · Validación de marca, páginas y regresión
+left to right direction
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam ArrowColor #087DF5
+skinparam ComponentBorderColor #081B36
+skinparam ComponentBackgroundColor #F0F6FF
+skinparam PackageBorderColor #8094AD
+skinparam PackageBackgroundColor #F7FAFF
+
+package "Páginas públicas en inglés" as PagesEN {
+  component "docs/index.html" as ENHome [[../../../../docs/index.html]]
+  component "docs/how-it-works.html" as ENHow [[../../../../docs/how-it-works.html]]
+  component "docs/installation.html" as ENInstall [[../../../../docs/installation.html]]
+  component "docs/structure.html" as ENStructure [[../../../../docs/structure.html]]
+  component "docs/skills.html" as ENSkills [[../../../../docs/skills.html]]
+  component "docs/examples.html" as ENExamples [[../../../../docs/examples.html]]
+}
+package "Páginas públicas en español" as PagesES {
+  component "docs/es/index.html" as ESHome [[../../../../docs/es/index.html]]
+  component "docs/es/como-funciona.html" as ESHow [[../../../../docs/es/como-funciona.html]]
+  component "docs/es/instalacion.html" as ESInstall [[../../../../docs/es/instalacion.html]]
+  component "docs/es/estructura.html" as ESStructure [[../../../../docs/es/estructura.html]]
+  component "docs/es/skills.html" as ESSkills [[../../../../docs/es/skills.html]]
+  component "docs/es/ejemplos.html" as ESExamples [[../../../../docs/es/ejemplos.html]]
+}
+
+component "CSS compartido\n.brand · .brand img" as CSS [[../../../../docs/assets/site.css]]
+component "Selector de idioma\nlistener data-language-link" as Language [[../../../../docs/assets/language-switcher.js]]
+component "SVG oscuro servido\naria-label=\"Sencif\"" as WebLogo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "SVG claro de marca\nsencif-logo.svg" as LightSource [[../../../resources/brand/sencif-logo.svg]]
+component "SVG oscuro de marca\nsencif-logo-dark.svg" as DarkSource [[../../../resources/brand/sencif-logo-dark.svg]]
+component "Icono aislado\nsencif-icon.svg" as Icon [[../../../resources/brand/sencif-icon.svg]]
+component "Favicon web" as Favicon [[../../../../docs/assets/favicon.ico]]
+component "Mockup escritorio\n1440 × 2397 px" as Desktop [[../../../resources/landing-desktop.png]]
+component "Mockup móvil\n780 × 6564 px" as Mobile [[../../../resources/landing-mobile.png]]
+component "Guía de marca" as Guide [[../../../resources/brand/brand.md]]
+component "seo.py\nPageParser.__init__() · handle_starttag()\nhandle_endtag() · handle_data()\nload_pages() · check_site()\nwrite_sitemap() · main()" as SEO [[../../../../tests/seo.py]]
+component "test_seo.py\nSeoChecks · 14 pruebas" as UnitTests [[../../../../tests/test_seo.py]]
+component "browser-seo.js\ncallback async(page)" as BrowserCheck [[../../../../tests/browser-seo.js]]
+component "preview.py\nPreviewHandler.translate_path()\nmain()" as Preview [[../../../../tests/preview.py]]
+component "Informe de validación" as Report [[../portada-bilingue.validation.md]]
+
+PagesEN ..> CSS : enlazan estilos
+PagesES ..> CSS : enlazan estilos
+PagesEN ..> Language : selector compartido
+PagesES ..> Language : selector compartido
+PagesEN --> WebLogo : carga de imagen
+PagesES --> WebLogo : carga de imagen
+PagesEN --> Favicon : icono del navegador
+PagesES --> Favicon : icono del navegador
+LightSource ..> DarkSource : misma geometría del símbolo
+DarkSource ..> WebLogo : copia compartida del recurso
+Guide ..> LightSource : documenta
+Guide ..> DarkSource : documenta
+Desktop ..> WebLogo : referencia visual
+Mobile ..> WebLogo : referencia visual
+BrowserCheck --> Preview : navega en ambos prefijos
+BrowserCheck --> PagesEN : inspecciona seis rutas
+BrowserCheck --> PagesES : inspecciona seis rutas
+SEO ..> PagesEN : analiza HTML y enlaces
+SEO ..> PagesES : analiza HTML y enlaces
+UnitTests ..> SEO : ejercita reglas de validación
+Report ..> BrowserCheck : registra 96 escenarios
+Report ..> UnitTests : registra 14 pruebas
+Report ..> Desktop : registra comparación visual
+Report ..> Mobile : registra comparación visual
+
+note right of UnitTests
+  SeoChecks.setUp() · change() · assert_problem()\n  test_broken_fragment_and_resource() · test_current_site()\n  test_damaged_text_encoding() · test_duplicate_sitemap()\n  test_google_like_pages_still_require_content_metadata()\n  test_google_verification_preserved_outside_sitemap()\n  test_indexing_restrictions_and_generation_safety()\n  test_invalid_google_verification_blocks_sitemap_generation()\n  test_invalid_xml() · test_missing_description_and_wrong_language()\n  test_missing_primary_heading() · test_new_and_removed_pages_are_detected()\n  test_stale_sitemap_and_regeneration()\n  test_wrong_canonical_and_nonreciprocal_alternate()\nend note\n\nnote bottom of WebLogo
+  Las doce cabeceras incluyen alt="Sencif".
+  Las nueve rutas del símbolo y los degradados
+  coinciden con la geometría original.
+  El icono aislado y los favicons no cambian.
+end note
+@enduml

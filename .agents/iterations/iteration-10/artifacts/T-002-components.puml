@@ -1,0 +1,35 @@
+@startuml
+title T-002 · Mockups y guía de marca
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam ArrowColor #087DF5
+skinparam ComponentBorderColor #081B36
+skinparam ComponentBackgroundColor #F0F6FF
+
+component "docs/index.html\nportada inglesa" as Home [[../../../../docs/index.html]]
+component "CSS compartido" as CSS [[../../../../docs/assets/site.css]]
+component "SVG oscuro del sitio" as WebLogo [[../../../../docs/assets/sencif-logo-dark.svg]]
+component "SVG claro de marca" as LightLogo [[../../../resources/brand/sencif-logo.svg]]
+component "SVG oscuro de marca" as DarkLogo [[../../../resources/brand/sencif-logo-dark.svg]]
+component "Guía de marca\nbrand.md" as Guide [[../../../resources/brand/brand.md]]
+component "Mockup de escritorio\n1440 × 2397 px" as Desktop [[../../../resources/landing-desktop.png]]
+component "Mockup móvil\n780 × 6564 px" as Mobile [[../../../resources/landing-mobile.png]]
+component "Playwright CLI" as CLI <<herramienta local>>
+
+Home ..> CSS : hoja de estilo enlazada
+Home --> WebLogo : imagen compartida
+CLI ..> Home : representa la portada local
+CLI --> Desktop : captura corregida a tamaño original
+CLI --> Mobile : captura corregida a tamaño original
+Guide ..> LightLogo : documenta la variante clara
+Guide ..> DarkLogo : documenta la variante oscura
+DarkLogo ..> WebLogo : copia compartida del sitio
+
+note bottom of Desktop
+  Las capturas conservan la composición original.
+  Solo cambian la marca y el estado del repositorio.
+  Estos archivos no exponen operaciones públicas.
+end note
+@enduml

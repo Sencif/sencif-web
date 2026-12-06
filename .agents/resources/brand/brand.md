@@ -4,8 +4,9 @@ El concepto del logotipo fue aprobado por el responsable del proyecto. Los SVG s
 
 ## Recursos
 
-- `sencif-logo.svg`: símbolo y nombre en azul oscuro para fondos claros.
-- `sencif-logo-dark.svg`: mismo símbolo y nombre blanco para fondos oscuros.
+- `sencif-logo.svg`: símbolo S y nombre en azul oscuro para fondos claros. La S gráfica es la inicial, seguida por «encif» en minúsculas y el punto azul final.
+- `sencif-logo-dark.svg`: la misma composición y el mismo símbolo, con «encif» en blanco para fondos oscuros.
+- El nombre accesible completo de ambas variantes es «Sencif».
 - `sencif-icon.svg`: símbolo aislado.
 - `favicon.ico`: símbolo rasterizado en tamaños 16, 32, 48, 64, 128 y 256 px.
 
