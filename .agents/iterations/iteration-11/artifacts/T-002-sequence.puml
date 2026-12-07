@@ -1,0 +1,48 @@
+@startuml
+title T-002 · Validación local del botón GitHub
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam sequenceArrowColor #087DF5
+skinparam actorBorderColor #081B36
+skinparam participantBorderColor #081B36
+skinparam participantBackgroundColor #F0F6FF
+
+actor "Agente" as Agent
+participant "tests/preview.py" as Preview [[../../../../tests/preview.py]]
+participant "Playwright CLI" as CLI
+participant "tests/browser-github-stars.js" as BrowserTest [[../../../../tests/browser-github-stars.js]]
+participant "Navegador" as Browser
+participant "docs/assets/github-stars.js" as Stars [[../../../../docs/assets/github-stars.js]]
+participant "API de GitHub interceptada" as API
+participant "sessionStorage" as Storage
+participant "Python / unittest" as Python
+participant "tests/seo.py" as SEO [[../../../../tests/seo.py]]
+participant "tests/test_seo.py" as Regression [[../../../../tests/test_seo.py]]
+
+Agent -> Preview : inicia el servidor local en loopback
+Agent -> CLI : open URL local y run-code --filename
+CLI -> BrowserTest : ejecuta callback async(page)
+BrowserTest -> Browser : navega en inglés y español
+Browser -> Stars : ejecuta el contador
+Stars -> Storage : lee caché vigente o vencida
+alt caché vigente
+  Storage --> Stars : devuelve el recuento
+  BrowserTest -> Browser : comprueba que no se repite la petición
+else falta o caducó la caché
+  Stars -> API : fetch
+  alt respuesta válida
+    API --> Stars : recuento de estrellas
+    Stars -> Storage : guarda recuento y fecha
+  else respuesta inválida o fallo de red
+    API --> Stars : error o recuento inválido
+    Stars --> Browser : mantiene el contador oculto
+  end
+end
+BrowserTest -> Browser : comprueba enlace, idioma y menú con teclado
+Agent -> Python : ejecuta comprobaciones locales
+Python -> SEO : inventaría HTML, metadatos y enlaces
+SEO --> Python : resultados del sitio
+Python -> Regression : ejecuta casos de regresión SEO
+Regression --> Python : resultados de pruebas
+Python --> Agent : resultados de validación local
+@enduml

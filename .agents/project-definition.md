@@ -1,4 +1,4 @@
-# [Sencif Web] — Definición global del proyecto
+﻿# [Sencif Web] — Definición global del proyecto
 
 Este documento establece las normas transversales del proyecto. Las iteraciones deben respetarlo. Las rutas indicadas son relativas al directorio de este archivo, salvo indicación contraria.
 
@@ -131,6 +131,12 @@ Identificar expresamente la falta de acceso, los datos aún no disponibles, los 
 
 La validación comprobará que el procedimiento puede ejecutarse y que las consultas y evidencias disponibles permiten evaluar la evolución. Si faltan permisos, una publicación autorizada o datos externos, registrar el seguimiento como parcial y detallar lo pendiente. No exigir ni prometer una posición concreta, indexación inmediata o mejoras garantizadas para considerar operativos los mecanismos de seguimiento.
 
+<a id="req-012"></a>
+### REQ-012 — Acceso al repositorio y participación de la comunidad
+
+Incorporar en la cabecera de todas las páginas del sitio, tanto en inglés como en español, un botón de GitHub que enlace al repositorio oficial de Sencif: `https://github.com/Sencif/Sencif`. El botón mostrará dinámicamente el número de estrellas del repositorio para facilitar su descubrimiento y apoyar la participación de la comunidad.
+
+Integrar el botón con la identidad visual y la navegación existentes, adaptarlo a dispositivos móviles y cumplir los objetivos de accesibilidad establecidos en el apartado 4. Si el contador de estrellas no está disponible, el botón deberá seguir ofreciendo un enlace funcional al repositorio.
 ## 3. Conceptos principales
 
 - **Sencif:** framework que gobierna el desarrollo de software mediante intenciones e iteraciones asistidas por agentes de IA.
@@ -252,4 +258,8 @@ La primera release de Sencif ya está publicada y disponible en la sección de R
 Las futuras actualizaciones públicas requerirán autorización expresa del responsable del proyecto. Las comprobaciones de solo lectura sobre la web ya publicada, incluidas las necesarias para completar la validación pública de la iteración 8, pueden ejecutarse sin solicitar una nueva autorización de publicación. Antes de publicar actualizaciones se verificará la disponibilidad efectiva de los repositorios, los enlaces de descarga que se anuncien y los recursos públicos. No se inventarán URLs de versiones ni dominios.
 
 Los mecanismos de verificación para buscadores se limitarán a la URL o propiedad que el responsable pueda acreditar, sin presuponer control sobre el dominio compartido de GitHub Pages. Las cuentas y los permisos de las herramientas externas se gestionarán fuera del sitio; no se almacenarán credenciales ni secretos en el repositorio. La preparación de archivos o metadatos de verificación no acreditará por sí sola su activación en el servicio externo ni autorizará una actualización pública. Los resultados y las limitaciones del seguimiento de REQ-011 se conservarán en la documentación interna de la iteración correspondiente.
+
+
+
+
 

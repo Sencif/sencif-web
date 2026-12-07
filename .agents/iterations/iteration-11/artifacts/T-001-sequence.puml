@@ -1,0 +1,38 @@
+@startuml
+title T-001 · Carga y uso del contador de estrellas
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam sequenceArrowColor #087DF5
+skinparam actorBorderColor #081B36
+skinparam participantBorderColor #081B36
+skinparam participantBackgroundColor #F0F6FF
+
+actor "Persona visitante" as Visitor
+participant "Navegador" as Browser
+participant "Cabecera HTML pública" as Header [[../../../../docs/index.html]]
+participant "docs/assets/github-stars.js" as Stars [[../../../../docs/assets/github-stars.js]]
+participant "sessionStorage" as Storage
+participant "API pública de GitHub" as API
+
+Visitor -> Browser : abre una página en inglés o español
+Browser -> Header : GET documento HTML
+Header --> Browser : enlace oficial y contador oculto
+Browser -> Stars : ejecuta script defer al completar el análisis
+Stars -> Storage : getItem("sencif.github.stars")
+alt valor válido con antigüedad ≤ 10 minutos
+  Storage --> Stars : recuento y fecha
+  Stars -> Header : showCount(recuento)
+else sin valor vigente
+  Storage --> Stars : ausente, caducado o no legible
+  Stars -> API : fetch del recuento de estrellas
+  alt respuesta HTTP y recuento válido
+    API --> Stars : stargazers_count
+    Stars -> Header : showCount(recuento)
+    Stars -> Storage : setItem(recuento, fecha actual)
+  else error o respuesta inválida
+    API --> Stars : fallo o JSON sin entero válido
+    Stars -> Header : deja el contador oculto
+  end
+end
+Browser --> Visitor : cabecera conserva el enlace de GitHub
+@enduml

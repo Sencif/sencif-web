@@ -23,7 +23,10 @@ async (page) => {
           if (response.url().startsWith(origin) && response.status() >= 400)
             errors.push(response.status() + " " + response.url());
         });
-        tab.on("requestfailed", request => errors.push(request.url() + " " + request.failure()?.errorText));
+        tab.on("requestfailed", request => {
+          if (request.url() !== "https://api.github.com/repos/Sencif/Sencif")
+            errors.push(request.url() + " " + request.failure()?.errorText);
+        });
         const base = origin + prefix;
         const navigate = async (home, target) => {
           const response = await tab.goto(home);

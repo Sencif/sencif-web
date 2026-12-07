@@ -1,0 +1,35 @@
+@startuml
+title T-002 · Herramientas y componentes de validación
+left to right direction
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam ArrowColor #087DF5
+skinparam ComponentBorderColor #081B36
+skinparam ComponentBackgroundColor #F0F6FF
+skinparam PackageBorderColor #8094AD
+skinparam PackageBackgroundColor #F7FAFF
+
+component "tests/preview.py\nPreviewHandler.translate_path()\nmain()" as Preview [[../../../../tests/preview.py]]
+component "tests/browser-github-stars.js\ncallback async(page)" as BrowserChecks [[../../../../tests/browser-github-stars.js]]
+component "tests/seo.py\nPageParser · load_pages() · check_site()\nwrite_sitemap() · main()" as SEO [[../../../../tests/seo.py]]
+component "tests/test_seo.py\nSeoChecks regression cases" as Regression [[../../../../tests/test_seo.py]]
+component "docs/assets/github-stars.js" as Stars [[../../../../docs/assets/github-stars.js]]
+component "docs/index.html" as Page [[../../../../docs/index.html]]
+component "docs/assets/site.css" as CSS [[../../../../docs/assets/site.css]]
+component "Playwright CLI and browser" as Playwright
+component "Python 3 unittest runner" as Python
+
+Playwright --> Preview : opens local preview URL
+Playwright --> BrowserChecks : executes callback
+BrowserChecks --> Page : checks desktop/mobile header
+BrowserChecks --> Stars : exercises cache and API branches
+BrowserChecks --> CSS : inspects mobile menu presentation
+Python --> SEO : runs site inventory and links
+Python --> Regression : runs SEO regression cases
+note bottom of BrowserChecks
+  The test intercepts the public API endpoint to supply
+  deterministic valid, invalid and failed responses.
+end note
+@enduml

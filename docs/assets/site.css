@@ -178,7 +178,36 @@ summary:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding-left: 0.35rem;
+  min-height: 2.45rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid rgba(214, 231, 252, 0.4);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.nav-repository:hover {
+  border-color: var(--cyan);
+  background: rgba(0, 217, 239, 0.1);
+}
+
+.repository-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.12rem 0.38rem;
+  color: #ffe28a;
+  background: rgba(255, 226, 138, 0.1);
+  border: 1px solid rgba(255, 226, 138, 0.28);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 750;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.repository-stars[hidden] {
+  display: none;
 }
 
 .repository-tag {
