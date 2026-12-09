@@ -1,5 +1,7 @@
 # Mapa acumulado de código
 
+Iteración 12 revisada el 2026-12-09: comparación bilingüe con siete frameworks y 53 criterios; cinco tareas completadas, 112 escenarios de regresión, filtros y recorrido de 612 posiciones, 108 capturas revisadas y diez diagramas PlantUML/SVG. Véase la [validación local](iteration-12/comparacion-frameworks.validation.md). Se preserva la trazabilidad anterior.
+
 Iteración 10 revisada el 2026-12-06: T-001, T-002 y T-003 completadas; 12 páginas y 96 escenarios de navegador, 14 regresiones SEO y seis diagramas PlantUML generados. Véase la [validación](iteration-10/portada-bilingue.validation.md). Se preserva la trazabilidad anterior.
 
 Iteración 9 revisada el 2026-12-03: incremento técnico conforme, T-001, T-002, T-003 y T-005 completadas; dieciocho archivos públicos coincidentes con los locales. Ambos servicios configurados y consultados mediante capturas; T-004 parcial por lectura del sitemap en Google, inspecciones restantes y rendimiento en procesamiento. Véase la [validación](iteration-9/identidad-y-seguimiento-en-buscadores.validation.md). Se preserva la trazabilidad anterior.
@@ -194,14 +196,35 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
     - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
       - [Guía de marca](../resources/brand/brand.md), [mockup escritorio](../resources/landing-desktop.png) y [mockup móvil](../resources/landing-mobile.png) — identidad visual verificada; sin operaciones públicas.
     - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
-      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de REQ-001](iteration-10/portada-bilingue.tasks.md#t-003); regresión de marca completada.
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de iteración 10](iteration-10/portada-bilingue.tasks.md#t-003); regresión de marca completada.
   - [UC-002](iteration-10/portada-bilingue.plan.md#uc-002)
     - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
       - [Doce páginas de contenido](../../docs/index.html) y [logo compartido](../../docs/assets/sencif-logo-dark.svg) — marca accesible aplicada; sin operaciones públicas.
     - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
       - [Portadas](../../docs/index.html) y [docs/es/index.html](../../docs/es/index.html), [mockup escritorio](../resources/landing-desktop.png) y [mockup móvil](../resources/landing-mobile.png) — recursos y estado público verificados; sin operaciones públicas.
     - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
-      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de REQ-001](iteration-10/portada-bilingue.tasks.md#t-003); navegación pública comprobada localmente.
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de iteración 10](iteration-10/portada-bilingue.tasks.md#t-003); navegación pública comprobada localmente.
+  - [UC-001](iteration-12/comparacion-frameworks.plan.md#uc-001)
+    - [T-002](iteration-12/comparacion-frameworks.tasks.md#t-002)
+      - [comparison.html](../../docs/comparison.html), [es/comparacion.html](../../docs/es/comparacion.html) y [comparison.css](../../docs/assets/comparison.css) — contenido bilingüe estático y presentación; sin operaciones públicas.
+      - [render_comparison.py](../../tools/render_comparison.py) — [load_data()](../../tools/render_comparison.py), [render_page()](../../tools/render_comparison.py), [render_evidence()](../../tools/render_comparison.py) y [main()](../../tools/render_comparison.py); [datos de autoría](iteration-12/artifacts/comparison-data.json).
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [browser-comparison.js](../../tests/browser-comparison.js) y [browser-seo.js](../../tests/browser-seo.js) — callbacks `async(page)` sin operaciones exportadas; equivalencia, rutas y selector de idioma.
+      - [language-switcher.js](../../docs/assets/language-switcher.js) — listener privado reutilizado; [seo.py](../../tests/seo.py): [check_site()](../../tests/seo.py), [load_pages()](../../tests/seo.py).
+  - [UC-003](iteration-12/comparacion-frameworks.plan.md#uc-003)
+    - [T-002](iteration-12/comparacion-frameworks.tasks.md#t-002)
+      - [comparison.html](../../docs/comparison.html) y [es/comparacion.html](../../docs/es/comparacion.html) — alternas y selector equivalente; sin operaciones públicas.
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [browser-comparison.js](../../tests/browser-comparison.js), [browser-seo.js](../../tests/browser-seo.js) y [language-switcher.js](../../docs/assets/language-switcher.js) — elementos descritos en el caso anterior; sin operaciones exportadas.
+
+  - [UC-004](iteration-12/comparacion-frameworks.plan.md#uc-004)
+    - [T-005](iteration-12/comparacion-frameworks.tasks.md#t-005)
+      - [comparison.html](../../docs/comparison.html), [es/comparacion.html](../../docs/es/comparacion.html) y [comparison.css](../../docs/assets/comparison.css) — región amplia, encabezados y criterios persistentes, instrucciones bilingües; sin operaciones públicas.
+      - [render_comparison.py](../../tools/render_comparison.py) — [render_page()](../../tools/render_comparison.py); restantes operaciones de autoría bajo la misma tarea de [REQ-013](../project-definition.md#req-013).
+      - [comparison.js](../../docs/assets/comparison.js) — IIFE y `update()` privada, sin exports; restablece el desplazamiento al origen.
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [browser-comparison-scroll.js](../../tests/browser-comparison-scroll.js) y [browser-comparison.js](../../tests/browser-comparison.js) — callbacks sin exports; recorridos bilingües, foco, teclado, rueda, tacto y consulta sin JavaScript.
+
 - [REQ-008](../project-definition.md#req-008)
   - [UC-002](iteration-10/portada-bilingue.plan.md#uc-002)
     - [T-001](iteration-10/portada-bilingue.tasks.md#t-001)
@@ -209,7 +232,15 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
     - [T-002](iteration-10/portada-bilingue.tasks.md#t-002)
       - [Estado público en portada](../../docs/index.html), [portada española](../../docs/es/index.html), [mockup escritorio](../resources/landing-desktop.png) y [mockup móvil](../resources/landing-mobile.png) — acceso público indicado; sin operaciones públicas.
     - [T-003](iteration-10/portada-bilingue.tasks.md#t-003)
-      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de REQ-001](iteration-10/portada-bilingue.tasks.md#t-003); enlaces y navegación comprobados.
+      - [seo.py](../../tests/seo.py), [test_seo.py](../../tests/test_seo.py), [browser-seo.js](../../tests/browser-seo.js) y [preview.py](../../tests/preview.py) — módulos y operaciones de [T-003 de iteración 10](iteration-10/portada-bilingue.tasks.md#t-003); enlaces y navegación comprobados.
+  - [UC-003](iteration-12/comparacion-frameworks.plan.md#uc-003)
+    - [T-002](iteration-12/comparacion-frameworks.tasks.md#t-002)
+      - [comparison.html](../../docs/comparison.html) y [es/comparacion.html](../../docs/es/comparacion.html) — páginas especializadas enlazables; sin operaciones públicas.
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [index.html](../../docs/index.html), [how-it-works.html](../../docs/how-it-works.html), [structure.html](../../docs/structure.html), [skills.html](../../docs/skills.html), [installation.html](../../docs/installation.html), [examples.html](../../docs/examples.html), [es/index.html](../../docs/es/index.html), [como-funciona.html](../../docs/es/como-funciona.html), [estructura.html](../../docs/es/estructura.html), [es/skills.html](../../docs/es/skills.html), [instalacion.html](../../docs/es/instalacion.html) y [ejemplos.html](../../docs/es/ejemplos.html) — acceso desktop y móvil; sin operaciones públicas.
+      - [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js) y [sitemap.xml](../../docs/sitemap.xml) — presentación, cambio de idioma y URLs; sin operaciones exportadas.
+      - [browser-comparison.js](../../tests/browser-comparison.js) y [browser-seo.js](../../tests/browser-seo.js) — callbacks sin exports; [preview.py](../../tests/preview.py): [main()](../../tests/preview.py), [PreviewHandler.translate_path()](../../tests/preview.py).
+
 - [REQ-009](../project-definition.md#req-009)
   - [UC-001](iteration-4/independencia-agente-contexto.plan.md#uc-001)
     - [T-001](iteration-4/independencia-agente-contexto.tasks.md#t-001)
@@ -352,3 +383,38 @@ Revisado al cerrar la iteración 8 el 2026-12-02: se incorpora el comprobador HT
       - [preview.py](../../tests/preview.py) — [PreviewHandler.translate_path()](../../tests/preview.py), [main()](../../tests/preview.py).
       - [seo.py](../../tests/seo.py) — [PageParser.__init__()](../../tests/seo.py), [PageParser.handle_starttag()](../../tests/seo.py), [PageParser.handle_endtag()](../../tests/seo.py), [PageParser.handle_data()](../../tests/seo.py), [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py) y [main()](../../tests/seo.py).
       - [test_seo.py](../../tests/test_seo.py) — `SeoChecks`: [setUp()](../../tests/test_seo.py), [change()](../../tests/test_seo.py), [assert_problem()](../../tests/test_seo.py), [test_broken_fragment_and_resource()](../../tests/test_seo.py), [test_current_site()](../../tests/test_seo.py), [test_damaged_text_encoding()](../../tests/test_seo.py), [test_duplicate_sitemap()](../../tests/test_seo.py), [test_google_like_pages_still_require_content_metadata()](../../tests/test_seo.py), [test_google_verification_preserved_outside_sitemap()](../../tests/test_seo.py), [test_indexing_restrictions_and_generation_safety()](../../tests/test_seo.py), [test_invalid_google_verification_blocks_sitemap_generation()](../../tests/test_seo.py), [test_invalid_xml()](../../tests/test_seo.py), [test_missing_description_and_wrong_language()](../../tests/test_seo.py), [test_missing_primary_heading()](../../tests/test_seo.py), [test_new_and_removed_pages_are_detected()](../../tests/test_seo.py), [test_stale_sitemap_and_regeneration()](../../tests/test_seo.py) y [test_wrong_canonical_and_nonreciprocal_alternate()](../../tests/test_seo.py).
+
+- [REQ-013](../project-definition.md#req-013)
+  - [UC-001](iteration-12/comparacion-frameworks.plan.md#uc-001)
+    - [T-001](iteration-12/comparacion-frameworks.tasks.md#t-001)
+      - [comparison-data.json](iteration-12/artifacts/comparison-data.json), [referencias confirmadas](iteration-12/artifacts/version-verification.json) y [registro de evidencias](iteration-12/artifacts/comparativa-frameworks-evidencias.md) — contenido documental, sin operaciones ejecutables.
+      - [render_comparison.py](../../tools/render_comparison.py) — [load_data()](../../tools/render_comparison.py), [render_evidence()](../../tools/render_comparison.py), [main()](../../tools/render_comparison.py).
+    - [T-002](iteration-12/comparacion-frameworks.tasks.md#t-002)
+      - [comparison.html](../../docs/comparison.html) y [es/comparacion.html](../../docs/es/comparacion.html) — tabla, metodología y fuentes; [comparison.css](../../docs/assets/comparison.css) y [site.css](../../docs/assets/site.css); sin operaciones públicas.
+      - [render_comparison.py](../../tools/render_comparison.py) — [render_page()](../../tools/render_comparison.py), además de las operaciones de T-001; [skills.html](../../docs/skills.html) y [es/skills.html](../../docs/es/skills.html), cabecera y pie reutilizados.
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [browser-comparison.js](../../tests/browser-comparison.js) y [browser-seo.js](../../tests/browser-seo.js) — callbacks `async(page)` sin exports; [procedimiento](../../tests/README.md).
+      - [browser-github-stars.js](../../tests/browser-github-stars.js) — callback sin exports; seis escenarios de regresión de cabecera.
+      - [preview.py](../../tests/preview.py) — [main()](../../tests/preview.py), [PreviewHandler.translate_path()](../../tests/preview.py).
+      - [seo.py](../../tests/seo.py) — [main()](../../tests/seo.py), [load_pages()](../../tests/seo.py), [check_site()](../../tests/seo.py), [write_sitemap()](../../tests/seo.py), [PageParser.__init__()](../../tests/seo.py), [PageParser.handle_starttag()](../../tests/seo.py), [PageParser.handle_endtag()](../../tests/seo.py), [PageParser.handle_data()](../../tests/seo.py).
+      - [SeoChecks](../../tests/test_seo.py) — operaciones públicas del inventario de [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004); misma suite enlazada bajo [REQ-012](../project-definition.md#req-012), sin cambios de implementación.
+      - [sitemap.xml](../../docs/sitemap.xml) — inventario actualizado a catorce páginas; sin operaciones públicas.
+  - [UC-002](iteration-12/comparacion-frameworks.plan.md#uc-002)
+    - [T-003](iteration-12/comparacion-frameworks.tasks.md#t-003)
+      - [comparison.js](../../docs/assets/comparison.js) — IIFE y `update()` privada, sin operaciones exportadas; [comparison.html](../../docs/comparison.html), [es/comparacion.html](../../docs/es/comparacion.html) y [comparison.css](../../docs/assets/comparison.css), contrato y presentación.
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [browser-comparison.js](../../tests/browser-comparison.js) — callback sin exports; comprueba selección, reinicio, categorías, estados y comparación de códigos de resultado.
+    - [T-005](iteration-12/comparacion-frameworks.tasks.md#t-005)
+      - [comparison.js](../../docs/assets/comparison.js), [comparison.css](../../docs/assets/comparison.css), [comparison.html](../../docs/comparison.html) y [es/comparacion.html](../../docs/es/comparacion.html) — mismos elementos del recorrido amplio; sin operaciones públicas exportadas.
+  - [UC-003](iteration-12/comparacion-frameworks.plan.md#uc-003)
+    - [T-002](iteration-12/comparacion-frameworks.tasks.md#t-002)
+      - [comparison.html](../../docs/comparison.html) y [es/comparacion.html](../../docs/es/comparacion.html) — rutas y navegación equivalentes; sin operaciones públicas.
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [Catorce cabeceras públicas](iteration-12/comparacion-frameworks.tasks.md#t-004), [site.css](../../docs/assets/site.css), [language-switcher.js](../../docs/assets/language-switcher.js) y [sitemap.xml](../../docs/sitemap.xml) — elementos de navegación ya enlazados bajo [REQ-008](../project-definition.md#req-008); sin operaciones exportadas.
+  - [UC-004](iteration-12/comparacion-frameworks.plan.md#uc-004)
+    - [T-005](iteration-12/comparacion-frameworks.tasks.md#t-005)
+      - [comparison.html](../../docs/comparison.html) y [es/comparacion.html](../../docs/es/comparacion.html) — tabla semántica y región enfocable; [comparison.css](../../docs/assets/comparison.css) — ancho, altura y elementos sticky; sin operaciones públicas.
+      - [comparison.js](../../docs/assets/comparison.js) — IIFE y `update()` privada, sin exports; contrato de filtros y reinicio del desplazamiento.
+      - [render_comparison.py](../../tools/render_comparison.py) — [load_data()](../../tools/render_comparison.py), [render_page()](../../tools/render_comparison.py), [render_evidence()](../../tools/render_comparison.py) y [main()](../../tools/render_comparison.py).
+    - [T-004](iteration-12/comparacion-frameworks.tasks.md#t-004)
+      - [browser-comparison-scroll.js](../../tests/browser-comparison-scroll.js), [browser-comparison.js](../../tests/browser-comparison.js) y [tests/README.md](../../tests/README.md) — callbacks sin exports y procedimiento; recorridos, interacciones y evidencia visual.

@@ -1,0 +1,64 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-004 · Navegación y validación del incremento
+left to right direction
+component "Navegación bilingüe" {
+  rectangle "Doce páginas existentes\nRepresentante: docs/index.html\nEnlace desktop y móvil a comparación" as NavEN [[../../../../docs/index.html]]
+  rectangle "Representante: docs/es/index.html\nRutas locales en español" as NavES [[../../../../docs/es/index.html]]
+  rectangle "how-it-works.html" as HowEN [[../../../../docs/how-it-works.html]]
+  rectangle "installation.html" as InstallEN [[../../../../docs/installation.html]]
+  rectangle "structure.html" as StructureEN [[../../../../docs/structure.html]]
+  rectangle "skills.html" as SkillsEN [[../../../../docs/skills.html]]
+  rectangle "examples.html" as ExamplesEN [[../../../../docs/examples.html]]
+  rectangle "es/como-funciona.html" as HowES [[../../../../docs/es/como-funciona.html]]
+  rectangle "es/instalacion.html" as InstallES [[../../../../docs/es/instalacion.html]]
+  rectangle "es/estructura.html" as StructureES [[../../../../docs/es/estructura.html]]
+  rectangle "es/skills.html" as SkillsES [[../../../../docs/es/skills.html]]
+  rectangle "es/ejemplos.html" as ExamplesES [[../../../../docs/es/ejemplos.html]]
+  rectangle "comparison.html" as EN [[../../../../docs/comparison.html]]
+  rectangle "es/comparacion.html" as ES [[../../../../docs/es/comparacion.html]]
+  rectangle "language-switcher.js\nListener privado; conserva fragmento\nSin operaciones exportadas" as Lang [[../../../../docs/assets/language-switcher.js]]
+  rectangle "site.css\nNavegación móvil hasta 1240 px" as CSS [[../../../../docs/assets/site.css]]
+  artifact "sitemap.xml\n14 URLs públicas" as Sitemap [[../../../../docs/sitemap.xml]]
+}
+component "Herramientas locales" {
+  rectangle "preview.py\nmain()\nPreviewHandler.translate_path()" as Preview [[../../../../tests/preview.py]]
+  rectangle "browser-comparison.js\nCallback async(page); sin exports\nFiltros, teclado, idiomas, anchos y sin JS" as Specific [[../../../../tests/browser-comparison.js]]
+  rectangle "browser-comparison-scroll.js\nCallback async(page); sin exports\nSeis resoluciones por idioma; nueve posiciones\nFiltros, teclado, rueda, tacto y capturas\nRecorrido adicional sin JavaScript" as Scroll [[../../../../tests/browser-comparison-scroll.js]]
+  rectangle "browser-seo.js\nCallback async(page); sin exports\n112 escenarios" as General [[../../../../tests/browser-seo.js]]
+  rectangle "browser-github-stars.js\nCallback async(page); sin exports\nSeis escenarios de regresión" as StarsTest [[../../../../tests/browser-github-stars.js]]
+  rectangle "seo.py\nmain() · load_pages() · check_site()\nwrite_sitemap()\nPageParser.__init__(), handle_starttag(),\nhandle_endtag(), handle_data()" as SEO [[../../../../tests/seo.py]]
+  rectangle "test_seo.py\nSeoChecks: setUp(), change(), assert_problem()\ntest_current_site()\ntest_google_verification_preserved_outside_sitemap()\ntest_invalid_google_verification_blocks_sitemap_generation()\ntest_google_like_pages_still_require_content_metadata()\ntest_broken_fragment_and_resource()\ntest_missing_description_and_wrong_language()\ntest_wrong_canonical_and_nonreciprocal_alternate()\ntest_indexing_restrictions_and_generation_safety()\ntest_stale_sitemap_and_regeneration()\ntest_duplicate_sitemap()\ntest_new_and_removed_pages_are_detected()\ntest_invalid_xml()\ntest_missing_primary_heading()\ntest_damaged_text_encoding()" as Tests [[../../../../tests/test_seo.py]]
+}
+NavEN --> EN : enlace HTML
+NavES --> ES : enlace HTML
+HowEN --> EN : enlace HTML
+InstallEN --> EN : enlace HTML
+StructureEN --> EN : enlace HTML
+SkillsEN --> EN : enlace HTML
+ExamplesEN --> EN : enlace HTML
+HowES --> ES : enlace HTML
+InstallES --> ES : enlace HTML
+StructureES --> ES : enlace HTML
+SkillsES --> ES : enlace HTML
+ExamplesES --> ES : enlace HTML
+EN --> ES : enlace alterno de idioma
+ES --> EN : enlace alterno de idioma
+EN ..> Lang : script compartido
+ES ..> Lang : script compartido
+NavEN ..> CSS : estilos de cabecera
+NavES ..> CSS : estilos de cabecera
+Specific --> Preview : navegación HTTP de prueba
+Scroll --> Preview : recorrido combinado e interacciones locales
+General --> Preview : navegación HTTP de regresión
+StarsTest --> Preview : verifica cabeceras, caché y fallback
+SEO --> EN : load_pages() y check_site()
+SEO --> ES : load_pages() y check_site()
+SEO --> Sitemap : write_sitemap(): genera; check_site(): comprueba
+Tests --> SEO : check_site() sobre copias temporales
+@enduml
+

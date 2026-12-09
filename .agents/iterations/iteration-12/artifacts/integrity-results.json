@@ -1,0 +1,27 @@
+{
+  "reviewed": "2026-12-09",
+  "criteria": 53,
+  "cells": 371,
+  "sourceFiles": 74,
+  "insufficientEvidence": 118,
+  "extensionProbe": "8 frameworks / 54 criteria / 432 cells in both languages; source unchanged",
+  "validSVGs": 10,
+  "relativeSVGLinks": 76,
+  "validMarkdownLinks": 1107,
+  "contrastRatios": {
+    "#125b46/#e9f7f0": 7.29,
+    "#6b4400/#fff5db": 7.89,
+    "#354a67/#edf2f8": 8.02,
+    "#0067cc/#ffffff": 5.51,
+    "#ffffff/#0067cc": 5.51
+  },
+  "browserCheckGroups": 18,
+  "browserRegressionScenarios": 112,
+  "seoUnitTestsPassed": 14,
+  "githubHeaderRegressionScenarios": 6,
+  "scope": "Local validation in Microsoft Edge 158.0.4370.61; no publication, cross-engine claim or empirical framework benchmark",
+  "scrollViewportConfigurations": 12,
+  "scrollCheckedPositions": 612,
+  "scrollScreenshots": 108,
+  "noJavaScriptScrollConfigurations": 8
+}

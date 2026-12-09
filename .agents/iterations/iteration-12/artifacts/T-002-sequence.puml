@@ -1,0 +1,54 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-002 · Autoría y lectura sin compilación del sitio
+actor "Agente" as Agent
+participant "render_comparison.py" as Render [[../../../../tools/render_comparison.py]]
+participant "comparison-data.json" as Data [[./comparison-data.json]]
+participant "skills.html\nCabecera y pie" as ChromeEN [[../../../../docs/skills.html]]
+participant "es/skills.html\nCabecera y pie" as ChromeES [[../../../../docs/es/skills.html]]
+participant "comparison.html" as PagesEN [[../../../../docs/comparison.html]]
+participant "es/comparacion.html" as PagesES [[../../../../docs/es/comparacion.html]]
+actor "Visitante" as Visitor
+participant "Servidor estático" as Server
+participant "Navegador" as Browser
+participant "comparison.css" as CSS [[../../../../docs/assets/comparison.css]]
+Agent -> Render : main()
+Render -> Render : load_data()
+Render -> Data : lee JSON revisado
+Data --> Render : datos
+loop en, es
+  Render -> Render : render_page(data, lang)
+  alt inglés
+    Render -> ChromeEN : lee cabecera y pie existentes
+    ChromeEN --> Render : marcado HTML
+    Render -> PagesEN : main(): escribe HTML completo
+  else español
+    Render -> ChromeES : lee cabecera y pie existentes
+    ChromeES --> Render : marcado HTML
+    Render -> PagesES : main(): escribe HTML completo
+  end
+end
+Visitor -> Browser : abre comparación
+Browser -> Server : GET HTML
+alt inglés
+  Server -> PagesEN : lee documento estático
+  PagesEN --> Server : tabla, metodología y fuentes
+else español
+  Server -> PagesES : lee documento estático
+  PagesES --> Server : tabla, metodología y fuentes
+end
+Server --> Browser : HTML
+Browser -> Server : GET comparison.css y site.css
+Server -> CSS : lee estilos
+CSS --> Browser : presentación
+alt JavaScript desactivado
+  Browser --> Visitor : tabla completa, enlaces y metodología
+else JavaScript activado
+  Browser --> Visitor : contenido completo; filtros se activan
+end
+@enduml
+

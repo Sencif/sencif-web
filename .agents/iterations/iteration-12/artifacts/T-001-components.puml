@@ -1,0 +1,26 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-001 · Evidencia documental y referencias oficiales
+left to right direction
+component "Autoría del registro" {
+  rectangle "tools/render_comparison.py\nmain() · load_data() · render_evidence()" as Author [[../../../../tools/render_comparison.py]]
+}
+component "Datos revisados" {
+  artifact "comparison-data.json\nframeworks: version, commit, reviewed\ncriteria: scope, cells\ncells: result, note, sources" as Data [[./comparison-data.json]]
+  artifact "version-verification.json\nrelease, tag, published, commit" as Versions [[./version-verification.json]]
+}
+component "Registro de investigación" {
+  artifact "comparativa-frameworks-evidencias.md\nUna entrada fechada por celda\nJustificación, límites y URL oficial" as Record [[./comparativa-frameworks-evidencias.md]]
+}
+cloud "Fuentes oficiales de GitHub\nreleases, commits y archivos versionados" as Official
+Author --> Data : load_data(): lee JSON
+Author --> Record : render_evidence(): genera contenido\nmain(): escribe el registro
+Data ..> Official : URLs de referencia; sin consulta en ejecución
+Versions ..> Official : procedencia de la verificación
+Record ..> Data : representa las mismas valoraciones
+@enduml
+

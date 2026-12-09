@@ -1,0 +1,36 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-001 · Investigación y registro de cada celda
+actor "Agente" as Agent
+participant "Conector GitHub (solo lectura)" as GitHub
+database "Fuentes oficiales\nreleases, commits y archivos" as Official
+participant "comparison-data.json" as Data [[./comparison-data.json]]
+participant "version-verification.json" as Versions [[./version-verification.json]]
+participant "render_comparison.py" as Render [[../../../../tools/render_comparison.py]]
+participant "comparativa-frameworks-evidencias.md" as Record [[./comparativa-frameworks-evidencias.md]]
+Agent -> GitHub : consulta release, commit, árbol y documentos
+GitHub -> Official : GET en la referencia exacta
+Official --> GitHub : metadatos y archivos
+GitHub --> Agent : contenido y SHA de blob
+Agent -> Versions : registra versiones confirmadas y consulta
+loop cada criterio y framework
+  Agent -> Agent : contrasta alcance, hecho y limitación
+  alt mecanismo establecido en la fuente
+    Agent -> Data : registra resultado y condición
+  else evidencia insuficiente
+    Agent -> Data : registra U sin deducir ausencia
+  end
+end
+Agent -> Render : main()
+Render -> Render : load_data()
+Render -> Data : lee y valida celdas y fuentes
+Data --> Render : datos revisados
+Render -> Render : render_evidence(data)
+Render -> Record : escribe entrada por celda
+Render --> Agent : resultado de generación
+@enduml
+

@@ -1,0 +1,41 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-003 · Selección y filtrado por resultados
+actor "Visitante" as Visitor
+participant "Navegador / DOM\ncomparison.html" as DOM [[../../../../docs/comparison.html]]
+participant "comparison.js" as Script [[../../../../docs/assets/comparison.js]]
+participant "comparison.css" as CSS [[../../../../docs/assets/comparison.css]]
+DOM -> Script : ejecuta IIFE diferida
+Script -> DOM : localiza tabla, formulario y mensajes
+Script -> DOM : form.reset(); escucha change y click
+Script -> Script : update() privada
+Script -> DOM : muestra controles
+Visitor -> DOM : selecciona frameworks o categorías
+DOM -> Script : evento change
+Script -> Script : update(): obtiene selección y data-result
+alt cero frameworks
+  Script -> DOM : oculta filas; mensaje de selección
+else un framework
+  Script -> DOM : muestra su columna; desactiva y limpia diferencias
+else dos o más
+  alt diferencias activado
+    Script -> Script : Set(resultados).size > 1
+    Script -> DOM : muestra únicamente filas con resultados distintos
+  else comparación completa
+    Script -> DOM : muestra filas de categorías seleccionadas
+  end
+end
+Script -> DOM : actualiza role=status, hidden y --framework-count
+note over DOM,CSS : El navegador aplica los estilos según los atributos del DOM.
+Visitor -> DOM : pulsa Restablecer
+DOM -> Script : evento click
+Script -> DOM : form.reset()
+Script -> Script : update()
+Script -> DOM : siete frameworks y categorías; diferencias apagado
+Script -> DOM : scrollLeft = 0; scrollTop = 0
+@enduml
+

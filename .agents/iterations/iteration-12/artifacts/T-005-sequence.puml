@@ -1,0 +1,46 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam ArrowColor #087DF5
+title T-005 · Desplazamiento nativo y filtros
+actor "Visitante" as User
+participant "Navegador" as Browser
+participant "Servidor estático" as Server
+participant "comparison.html" as EN [[../../../../docs/comparison.html]]
+participant "es/comparacion.html" as ES [[../../../../docs/es/comparacion.html]]
+participant "comparison.css" as CSS [[../../../../docs/assets/comparison.css]]
+participant "comparison.js" as JS [[../../../../docs/assets/comparison.js]]
+User -> Browser : abre comparación en su idioma
+Browser -> Server : GET documento HTML
+alt inglés
+  Server -> EN : lee documento
+  EN --> Server : tabla y región identificada
+else español
+  Server -> ES : lee documento
+  ES --> Server : contenido equivalente
+end
+Server --> Browser : HTML estático
+Browser -> Server : GET comparison.css y recursos compartidos
+Server -> CSS : lee estilos
+CSS --> Browser : reglas de anchura, altura, sticky y foco
+Browser --> User : región amplia dentro de la ventana
+loop inicio, mitad y final; primera hasta última columna
+  User -> Browser : rueda, barras, flechas/PageDown o gesto táctil
+  Browser -> Browser : desplaza región; conserva encabezado y criterio
+  Browser --> User : resultados y fuentes accesibles
+end
+alt JavaScript disponible
+  Browser -> JS : inicializa IIFE y escucha change/click
+  User -> Browser : selecciona frameworks/categorías/diferencias o reinicia
+  Browser -> JS : change o click
+  JS -> JS : update() privada
+  JS -> Browser : hidden y framework-count; estado localizado
+  opt restablecer filtros
+    JS -> Browser : scrollLeft = 0; scrollTop = 0
+  end
+  Browser -> Browser : recalcula tabla y límites del desplazamiento nativo
+  Browser --> User : misma consulta con filtros aplicados
+else sin JavaScript
+  Browser --> User : siete frameworks y 53 criterios; controles ocultos
+end
+@enduml

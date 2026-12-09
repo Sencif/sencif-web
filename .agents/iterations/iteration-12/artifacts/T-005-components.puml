@@ -1,0 +1,39 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-005 · Consulta de una matriz amplia
+left to right direction
+component "Documentos estáticos" {
+  rectangle "comparison.html\nRegión semántica con tabindex=0\nTabla, thead, scope=row, versiones y fuentes" as EN [[../../../../docs/comparison.html]]
+  rectangle "es/comparacion.html\nMismos datos y estructura en español" as ES [[../../../../docs/es/comparacion.html]]
+}
+component "Presentación" {
+  rectangle "comparison.css\n.comparison-matrix-shell: ancho de ventana con márgenes\n.comparison-table-region: overflow y max-height\nthead th: sticky top; scope=row: sticky left\nIntersección con z-index y fondos opacos\nVariables criterion-width y framework-width\nSin operaciones públicas" as CSS [[../../../../docs/assets/comparison.css]]
+  rectangle "site.css\nCabecera del sitio y estilos compartidos\nSin operaciones públicas" as Site [[../../../../docs/assets/site.css]]
+}
+component "Comportamiento progresivo" {
+  rectangle "comparison.js\nIIFE; update() privada, sin exports\nOculta filas y columnas, ajusta framework-count\nNo coordina el desplazamiento: es nativo" as JS [[../../../../docs/assets/comparison.js]]
+}
+component "Autoría opcional" {
+  rectangle "render_comparison.py\nload_data(), render_page(), render_evidence(), main()\nGenera región ancha e instrucciones bilingües" as Render [[../../../../tools/render_comparison.py]]
+  artifact "comparison-data.json\nframeworks, categories, criteria, sources\nDatos conservados" as Data [[./comparison-data.json]]
+}
+EN ..> CSS : stylesheet
+ES ..> CSS : stylesheet
+EN ..> Site : stylesheet
+ES ..> Site : stylesheet
+EN ..> JS : script defer opcional
+ES ..> JS : script defer opcional
+JS --> EN : DOM: hidden, estado y framework-count
+JS --> ES : DOM: mismo contrato
+Render --> Data : load_data(): lee y valida
+Render --> EN : main(): escribe render_page(data, en)
+Render --> ES : main(): escribe render_page(data, es)
+note bottom of CSS
+  Teclado, barras y tacto desplazan la región del navegador.
+  La tabla y los elementos sticky funcionan sin JavaScript.
+end note
+@enduml

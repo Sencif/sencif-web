@@ -1,0 +1,62 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-004 · Comprobaciones locales y trazabilidad
+actor "Agente" as Agent
+participant "preview.py" as Preview [[../../../../tests/preview.py]]
+participant "Playwright CLI" as CLI
+participant "browser-comparison.js" as Specific [[../../../../tests/browser-comparison.js]]
+participant "browser-comparison-scroll.js" as Scroll [[../../../../tests/browser-comparison-scroll.js]]
+participant "browser-seo.js" as General [[../../../../tests/browser-seo.js]]
+participant "browser-github-stars.js" as StarsTest [[../../../../tests/browser-github-stars.js]]
+participant "Navegador local" as Browser
+participant "comparison.html" as PagesEN [[../../../../docs/comparison.html]]
+participant "es/comparacion.html" as PagesES [[../../../../docs/es/comparacion.html]]
+participant "language-switcher.js" as Lang [[../../../../docs/assets/language-switcher.js]]
+participant "seo.py" as SEO [[../../../../tests/seo.py]]
+participant "test_seo.py" as Tests [[../../../../tests/test_seo.py]]
+participant "Validación y mapa acumulado" as Record [[../comparacion-frameworks.validation.md]]
+Agent -> Preview : main(): sirve / y /sencif-web/
+Agent -> CLI : run-code --filename
+CLI -> Specific : callback async(page)
+Specific -> Browser : selecciona cero, uno y varios; reinicia
+Browser -> PagesEN : carga HTML inglés y recursos locales
+Browser -> PagesES : carga HTML español y recursos locales
+Specific -> Browser : comprueba categorías, diferencias y teclado
+Specific -> Browser : diez anchos y contenido sin JavaScript
+Browser -> Lang : clic en selector de idioma
+Lang -> Browser : conserva fragmento al navegar
+Browser -> PagesES : carga versión española equivalente
+Specific --> CLI : resultados y capturas
+CLI -> Scroll : callback async(page)
+loop ambos idiomas y seis resoluciones
+  Scroll -> Browser : recorre nueve posiciones con todos los filtros
+  Scroll -> Browser : repite con selección individual, múltiple, categorías/diferencias y reinicio
+  Scroll -> Browser : teclado y foco; rueda o gestos táctiles CDP
+  Browser --> Scroll : geometría, hit testing y capturas
+end
+Scroll -> Browser : recorre sin JavaScript, ambos idiomas y bases
+Scroll --> CLI : resultados y 108 capturas de posiciones
+Agent -> Agent : abre capturas y revisa legibilidad y acceso
+CLI -> General : callback async(page)
+General -> Browser : recorre 112 escenarios
+General --> CLI : resultados de regresión
+CLI -> StarsTest : callback async(page) en sesión limpia
+StarsTest -> Browser : comprueba caché, contador, menú y fallback
+StarsTest --> CLI : seis escenarios de regresión de cabecera
+Agent -> SEO : main(): check_site()
+SEO --> Agent : metadatos, rutas, alternas y sitemap
+Agent -> Tests : ejecuta suite unittest
+Tests -> SEO : check_site() y write_sitemap() en copias
+Tests --> Agent : catorce regresiones
+Agent -> Record : registra resultados, límites y participación
+note over Agent,Record
+  PlantUML genera los diez SVG.
+  Se verifican XML, enlaces relativos y correspondencia documental.
+  No se modifica el alojamiento público.
+end note
+@enduml
+

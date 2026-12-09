@@ -1640,7 +1640,7 @@ summary:focus-visible {
 
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1240px) {
   .desktop-nav {
     display: none;
   }

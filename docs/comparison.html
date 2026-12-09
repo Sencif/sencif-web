@@ -1,0 +1,1789 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b36">
+  <title>Compare AI-agent software development frameworks — Sencif</title>
+  <meta name="description" content="Compare Sencif and six AI-agent development tools across 53 criteria, with reviewed versions, official evidence and filters, without overall scores.">
+  <link rel="canonical" href="https://sencif.github.io/sencif-web/comparison.html">
+  <link rel="alternate" hreflang="en" href="https://sencif.github.io/sencif-web/comparison.html">
+  <link rel="alternate" hreflang="es" href="https://sencif.github.io/sencif-web/es/comparacion.html">
+  <link rel="alternate" hreflang="x-default" href="https://sencif.github.io/sencif-web/comparison.html">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/language-switcher.js" defer></script>
+  <script src="assets/github-stars.js" defer></script>
+  <link rel="stylesheet" href="assets/comparison.css">
+  <script src="assets/comparison.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html#top" aria-label="Sencif home">
+        <img src="assets/sencif-logo-dark.svg" width="184" height="62" alt="Sencif">
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#about">What is Sencif</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="structure.html">Structure</a>
+        <a href="skills.html">Skills</a>
+        <a href="installation.html">Installation</a>
+        <a href="examples.html">Examples</a>
+        <a href="comparison.html" aria-current="page">Compare</a>
+        <a class="nav-repository" href="https://github.com/Sencif/Sencif" data-github-repository>GitHub <span class="repository-stars" data-repository-stars hidden><span aria-hidden="true">★</span><span data-repository-star-count></span><span class="sr-only" data-repository-star-label> stars</span></span></a>
+      </nav>
+      <nav class="language-switcher desktop-language" aria-label="Language">
+        <span lang="en" aria-current="page">EN</span>
+        <a href="es/comparacion.html" lang="es" hreflang="es" data-language-link>ES</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-controls="mobile-panel">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <div class="mobile-menu-panel" id="mobile-panel">
+          <nav aria-label="Mobile navigation">
+            <a href="index.html#about">What is Sencif</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="structure.html">Structure</a>
+            <a href="skills.html">Skills</a>
+            <a href="installation.html">Installation</a>
+            <a href="examples.html">Examples</a>
+            <a href="comparison.html" aria-current="page">Compare</a>
+            <a class="nav-repository" href="https://github.com/Sencif/Sencif" data-github-repository>GitHub <span class="repository-stars" data-repository-stars hidden><span aria-hidden="true">★</span><span data-repository-star-count></span><span class="sr-only" data-repository-star-label> stars</span></span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <span id="repository-status" class="sr-only">The official Sencif repository is publicly accessible.</span>
+
+
+<main id="main" class="guide-main comparison-page">
+<section class="guide-hero" id="top" aria-labelledby="guide-title"><div class="shell guide-hero-content">
+<p class="guide-eyebrow">A descriptive comparison</p>
+<h1 id="guide-title">Compare methods. Check the evidence.</h1>
+<p class="guide-lede">Seven approaches to developing software with AI agents. Explore their documented mechanisms, their conditions and what this review cannot establish.</p>
+<div class="guide-hero-actions"><a class="button button-primary" href="#matrix">Explore the matrix</a><a class="button button-secondary" href="#method">Method and limits</a></div>
+<p class="guide-reference">Document review: 9 December 2026. These are the evaluated versions, not a claim that they are the latest available.</p></div></section>
+<section class="guide-section" id="matrix" aria-labelledby="matrix-title"><div class="comparison-matrix-shell">
+<h2 id="matrix-title">Explore the matrix</h2>
+<form class="comparison-filters" data-comparison-filters hidden>
+<h3>Customize the comparison</h3>
+<fieldset><legend>Frameworks</legend><div class="comparison-options">
+<label><input type="checkbox" name="frameworks" value="sencif" checked> Sencif</label>
+<label><input type="checkbox" name="frameworks" value="spec-kit" checked> GitHub Spec Kit</label>
+<label><input type="checkbox" name="frameworks" value="openspec" checked> OpenSpec</label>
+<label><input type="checkbox" name="frameworks" value="bmad" checked> BMAD Method</label>
+<label><input type="checkbox" name="frameworks" value="superpowers" checked> Superpowers</label>
+<label><input type="checkbox" name="frameworks" value="aiup" checked> AI Unified Process</label>
+<label><input type="checkbox" name="frameworks" value="template" checked> Spec-Driven Template</label>
+</div></fieldset>
+<fieldset><legend>Categories</legend><div class="comparison-options">
+<label><input type="checkbox" name="categories" value="method" checked> Methodology</label>
+<label><input type="checkbox" name="categories" value="planning" checked> Requirements and planning</label>
+<label><input type="checkbox" name="categories" value="trace" checked> Traceability and documentation</label>
+<label><input type="checkbox" name="categories" value="modeling" checked> Software modeling</label>
+<label><input type="checkbox" name="categories" value="quality" checked> Quality and validation</label>
+<label><input type="checkbox" name="categories" value="context" checked> Context and existing projects</label>
+<label><input type="checkbox" name="categories" value="installation" checked> Installation and automation</label>
+</div></fieldset>
+<div class="comparison-filter-actions"><label><input type="checkbox" name="differences"> Show only differences in results</label><button type="button" data-comparison-reset>Reset filters</button></div>
+<p class="comparison-one" data-comparison-one hidden>With one framework selected, its characteristics are shown. The differences filter requires at least two.</p></form>
+<noscript><p class="guide-callout">The complete matrix is available. Enable JavaScript to use the filters.</p></noscript>
+<p class="comparison-key">Documented · Partial / conditional · Insufficient evidence · <a href="#method">Method and limits</a></p>
+<p role="status" aria-live="polite" data-comparison-status data-count="{rows} criteria · {frameworks} frameworks" data-zero="Select at least one framework to view the matrix." data-no-rows="No criteria match these filters. Select categories or turn off the differences filter.">53 criteria · 7 frameworks</p>
+<p id="matrix-scroll-help">Scroll within the region to explore the matrix: framework headers and the criterion column stay visible. Use the scrollbars, arrow keys with the region focused, or swipe on a touch screen.</p>
+<div class="comparison-table-region" tabindex="0" role="region" aria-labelledby="matrix-title" aria-describedby="matrix-scroll-help" data-comparison-region>
+<table class="comparison-table" data-comparison-table><caption>Documentary results by criterion and version</caption><thead><tr><th scope="col">Criterion and scope</th>
+<th scope="col" data-framework="sencif"><a href="#sources-sencif">Sencif</a><span class="comparison-version">1.0.0</span></th>
+<th scope="col" data-framework="spec-kit"><a href="#sources-spec-kit">GitHub Spec Kit</a><span class="comparison-version">1.4.9</span></th>
+<th scope="col" data-framework="openspec"><a href="#sources-openspec">OpenSpec</a><span class="comparison-version">2.3.0</span></th>
+<th scope="col" data-framework="bmad"><a href="#sources-bmad">BMAD Method</a><span class="comparison-version">7.2.1</span></th>
+<th scope="col" data-framework="superpowers"><a href="#sources-superpowers">Superpowers</a><span class="comparison-version">7.0.2</span></th>
+<th scope="col" data-framework="aiup"><a href="#sources-aiup">AI Unified Process</a><span class="comparison-version">aiup-core 3.28.0</span></th>
+<th scope="col" data-framework="template"><a href="#sources-template">Spec-Driven Template</a><span class="comparison-version">f4434fc (commit)</span></th>
+</tr></thead>
+<tbody data-category="method">
+<tr data-criterion="focus"><th scope="row" id="criterion-focus"><span class="comparison-category">Methodology</span>Primary focus<small>Concept organizing the documented process; editorial classification.</small></th>
+<td data-framework="sencif" data-result="intentions"><span class="comparison-result result-value">Intentions</span>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Primary focus</span></a>
+</td>
+<td data-framework="spec-kit" data-result="specifications"><span class="comparison-result result-value">Specifications (SDD flow).</span>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Primary focus</span></a>
+</td>
+<td data-framework="openspec" data-result="changes"><span class="comparison-result result-value">Changes to specifications.</span>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Primary focus</span></a>
+</td>
+<td data-framework="bmad" data-result="stories"><span class="comparison-result result-value">Stories, epics and initiatives.</span>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md">Official source<span class="sr-only">: BMAD Method, Primary focus</span></a>
+</td>
+<td data-framework="superpowers" data-result="skills-design"><span class="comparison-result result-value">Skills and design.</span>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Primary focus</span></a>
+</td>
+<td data-framework="aiup" data-result="requirements-usecases"><span class="comparison-result result-value">Requirements and use cases.</span>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Primary focus</span></a>
+</td>
+<td data-framework="template" data-result="specifications"><span class="comparison-result result-value">Specifications per slice.</span>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Primary focus</span></a>
+</td>
+</tr>
+<tr data-criterion="unit"><th scope="row" id="criterion-unit"><span class="comparison-category">Methodology</span>Development unit<small>Usual workflow unit; measures neither size nor productivity.</small></th>
+<td data-framework="sencif" data-result="iteration"><span class="comparison-result result-value">Iteration</span>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Development unit</span></a>
+</td>
+<td data-framework="spec-kit" data-result="feature"><span class="comparison-result result-value">Feature (SDD flow).</span>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Development unit</span></a>
+</td>
+<td data-framework="openspec" data-result="change"><span class="comparison-result result-value">Change.</span>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Development unit</span></a>
+</td>
+<td data-framework="bmad" data-result="story"><span class="comparison-result result-value">Story or bounded change.</span>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md">Official source<span class="sr-only">: BMAD Method, Development unit</span></a>
+</td>
+<td data-framework="superpowers" data-result="task-feature"><span class="comparison-result result-value">Task or feature.</span>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Development unit</span></a>
+</td>
+<td data-framework="aiup" data-result="usecase"><span class="comparison-result result-value">Use case.</span>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Development unit</span></a>
+</td>
+<td data-framework="template" data-result="slice"><span class="comparison-result result-value">Slice.</span>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Development unit</span></a>
+</td>
+</tr>
+<tr data-criterion="incremental"><th scope="row" id="criterion-incremental"><span class="comparison-category">Methodology</span>Iterative, incremental development<small>The workflow supports repeated increments in the same project.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Repeated iterations with validation.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Iterative, incremental development</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Repeats implement/converge per feature.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Iterative, incremental development</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Iterative changes, synchronization and archiving.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/workflows.md">Official source<span class="sr-only">: OpenSpec, Iterative, incremental development</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Build repeats per story; retrospective per epic.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md">Official source<span class="sr-only">: BMAD Method, Iterative, incremental development</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Plan split into tasks and successive reviews.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Iterative, incremental development</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Changes and use cases with their own state.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Iterative, incremental development</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Specify, implement, verify and commit loop.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Iterative, incremental development</span></a>
+</td>
+</tr>
+<tr data-criterion="technology"><th scope="row" id="criterion-technology"><span class="comparison-category">Methodology</span>Technology independence<small>The method can adapt the stack; distinguish core from stack plugins.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>No prescribed language or architecture.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Technology independence</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>The plan declares the project&#x27;s stack.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/plan-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Technology independence</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Project-adaptable context and schema.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/existing-projects.md">Official source<span class="sr-only">: OpenSpec, Technology independence</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Build investigates project code and conventions.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md">Official source<span class="sr-only">: BMAD Method, Technology independence</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Planning follows existing codebase conventions.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Technology independence</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Stack-independent core; construction through layer plugins.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Technology independence</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Chooses and records a stack per project.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Technology independence</span></a>
+</td>
+</tr>
+<tr data-criterion="agents"><th scope="row" id="criterion-agents"><span class="comparison-category">Methodology</span>Multiple agents<small>Declared support for multiple agents, without testing equivalence.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Declared independence, subject to capabilities.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Multiple agents</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Documented integrations for multiple agents.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Multiple agents</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Declared support for over 30 tools.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Multiple agents</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Installation for multiple skill-capable tools.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md">Official source<span class="sr-only">: BMAD Method, Multiple agents</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Agent-specific installation for multiple agents.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Multiple agents</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Claude Code and other agents through skills.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Multiple agents</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Declared support for Claude Code, Codex and OpenCode.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Multiple agents</span></a>
+</td>
+</tr>
+<tr data-criterion="roles"><th scope="row" id="criterion-roles"><span class="comparison-category">Methodology</span>Predefined roles<small>Specialist personas or responsibilities supplied by the method.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Analyst, PM, PO, UX, architect and developer.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md">Official source<span class="sr-only">: BMAD Method, Predefined roles</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Implementer and reviewers in the subagent flow.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md">Official source<span class="sr-only">: Superpowers, Predefined roles</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Domain experts and architect; specialist auditors.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md">Official source<span class="sr-only">: AI Unified Process, Predefined roles</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="up"><th scope="row" id="criterion-up"><span class="comparison-category">Methodology</span>Unified Process phases<small>Inception, Elaboration, Construction and Transition as explicit phases.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Inception, Elaboration, Construction and Transition.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Unified Process phases</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+</tbody>
+<tbody data-category="planning">
+<tr data-criterion="definition"><th scope="row" id="criterion-definition"><span class="comparison-category">Requirements and planning</span>Project-wide definition<small>Cross-cutting purpose, requirements and guidance; a constitution has a different scope.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Normative cross-cutting project definition.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Project-wide definition</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>The constitution records cross-cutting principles.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Project-wide definition</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>config.yaml provides context; configurable scope.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/existing-projects.md">Official source<span class="sr-only">: OpenSpec, Project-wide definition</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Shared PRDs and context; no equivalent single global document.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md">Official source<span class="sr-only">: BMAD Method, Project-wide definition</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Project designs; small changes agreed in chat.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md">Official source<span class="sr-only">: Superpowers, Project-wide definition</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Persistent vision, requirements and architecture.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Project-wide definition</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Project vision and baseline documents.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Project-wide definition</span></a>
+</td>
+</tr>
+<tr data-criterion="requirements"><th scope="row" id="criterion-requirements"><span class="comparison-category">Requirements and planning</span>Global requirements catalog<small>Persistent project requirements, distinguished from a single feature&#x27;s requirements.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Requirements with unique IDs and anchors.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Global requirements catalog</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>FR-* requirements per feature.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/spec-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Global requirements catalog</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>specs/ retains requirements and scenarios.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Global requirements catalog</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Per-initiative and per-epic requirements; hierarchical scope.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/ticket-tree.md">Official source<span class="sr-only">: BMAD Method, Global requirements catalog</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Specifications and plans per piece of work.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Global requirements catalog</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>docs/requirements.md catalog with IDs.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Global requirements catalog</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Vision, backlog and per-slice specifications.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Global requirements catalog</span></a>
+</td>
+</tr>
+<tr data-criterion="usecases"><th scope="row" id="criterion-usecases"><span class="comparison-category">Requirements and planning</span>Identified use cases<small>Explicit use-case documents or entries with stable IDs; a story alone does not qualify.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>The plan assigns UC-XXX identifiers.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Identified use cases</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>UC-XXX with BR-YYY rules and specification.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Identified use cases</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="intentions"><th scope="row" id="criterion-intentions"><span class="comparison-category">Requirements and planning</span>Separate intention catalog<small>Collection of intended outcomes separate from plans and tasks.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Catalog separate from iterations.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Separate intention catalog</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="plan"><th scope="row" id="criterion-plan"><span class="comparison-category">Requirements and planning</span>Persistent plan<small>A saved, recoverable technical plan beyond the conversation.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Iteration plan saved in Markdown.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Persistent plan</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>plan.md and research artifacts.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/plan-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Persistent plan</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Proposal, specifications and design per change.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Persistent plan</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Persistent plan with state and traces.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md">Official source<span class="sr-only">: BMAD Method, Persistent plan</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Plans persisted in docs/superpowers/plans/.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Persistent plan</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Specification and stack guide construction; different scope.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Persistent plan</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Slice plan; persistence depends on the specification.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/implement-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Persistent plan</span></a>
+</td>
+</tr>
+<tr data-criterion="tasks"><th scope="row" id="criterion-tasks"><span class="comparison-category">Requirements and planning</span>Separate task document<small>Task list in its own file; tasks within a plan count as partial.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Separate *.tasks.md file.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Separate task document</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>tasks.md with IDs and story references.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/tasks-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Separate task document</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Separate tasks.md in the spec-driven schema.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Separate task document</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Tasks are stored within the plan.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/workflow.md">Official source<span class="sr-only">: BMAD Method, Separate task document</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Tasks within the plan document.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Separate task document</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Use-case and layer orchestration; no required tasks.md established.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Separate task document</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Slice checklist; no prescribed separate tasks.md.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-spec/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Separate task document</span></a>
+</td>
+</tr>
+<tr data-criterion="approval"><th scope="row" id="criterion-approval"><span class="comparison-category">Requirements and planning</span>Prior human approval<small>The process provides human review before implementation; this does not imply an automatic gate.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>first-work-plan=true requires user approval.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Prior human approval</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Review results between commands.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Prior human approval</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Review the plan before writing code.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Prior human approval</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Build offers approve-and-continue or stop.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md">Official source<span class="sr-only">: BMAD Method, Prior human approval</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Design agreement before planning and coding.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md">Official source<span class="sr-only">: Superpowers, Prior human approval</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Approved is the construction gate.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Prior human approval</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Bootstrap, adoption and rules have human gates.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Prior human approval</span></a>
+</td>
+</tr>
+<tr data-criterion="continuous"><th scope="row" id="criterion-continuous"><span class="comparison-category">Requirements and planning</span>Execution without manual plan review<small>A documented mode omits manual plan review; it does not mean omitting all approval.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>first-work-plan=false permits continuous execution.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Execution without manual plan review</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Composable workflows; bundled SDD has gates.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/workflows/overview.md">Official source<span class="sr-only">: GitHub Spec Kit, Execution without manual plan review</span></a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Apply continues tasks; sources do not establish a mode omitting manual plan review.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>bmad-build-auto runs without human interaction.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build-auto/workflow.md">Official source<span class="sr-only">: BMAD Method, Execution without manual plan review</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>An authorized plan runs without per-task pauses.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Execution without manual plan review</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Werkstatt builds already Approved cases; approval remains required.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md">Official source<span class="sr-only">: AI Unified Process, Execution without manual plan review</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Implement-slice proceeds when unblocked.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/implement-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Execution without manual plan review</span></a>
+</td>
+</tr>
+</tbody>
+<tbody data-category="trace">
+<tr data-criterion="codeTrace"><th scope="row" id="criterion-codeTrace"><span class="comparison-category">Traceability and documentation</span>Requirements → implementation<small>Identifiable relationships between requirements and code; specify conventions or audits.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Requirement → use case → task → code tree.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Requirements → implementation</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Converge compares code with spec, plan and tasks.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/converge.md">Official source<span class="sr-only">: GitHub Spec Kit, Requirements → implementation</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Verify maps requirements to implementation in expanded profile.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Requirements → implementation</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Plan Traces and Code Map relate scope and code.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md">Official source<span class="sr-only">: BMAD Method, Requirements → implementation</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Per-task brief and specification review.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md">Official source<span class="sr-only">: Superpowers, Requirements → implementation</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>UC-XXX BR-YYY markers relate rules and code.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-implement/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Requirements → implementation</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Spec and definition of done guide implementation.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/implement-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Requirements → implementation</span></a>
+</td>
+</tr>
+<tr data-criterion="testTrace"><th scope="row" id="criterion-testTrace"><span class="comparison-category">Traceability and documentation</span>Requirements → tests<small>Tests linked to specified behavior; this is not line coverage.</small></th>
+<td data-framework="sencif" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Validation relates criteria and checks.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Requirements → tests</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Testable scenarios; tests optional in template.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/tasks-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Requirements → tests</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Verify checks scenario coverage.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Requirements → tests</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Each matrix row requires an executed passing test.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-03-implement.md">Official source<span class="sr-only">: BMAD Method, Requirements → tests</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Failing test per task; no global requirement catalog established.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Requirements → tests</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Use-case and journey audits against code and tests.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Requirements → tests</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Each named behavior must have a test.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/verify-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Requirements → tests</span></a>
+</td>
+</tr>
+<tr data-criterion="codeMap"><th scope="row" id="criterion-codeMap"><span class="comparison-category">Traceability and documentation</span>Global cumulative code map<small>Cross-cutting map updated across increments; a plan-local map is not equivalent.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Cumulative code-map.md across iterations.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Global cumulative code map</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Per-plan Code Map; not an equivalent global map.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md">Official source<span class="sr-only">: BMAD Method, Global cumulative code map</span></a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="traceQuery"><th scope="row" id="criterion-traceQuery"><span class="comparison-category">Traceability and documentation</span>Dedicated traceability query<small>A procedure or tool querying traceability relationships.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Read-only trace query skill.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/trace/SKILL.md">Official source<span class="sr-only">: Sencif, Dedicated traceability query</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Analyze queries relationships between artifacts, with a different scope.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/analyze.md">Official source<span class="sr-only">: GitHub Spec Kit, Dedicated traceability query</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Verify inspects specs, tasks and design.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Dedicated traceability query</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>tickets.py trace checks declared-ID coverage.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/ticket-tree.md">Official source<span class="sr-only">: BMAD Method, Dedicated traceability query</span></a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>use-case-coverage and test-case-coverage skills.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Dedicated traceability query</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="history"><th scope="row" id="criterion-history"><span class="comparison-category">Traceability and documentation</span>Documented increment history<small>Persistent artifacts from past increments; actual retention depends on the project.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Versioned plans, tasks and validations.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Documented increment history</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Persistence policy chosen by the project.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/how-to/existing-projects.md">Official source<span class="sr-only">: GitHub Spec Kit, Documented increment history</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Change archive and spec synchronization.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Documented increment history</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Ticket tree, plans and retrospectives.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-retrospective/workflow.md">Official source<span class="sr-only">: BMAD Method, Documented increment history</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Plans and ledger retain decisions and execution.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Documented increment history</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Artifacts and release notes; mutable use-case state.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Documented increment history</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Spec, document synchronization and commit per slice.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Documented increment history</span></a>
+</td>
+</tr>
+<tr data-criterion="validation"><th scope="row" id="criterion-validation"><span class="comparison-category">Traceability and documentation</span>Per-increment validation report<small>Persistent report relating goals and checks; an in-chat summary is partial.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>An iteration-specific *.validation.md report.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Per-increment validation report</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Implement/converge report in-session.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/converge.md">Official source<span class="sr-only">: GitHub Spec Kit, Per-increment validation report</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Verify produces a report; no separate file required.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Per-increment validation report</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Auto Run Result and retrospectives; variable scope.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build-auto/workflow.md">Official source<span class="sr-only">: BMAD Method, Per-increment validation report</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Command evidence and review; no fixed per-increment report.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md">Official source<span class="sr-only">: Superpowers, Per-increment validation report</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Per-use-case audits; optional HTML report.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Per-increment validation report</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Verify reports commands and results; no mandated report file.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/verify-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Per-increment validation report</span></a>
+</td>
+</tr>
+<tr data-criterion="participation"><th scope="row" id="criterion-participation"><span class="comparison-category">Traceability and documentation</span>Agent and model participation record<small>Explicit identity, model and activity record; a technical log alone does not qualify.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Tables of agent, provider, model and activities.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Agent and model participation record</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="export"><th scope="row" id="criterion-export"><span class="comparison-category">Traceability and documentation</span>CSV and PDF export<small>Traceability export in both formats; HTML is identified as a different scope.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Optional skill: Markdown, CSV and PDF.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/documentation/SKILL.md">Official source<span class="sr-only">: Sencif, CSV and PDF export</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>HTML report; CSV/PDF equivalence not established.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md">Official source<span class="sr-only">: AI Unified Process, CSV and PDF export</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="adr"><th scope="row" id="criterion-adr"><span class="comparison-category">Traceability and documentation</span>Formal decisions (ADR)<small>Structured ADR records with their own lifecycle; plan decisions are partial.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>research.md records decisions; no dedicated ADR format.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/plan-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Formal decisions (ADR)</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>design.md includes decisions and alternatives.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/schemas/spec-driven/templates/design.md">Official source<span class="sr-only">: OpenSpec, Formal decisions (ADR)</span></a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>architecture-decision skill and ADR lifecycle.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/architecture-decision/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Formal decisions (ADR)</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>write-adr skill and stack ADR-0001.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-adr/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Formal decisions (ADR)</span></a>
+</td>
+</tr>
+</tbody>
+<tbody data-category="modeling">
+<tr data-criterion="ucDiagram"><th scope="row" id="criterion-ucDiagram"><span class="comparison-category">Software modeling</span>Use-case diagrams<small>Explicit procedure for modeling actors and use cases.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>use-case-diagram skill produces PlantUML.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-diagram/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Use-case diagrams</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="components"><th scope="row" id="criterion-components"><span class="comparison-category">Software modeling</span>Components per task<small>Component diagrams systematically associated with each completed task.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Actual components per completed task.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Components per task</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="sequence"><th scope="row" id="criterion-sequence"><span class="comparison-category">Software modeling</span>Sequences per task<small>Sequence diagrams systematically associated with each completed task.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Actual interactions per completed task.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Sequences per task</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="svg"><th scope="row" id="criterion-svg"><span class="comparison-category">Software modeling</span>Systematic PlantUML SVG<small>Requirement to generate and verify SVG, beyond storing PlantUML sources.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Actual SVG generation and verification.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Systematic PlantUML SVG</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>PlantUML source prescribed; systematic SVG not established.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-diagram/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Systematic PlantUML SVG</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="umlLinks"><th scope="row" id="criterion-umlLinks"><span class="comparison-category">Software modeling</span>UML → code links<small>Navigable links from UML elements to source files.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Relative source links from UML/SVG.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, UML → code links</span></a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="dataModel"><th scope="row" id="criterion-dataModel"><span class="comparison-category">Software modeling</span>Documented data model<small>Entity or data artifact as appropriate to the domain; no database required.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>data-model.md as a planning artifact.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/plan-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Documented data model</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Design as needed for the change.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/schemas/spec-driven/templates/design.md">Official source<span class="sr-only">: OpenSpec, Documented data model</span></a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Mermaid ER and attribute tables.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/entity-model/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Documented data model</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>DATA_MODEL.md for data-bearing projects.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/adopt-existing-project/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Documented data model</span></a>
+</td>
+</tr>
+<tr data-criterion="bpmn"><th scope="row" id="criterion-bpmn"><span class="comparison-category">Software modeling</span>BPMN modeling<small>Explicit production of BPMN models; a generic flowchart does not qualify.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>business-process skill produces BPMN 2.0.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/business-process/SKILL.md">Official source<span class="sr-only">: AI Unified Process, BPMN modeling</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+</tbody>
+<tbody data-category="quality">
+<tr data-criterion="acceptance"><th scope="row" id="criterion-acceptance"><span class="comparison-category">Quality and validation</span>Acceptance criteria<small>Observable conditions for judging the outcome.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Intention success criteria.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Acceptance criteria</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Scenarios and success criteria per feature.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/spec-template.md">Official source<span class="sr-only">: GitHub Spec Kit, Acceptance criteria</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>SHALL requirements and WHEN/THEN scenarios.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Acceptance criteria</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Atomic EARS and verification matrix.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/ticket-tree.md">Official source<span class="sr-only">: BMAD Method, Acceptance criteria</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Requirements verification through a checklist.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md">Official source<span class="sr-only">: Superpowers, Acceptance criteria</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Acceptance protocol and use-case conditions.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Acceptance criteria</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>AC per behavior and matching test.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-spec/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Acceptance criteria</span></a>
+</td>
+</tr>
+<tr data-criterion="tests"><th scope="row" id="criterion-tests"><span class="comparison-category">Quality and validation</span>Test execution<small>Instructions to run tests; distinguish extensions and inspection alone.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Run tests and verify active mechanisms.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Test execution</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Implement validates tests; tasks makes them optional.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/implement.md">Official source<span class="sr-only">: GitHub Spec Kit, Test execution</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Verify inspects tests; execution is project-specific.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Test execution</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Audits executed tests against the plan matrix.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-03-implement.md">Official source<span class="sr-only">: BMAD Method, Test execution</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Run tests before claiming success.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md">Official source<span class="sr-only">: Superpowers, Test execution</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Core orchestrators run installed layer skills.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Test execution</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Runs stack lint, types and tests.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/verify-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Test execution</span></a>
+</td>
+</tr>
+<tr data-criterion="regression"><th scope="row" id="criterion-regression"><span class="comparison-category">Quality and validation</span>Regression testing<small>Verify existing behavior after changes; depends on scope and available tests.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Requires necessary regression tests.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Regression testing</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Adoption uses existing unit and integration suites.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/how-to/existing-projects.md">Official source<span class="sr-only">: GitHub Spec Kit, Regression testing</span></a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>QA adds tests to protect existing behavior.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-qa-generate-e2e-tests/workflow.md">Official source<span class="sr-only">: BMAD Method, Regression testing</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Verifies the regression red/green cycle.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md">Official source<span class="sr-only">: Superpowers, Regression testing</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Werkstatt runs stack build and test suites.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md">Official source<span class="sr-only">: AI Unified Process, Regression testing</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Specifies invariants and regression ACs.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-spec/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Regression testing</span></a>
+</td>
+</tr>
+<tr data-criterion="tdd"><th scope="row" id="criterion-tdd"><span class="comparison-category">Quality and validation</span>TDD as a general rule<small>Failing-test-before-code rule; planning tests first alone does not qualify.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Tests before code when requested.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/tasks-template.md">Official source<span class="sr-only">: GitHub Spec Kit, TDD as a general rule</span></a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Failing test before production code.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md">Official source<span class="sr-only">: Superpowers, TDD as a general rule</span></a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Writes a test, observes failure, then implements.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/implement-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, TDD as a general rule</span></a>
+</td>
+</tr>
+<tr data-criterion="audit"><th scope="row" id="criterion-audit"><span class="comparison-category">Quality and validation</span>Specification coverage audit<small>Explicit specification/code/test analysis; distinct from line coverage.</small></th>
+<td data-framework="sencif" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Criteria and traceability; no dedicated auditor.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Specification coverage audit</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Converge detects unmet work against specification.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/converge.md">Official source<span class="sr-only">: GitHub Spec Kit, Specification coverage audit</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Completeness, correctness and coherence verification.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Specification coverage audit</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Matrix audit requires actually executed tests.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-03-implement.md">Official source<span class="sr-only">: BMAD Method, Specification coverage audit</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Per-task and branch specification review.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md">Official source<span class="sr-only">: Superpowers, Specification coverage audit</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Specification coverage audit, distinct from line coverage.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Specification coverage audit</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Behavior ↔ test gate and duplication checks.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/verify-slice/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Specification coverage audit</span></a>
+</td>
+</tr>
+<tr data-criterion="lint"><th scope="row" id="criterion-lint"><span class="comparison-category">Quality and validation</span>Linter configuration generation<small>The method generates runnable linter configuration, beyond recommending lint.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Generates per-stack rules and runnable configuration.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/setup-best-practices/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Linter configuration generation</span></a>
+</td>
+</tr>
+<tr data-criterion="subagents"><th scope="row" id="criterion-subagents"><span class="comparison-category">Quality and validation</span>Subagent review<small>Specialist review in a separate context when supported by the host.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Lens-based review according to configuration and host.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-04-review.md">Official source<span class="sr-only">: BMAD Method, Subagent review</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Per-task reviewer and whole-branch review.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md">Official source<span class="sr-only">: Superpowers, Subagent review</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Read-only uc-coverage-layered.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Subagent review</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+</tbody>
+<tbody data-category="context">
+<tr data-criterion="state"><th scope="row" id="criterion-state"><span class="comparison-category">Context and existing projects</span>Persistent workflow state<small>Recoverable task or run state; distinct from retaining chat history.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>current.conf and iteration documents.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Persistent workflow state</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Persistent runs with status and resume.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/workflows/overview.md">Official source<span class="sr-only">: GitHub Spec Kit, Persistent workflow state</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>CLI obtains task state and progress.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-apply-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Persistent workflow state</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>State persisted in plan frontmatter.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/workflow.md">Official source<span class="sr-only">: BMAD Method, Persistent workflow state</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Ledger and helpers retain work and decisions.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Persistent workflow state</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Draft, Reviewed, Approved, Tested and Done states.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Persistent workflow state</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Persistent backlog and specs, owned by the project.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Persistent workflow state</span></a>
+</td>
+</tr>
+<tr data-criterion="sessions"><th scope="row" id="criterion-sessions"><span class="comparison-category">Context and existing projects</span>Continuation in new sessions<small>The flow documents recovering work from artifacts; not an empirical cross-model test.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Declared document-based continuity; no comparative experiment.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Continuation in new sessions</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Resume continues from persisted state.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/workflows/overview.md">Official source<span class="sr-only">: GitHub Spec Kit, Continuation in new sessions</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Apply loads persistent context and tasks.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-apply-change/SKILL.md">Official source<span class="sr-only">: OpenSpec, Continuation in new sessions</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Approve-and-stop allows resuming in a fresh session.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md">Official source<span class="sr-only">: BMAD Method, Continuation in new sessions</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Recovery from plan and ledger; host limitations.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Continuation in new sessions</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Steps read documents; fresh sessions are documented.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md">Official source<span class="sr-only">: AI Unified Process, Continuation in new sessions</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Recommends a fresh session per slice.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Continuation in new sessions</span></a>
+</td>
+</tr>
+<tr data-criterion="existing"><th scope="row" id="criterion-existing"><span class="comparison-category">Context and existing projects</span>Existing-project adoption<small>Documented adoption in a repository with existing code.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Installation preserving the existing repository.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Existing-project adoption</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Dedicated existing-repository guide.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/how-to/existing-projects.md">Official source<span class="sr-only">: GitHub Spec Kit, Existing-project adoption</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Existing-project adoption guide.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/existing-projects.md">Official source<span class="sr-only">: OpenSpec, Existing-project adoption</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Guided adoption in existing codebases.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md">Official source<span class="sr-only">: BMAD Method, Existing-project adoption</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Planning uses existing architecture and patterns.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, Existing-project adoption</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Reverse-engineer derives artifacts from code.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/reverse-engineer/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Existing-project adoption</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>adopt-existing-project skill with survey and gates.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/adopt-existing-project/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Existing-project adoption</span></a>
+</td>
+</tr>
+<tr data-criterion="reverse"><th scope="row" id="criterion-reverse"><span class="comparison-category">Context and existing projects</span>Specifications from code<small>Explicit reconstruction procedure; investigating code for a change is partial.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Code investigation for new features.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/how-to/existing-projects.md">Official source<span class="sr-only">: GitHub Spec Kit, Specifications from code</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Investigation for deltas; no wholesale doc conversion.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/existing-projects.md">Official source<span class="sr-only">: OpenSpec, Specifications from code</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Investigates code; documentation added when needed.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md">Official source<span class="sr-only">: BMAD Method, Specifications from code</span></a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Reconstructs use cases, specifications and entities.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/reverse-engineer/SKILL.md">Official source<span class="sr-only">: AI Unified Process, Specifications from code</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Derives a baseline; excludes retro-specifying behavior.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/adopt-existing-project/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Specifications from code</span></a>
+</td>
+</tr>
+<tr data-criterion="environment"><th scope="row" id="criterion-environment"><span class="comparison-category">Context and existing projects</span>Environment diagnosis<small>Functional tool checks; detecting an installation alone is partial.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Skill with functional tool checks.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/environment/SKILL.md">Official source<span class="sr-only">: Sencif, Environment diagnosis</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Prerequisites and artifact checks.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/implement.md">Official source<span class="sr-only">: GitHub Spec Kit, Environment diagnosis</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>CLI prerequisites and project setup.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Environment diagnosis</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Setup and repository readiness assessment.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md">Official source<span class="sr-only">: BMAD Method, Environment diagnosis</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Worktrees include setup and test baseline.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Environment diagnosis</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Prerequisites for core and technology plugins.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Environment diagnosis</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Generates tooling and verifies working commands.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/setup-best-practices/SKILL.md">Official source<span class="sr-only">: Spec-Driven Template, Environment diagnosis</span></a>
+</td>
+</tr>
+</tbody>
+<tbody data-category="installation">
+<tr data-criterion="cli"><th scope="row" id="criterion-cli"><span class="comparison-category">Installation and automation</span>Dedicated CLI<small>Project-specific executable; distinguish agent commands and helper scripts.</small></th>
+<td data-framework="sencif" data-result="files-only"><span class="comparison-result result-value">No CLI; instructions and files.</span>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Dedicated CLI</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Specify CLI; separate agent commands.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Dedicated CLI</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>openspec CLI.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Dedicated CLI</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>bmad-method CLI; separate skills.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md">Official source<span class="sr-only">: BMAD Method, Dedicated CLI</span></a>
+</td>
+<td data-framework="superpowers" data-result="host-plugin"><span class="comparison-result result-value">Plugin/skills; helpers, no equivalent standalone CLI.</span>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Dedicated CLI</span></a>
+</td>
+<td data-framework="aiup" data-result="skills-plugins"><span class="comparison-result result-value">Skills/plugins; no equivalent core CLI established.</span>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Dedicated CLI</span></a>
+</td>
+<td data-framework="template" data-result="template-skills"><span class="comparison-result result-value">Template and skills; no maintained CLI.</span>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Dedicated CLI</span></a>
+</td>
+</tr>
+<tr data-criterion="install"><th scope="row" id="criterion-install"><span class="comparison-category">Installation and automation</span>Installation<small>Documented adoption mechanism; description without an overall recommendation.</small></th>
+<td data-framework="sencif" data-result="files"><span class="comparison-result result-value">Copy and merge files.</span>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, Installation</span></a>
+</td>
+<td data-framework="spec-kit" data-result="cli"><span class="comparison-result result-value">Python CLI through uv.</span>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Installation</span></a>
+</td>
+<td data-framework="openspec" data-result="cli"><span class="comparison-result result-value">Native CLI or package manager.</span>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Installation</span></a>
+</td>
+<td data-framework="bmad" data-result="installer"><span class="comparison-result result-value">Installer, Skills CLI or marketplace.</span>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md">Official source<span class="sr-only">: BMAD Method, Installation</span></a>
+</td>
+<td data-framework="superpowers" data-result="plugin"><span class="comparison-result result-value">Plugin or integration by agent.</span>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Installation</span></a>
+</td>
+<td data-framework="aiup" data-result="plugins"><span class="comparison-result result-value">aiup-core plus optional technology plugins.</span>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Installation</span></a>
+</td>
+<td data-framework="template" data-result="template"><span class="comparison-result result-value">GitHub template or clone.</span>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Installation</span></a>
+</td>
+</tr>
+<tr data-criterion="update"><th scope="row" id="criterion-update"><span class="comparison-category">Installation and automation</span>Assisted updates<small>Documented update route through project tools or the host manager.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Documented upgrade route.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Assisted updates</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>openspec update refreshes integration and profile.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, Assisted updates</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>bmad-method update and bmad setup.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md">Official source<span class="sr-only">: BMAD Method, Assisted updates</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Updates depend on the agent&#x27;s manager.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Assisted updates</span></a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="config"><th scope="row" id="criterion-config"><span class="comparison-category">Installation and automation</span>Central configuration<small>Shared process configuration; state when it covers only part of the method.</small></th>
+<td data-framework="sencif" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>current.conf configures the iteration.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md">Official source<span class="sr-only">: Sencif, Central configuration</span></a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Configurable catalogs, presets and workflows.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Central configuration</span></a>
+</td>
+<td data-framework="openspec" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>config.yaml and workflow profiles.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/workflows.md">Official source<span class="sr-only">: OpenSpec, Central configuration</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Shared and personal TOML layers.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/configuration.md">Official source<span class="sr-only">: BMAD Method, Central configuration</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Configuration depends on the host integration.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Central configuration</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>stack.md composes layer plugins.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, Central configuration</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="style"><th scope="row" id="criterion-style"><span class="comparison-category">Installation and automation</span>Separate style and verbosity<small>Two separate options, beyond a free-form style instruction.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-spec-kit">Inspected sources</a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-aiup">Inspected sources</a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="git"><th scope="row" id="criterion-git"><span class="comparison-category">Installation and automation</span>Automated Git management<small>Workflow with explicit Git operations; this does not grant publishing permission.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Git extension with configurable auto-commit.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/extensions/git/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Automated Git management</span></a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Build delivers reviewed, tested and committed code.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md">Official source<span class="sr-only">: BMAD Method, Automated Git management</span></a>
+</td>
+<td data-framework="superpowers" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Documented worktrees, commits and branch completion.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Automated Git management</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Werkstatt opens PRs; external to the evaluated core.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md">Official source<span class="sr-only">: AI Unified Process, Automated Git management</span></a>
+</td>
+<td data-framework="template" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Loop commits after verifying each slice.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, Automated Git management</span></a>
+</td>
+</tr>
+<tr data-criterion="ci"><th scope="row" id="criterion-ci"><span class="comparison-category">Installation and automation</span>Dedicated CI/CD automation<small>Automation for adopting projects, distinct from the framework&#x27;s own CI.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Workflows with prompts, shell and review.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/workflows/overview.md">Official source<span class="sr-only">: GitHub Spec Kit, Dedicated CI/CD automation</span></a>
+</td>
+<td data-framework="openspec" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-openspec">Inspected sources</a>
+</td>
+<td data-framework="bmad" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>The headless installer and BMad Loop module alone do not establish an adopter-project CI/CD workflow.</p>
+<a class="comparison-source" href="#sources-bmad">Inspected sources</a>
+</td>
+<td data-framework="superpowers" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-superpowers">Inspected sources</a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Werkstatt is a separate integration with plugins and harness.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md">Official source<span class="sr-only">: AI Unified Process, Dedicated CI/CD automation</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="extensions"><th scope="row" id="criterion-extensions"><span class="comparison-category">Installation and automation</span>Extensions or plugins<small>Documented composition mechanism; distinguish extensions from bundled skills.</small></th>
+<td data-framework="sencif" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-sencif">Inspected sources</a>
+</td>
+<td data-framework="spec-kit" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Extensions, presets, bundles and workflows.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, Extensions or plugins</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Configurable schemas and profiles.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/workflows.md">Official source<span class="sr-only">: OpenSpec, Extensions or plugins</span></a>
+</td>
+<td data-framework="bmad" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Core Tools, Method and optional modules.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md">Official source<span class="sr-only">: BMAD Method, Extensions or plugins</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Composable skills and host integrations.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md">Official source<span class="sr-only">: Superpowers, Extensions or plugins</span></a>
+</td>
+<td data-framework="aiup" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Independent layer and stack plugins.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/README.md">Official source<span class="sr-only">: AI Unified Process, Extensions or plugins</span></a>
+</td>
+<td data-framework="template" data-result="U"><span class="comparison-result result-U">Insufficient evidence</span>
+<p>Review of the listed sources does not establish this mechanism within the defined scope.</p>
+<a class="comparison-source" href="#sources-template">Inspected sources</a>
+</td>
+</tr>
+<tr data-criterion="dependencies"><th scope="row" id="criterion-dependencies"><span class="comparison-category">Installation and automation</span>No core application dependencies<small>Adopting the method does not require linking a library into the application; tooling is separate.</small></th>
+<td data-framework="sencif" data-result="D"><span class="comparison-result result-D">Documented</span>
+<p>Core adds no application dependencies.</p>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md">Official source<span class="sr-only">: Sencif, No core application dependencies</span></a>
+</td>
+<td data-framework="spec-kit" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Development CLI and artifacts; stack chosen separately.</p>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md">Official source<span class="sr-only">: GitHub Spec Kit, No core application dependencies</span></a>
+</td>
+<td data-framework="openspec" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>CLI and documents; independent application stack.</p>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md">Official source<span class="sr-only">: OpenSpec, No core application dependencies</span></a>
+</td>
+<td data-framework="bmad" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Tools and skills; existing stack conventions.</p>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md">Official source<span class="sr-only">: BMAD Method, No core application dependencies</span></a>
+</td>
+<td data-framework="superpowers" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Development skills; stack adapted to the project.</p>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md">Official source<span class="sr-only">: Superpowers, No core application dependencies</span></a>
+</td>
+<td data-framework="aiup" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Document-based core; dependencies follow selected plugins.</p>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md">Official source<span class="sr-only">: AI Unified Process, No core application dependencies</span></a>
+</td>
+<td data-framework="template" data-result="P"><span class="comparison-result result-P">Partial / conditional</span>
+<p>Documents and tooling generated for the chosen stack.</p>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md">Official source<span class="sr-only">: Spec-Driven Template, No core application dependencies</span></a>
+</td>
+</tr>
+<tr data-criterion="license"><th scope="row" id="criterion-license"><span class="comparison-category">Installation and automation</span>License<small>Code license at the evaluated reference; trademarks can have additional rules.</small></th>
+<td data-framework="sencif" data-result="mit"><span class="comparison-result result-value">MIT; separate trademark policy.</span>
+<a class="comparison-source" href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/LICENSE">Official source<span class="sr-only">: Sencif, License</span></a>
+</td>
+<td data-framework="spec-kit" data-result="mit"><span class="comparison-result result-value">MIT.</span>
+<a class="comparison-source" href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/LICENSE">Official source<span class="sr-only">: GitHub Spec Kit, License</span></a>
+</td>
+<td data-framework="openspec" data-result="mit"><span class="comparison-result result-value">MIT.</span>
+<a class="comparison-source" href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/LICENSE">Official source<span class="sr-only">: OpenSpec, License</span></a>
+</td>
+<td data-framework="bmad" data-result="mit"><span class="comparison-result result-value">MIT; separate trademark policy.</span>
+<a class="comparison-source" href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/LICENSE">Official source<span class="sr-only">: BMAD Method, License</span></a>
+</td>
+<td data-framework="superpowers" data-result="mit"><span class="comparison-result result-value">MIT.</span>
+<a class="comparison-source" href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE">Official source<span class="sr-only">: Superpowers, License</span></a>
+</td>
+<td data-framework="aiup" data-result="apache"><span class="comparison-result result-value">Apache-2.0.</span>
+<a class="comparison-source" href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/LICENSE">Official source<span class="sr-only">: AI Unified Process, License</span></a>
+</td>
+<td data-framework="template" data-result="mit"><span class="comparison-result result-value">MIT.</span>
+<a class="comparison-source" href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/LICENSE">Official source<span class="sr-only">: Spec-Driven Template, License</span></a>
+</td>
+</tr>
+</tbody>
+</table></div></div></section>
+<section class="guide-section guide-section-tinted" id="method" aria-labelledby="method-title"><div class="shell comparison-method">
+<h2 id="method-title">What each result means</h2><p>Classifications are editorial assessments of official documentation and code pinned to commits of the listed versions. We have not run these seven tools in a comparative experiment. “Documented” describes an instruction or mechanism without guaranteeing that every agent will execute it correctly.</p><dl class="comparison-legend">
+<div><dt>Documented</dt><dd>The source prescribes or describes the mechanism within the criterion’s scope.</dd></div>
+<div><dt>Partial / conditional</dt><dd>The mechanism has a different scope, is optional, depends on configuration or requires an integration. Read the cell’s condition.</dd></div>
+<div><dt>Insufficient evidence</dt><dd>The inspected sources do not support a conclusion. This does not establish that the capability is absent; the whole ecosystem has not been audited.</dd></div>
+</dl><p>Focus, unit, installation and license rows describe facts or an editorial classification without assigning quality levels. Other rows compare documentary states. There are no scores or overall rankings. Cells with the same state do not count as different just because their explanations vary: always read their conditions.</p><h3>Limits of this review</h3><p>Spec Kit is described mainly through its SDD flow. BMAD covers Core Tools and Method 7.2.1: TEA and BMad Loop are identified as separate modules without evaluating their own versions or results. AIUP evaluates aiup-core 3.28.0; construction plugins and Werkstatt are identified as integration dependencies rather than standalone core capabilities. Spec-Driven Template is included as a process template: its author does not describe it as an application framework.</p><p>Persistent documents support context recovery; they do not prove universal continuity across models or recovery of unrecorded decisions. Declared compatibility is distinct from tested compatibility.</p><p>Updating a version requires reviewing affected cells and sources as well as its label. Each source links to the inspected commit. The research record retains an entry for each cell.</p>
+</div></section>
+<section class="guide-section" id="sources" aria-labelledby="sources-title"><div class="shell"><h2 id="sources-title">Versions and sources</h2><div class="comparison-sources">
+<article class="guide-reference-card" id="sources-sencif"><h3>Sencif</h3><dl><dt>Version / reference</dt><dd>1.0.0</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/Sencif/Sencif/commit/0b55ed9d039d7f3e22cc40b056372d04f78b74f5"><code>0b55ed9d039d7f3e22cc40b056372d04f78b74f5</code></a></dd></dl><p><a href="https://github.com/Sencif/Sencif/releases/tag/v1.0.0">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md"><code>.agents/index.md</code></a></li>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/documentation/SKILL.md"><code>.agents/skills/documentation/SKILL.md</code></a></li>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/trace/SKILL.md"><code>.agents/skills/trace/SKILL.md</code></a></li>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/environment/SKILL.md"><code>.agents/skills/environment/SKILL.md</code></a></li>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/project-definition/SKILL.md"><code>.agents/skills/project-definition/SKILL.md</code></a></li>
+<li><a href="https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/LICENSE"><code>LICENSE</code></a></li>
+</ul></details></article>
+<article class="guide-reference-card" id="sources-spec-kit"><h3>GitHub Spec Kit</h3><dl><dt>Version / reference</dt><dd>1.4.9</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/github/spec-kit/commit/37ab63b4bd3040d66dbdabfe212007500bf34b9d"><code>37ab63b4bd3040d66dbdabfe212007500bf34b9d</code></a></dd></dl><p><a href="https://github.com/github/spec-kit/releases/tag/v1.4.9">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/plan-template.md"><code>templates/plan-template.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/spec-template.md"><code>templates/spec-template.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/tasks-template.md"><code>templates/tasks-template.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/implement.md"><code>templates/commands/implement.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/analyze.md"><code>templates/commands/analyze.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/converge.md"><code>templates/commands/converge.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/how-to/existing-projects.md"><code>docs/how-to/existing-projects.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/workflows/overview.md"><code>docs/workflows/overview.md</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/LICENSE"><code>LICENSE</code></a></li>
+<li><a href="https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/extensions/git/README.md"><code>extensions/git/README.md</code></a></li>
+</ul></details></article>
+<article class="guide-reference-card" id="sources-openspec"><h3>OpenSpec</h3><dl><dt>Version / reference</dt><dd>2.3.0</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/Fission-AI/OpenSpec/commit/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e"><code>1cd87c4e811dbfe6f3bd380fe111aafa2fee017e</code></a></dd></dl><p><a href="https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/workflows.md"><code>docs/workflows.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/existing-projects.md"><code>docs/existing-projects.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md"><code>skills/openspec-verify-change/SKILL.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-apply-change/SKILL.md"><code>skills/openspec-apply-change/SKILL.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/schemas/spec-driven/templates/design.md"><code>schemas/spec-driven/templates/design.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/schemas/spec-driven/templates/tasks.md"><code>schemas/spec-driven/templates/tasks.md</code></a></li>
+<li><a href="https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/LICENSE"><code>LICENSE</code></a></li>
+</ul></details></article>
+<article class="guide-reference-card" id="sources-bmad"><h3>BMAD Method</h3><dl><dt>Version / reference</dt><dd>7.2.1</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/bmad-code-org/BMAD-METHOD/commit/5b9138e610fb5f9d16e302b4be3f5f031f440864"><code>5b9138e610fb5f9d16e302b4be3f5f031f440864</code></a></dd></dl><p><a href="https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/LICENSE"><code>LICENSE</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/configuration.md"><code>docs/reference/configuration.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-agent-dev/workflow.md"><code>skills/method/bmad-agent-dev/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-agent-po/workflow.md"><code>skills/method/bmad-agent-po/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build-auto/workflow.md"><code>skills/method/bmad-build-auto/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/workflow.md"><code>skills/method/bmad-build/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-code-review/workflow.md"><code>skills/method/bmad-code-review/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-qa-generate-e2e-tests/workflow.md"><code>skills/method/bmad-qa-generate-e2e-tests/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-retrospective/workflow.md"><code>skills/method/bmad-retrospective/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-walkthrough/workflow.md"><code>skills/method/bmad-walkthrough/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/toolsmith/bmad-toolsmith/shapes/rendered-agent/assets/workflow.md"><code>skills/toolsmith/bmad-toolsmith/shapes/rendered-agent/assets/workflow.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md"><code>docs/start/how-bmad-works.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/ticket-tree.md"><code>docs/reference/ticket-tree.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md"><code>skills/method/bmad-build/step-02-plan.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-03-implement.md"><code>skills/method/bmad-build/step-03-implement.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-04-review.md"><code>skills/method/bmad-build/step-04-review.md</code></a></li>
+<li><a href="https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md"><code>docs/existing-codebases/start-in-an-existing-codebase.md</code></a></li>
+</ul></details></article>
+<article class="guide-reference-card" id="sources-superpowers"><h3>Superpowers</h3><dl><dt>Version / reference</dt><dd>7.0.2</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/obra/superpowers/commit/22f0b463e7a5e579904dd6211a520321035526f7"><code>22f0b463e7a5e579904dd6211a520321035526f7</code></a></dd></dl><p><a href="https://github.com/obra/superpowers/releases/tag/v7.0.2">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md"><code>skills/brainstorming/SKILL.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md"><code>skills/writing-plans/SKILL.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md"><code>skills/executing-plans/SKILL.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md"><code>skills/subagent-driven-development/SKILL.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md"><code>skills/test-driven-development/SKILL.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md"><code>skills/verification-before-completion/SKILL.md</code></a></li>
+<li><a href="https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE"><code>LICENSE</code></a></li>
+</ul></details></article>
+<article class="guide-reference-card" id="sources-aiup"><h3>AI Unified Process</h3><dl><dt>Version / reference</dt><dd>aiup-core 3.28.0</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/AI-Unified-Process/marketplace/commit/adf0c044e889bbba8d361caa7bff36a88f92911c"><code>adf0c044e889bbba8d361caa7bff36a88f92911c</code></a></dd></dl><p><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/plugin.json">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/plugin.json"><code>aiup-core/plugin.json</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md"><code>aiup-core/README.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md"><code>docs/workflow.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-implement/SKILL.md"><code>aiup-core/skills/use-case-implement/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/test-case-coverage/SKILL.md"><code>aiup-core/skills/test-case-coverage/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/architecture-decision/SKILL.md"><code>aiup-core/skills/architecture-decision/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/entity-model/SKILL.md"><code>aiup-core/skills/entity-model/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/business-process/SKILL.md"><code>aiup-core/skills/business-process/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/LICENSE"><code>LICENSE</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/reverse-engineer/SKILL.md"><code>aiup-core/skills/reverse-engineer/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-diagram/SKILL.md"><code>aiup-core/skills/use-case-diagram/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md"><code>aiup-core/skills/use-case-coverage/SKILL.md</code></a></li>
+<li><a href="https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md"><code>docs/werkstatt.md</code></a></li>
+</ul></details></article>
+<article class="guide-reference-card" id="sources-template"><h3>Spec-Driven Template</h3><dl><dt>Version / reference</dt><dd>f4434fc (commit)</dd><dt>Review date</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd><dt>Evaluated commit</dt><dd><a href="https://github.com/asad-haider/spec-driven-template/commit/f4434fca9fa900a4c2e34d973f22b2066bcc47dc"><code>f4434fca9fa900a4c2e34d973f22b2066bcc47dc</code></a></dd></dl><p><a href="https://github.com/asad-haider/spec-driven-template/commit/f4434fca9fa900a4c2e34d973f22b2066bcc47dc">Confirmed release or reference</a></p><details><summary>Inspected official documents</summary><ul>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md"><code>README.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/implement-slice/SKILL.md"><code>.agents/skills/implement-slice/SKILL.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/verify-slice/SKILL.md"><code>.agents/skills/verify-slice/SKILL.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/setup-best-practices/SKILL.md"><code>.agents/skills/setup-best-practices/SKILL.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/adopt-existing-project/SKILL.md"><code>.agents/skills/adopt-existing-project/SKILL.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-spec/SKILL.md"><code>.agents/skills/write-spec/SKILL.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-adr/SKILL.md"><code>.agents/skills/write-adr/SKILL.md</code></a></li>
+<li><a href="https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/LICENSE"><code>LICENSE</code></a></li>
+</ul></details></article>
+</div><p><a href="#matrix">Back to the matrix</a></p></div></section></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="index.html#top">Sencif</a>
+      <p>Simplicity · Iteration · Traceability</p>
+      <a href="https://github.com/Sencif/Sencif" aria-describedby="footer-repository-status">Official repository</a>
+      <span id="footer-repository-status" class="sr-only">The official Sencif repository is publicly accessible.</span>
+    </div>
+  </footer>
+</body>
+</html>

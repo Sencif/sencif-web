@@ -1,0 +1,33 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-003 · Filtros progresivos de la matriz
+left to right direction
+component "Contenido inicial" {
+  rectangle "comparison.html\nFormulario oculto; tabla completa\ndata-framework, data-category, data-result" as EN [[../../../../docs/comparison.html]]
+  rectangle "es/comparacion.html\nMensajes localizados y mismo contrato" as ES [[../../../../docs/es/comparacion.html]]
+}
+component "Comportamiento" {
+  rectangle "comparison.js\nIIFE de inicialización\nupdate() privada; sin operaciones exportadas\nframeworkInputs, categoryInputs, rows" as Filters [[../../../../docs/assets/comparison.js]]
+}
+component "Presentación" {
+  rectangle "comparison.css\n[hidden], foco, overflow de región\n--framework-count" as CSS [[../../../../docs/assets/comparison.css]]
+}
+EN --> Filters : navegador ejecuta script defer
+ES --> Filters : navegador ejecuta script defer
+Filters --> EN : eventos change/click: actualiza hidden,\ndisabled, checked y role=status
+Filters --> ES : mismo comportamiento con textos del HTML
+EN ..> CSS : dependencia de presentación
+ES ..> CSS : dependencia de presentación
+Filters ..> CSS : establece --framework-count\ny atributos hidden
+note bottom of Filters
+  Las diferencias usan data-result.
+  Los textos explicativos no intervienen.
+  Restablecer devuelve scrollLeft y scrollTop a cero.
+  Sin JavaScript la tabla sigue completa.
+end note
+@enduml
+

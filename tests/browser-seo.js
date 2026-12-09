@@ -7,7 +7,8 @@ async (page) => {
     ["structure.html", "es/estructura.html"],
     ["skills.html", "es/skills.html"],
     ["installation.html", "es/instalacion.html"],
-    ["examples.html", "es/ejemplos.html"]
+    ["examples.html", "es/ejemplos.html"],
+    ["comparison.html", "es/comparacion.html"]
   ];
   const rows = [];
   const errors = [];

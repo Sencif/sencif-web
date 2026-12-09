@@ -1,0 +1,39 @@
+@startuml
+skinparam defaultFontName "Segoe UI"
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam ArrowColor #087DF5
+skinparam ComponentBackgroundColor #F0F6FF
+title T-002 · Páginas estáticas bilingües
+left to right direction
+component "Autoría opcional" {
+  rectangle "render_comparison.py\nmain() · load_data()\nrender_page(data, lang)\nrender_evidence(data)" as Render [[../../../../tools/render_comparison.py]]
+  artifact "comparison-data.json\nframeworks, categories, criteria, sources" as Data [[./comparison-data.json]]
+}
+component "Sitio estático" {
+  rectangle "docs/comparison.html\nTabla, metodología, versiones y fuentes\nSin operaciones públicas" as EN [[../../../../docs/comparison.html]]
+  rectangle "docs/es/comparacion.html\nContenido equivalente en español\nSin operaciones públicas" as ES [[../../../../docs/es/comparacion.html]]
+}
+component "Presentación compartida" {
+  rectangle "site.css\nCabecera, .guide-hero, .guide-section" as SiteCSS [[../../../../docs/assets/site.css]]
+  rectangle "comparison.css\nFiltros, tabla amplia, leyenda y fuentes\nRegión limitada a ventana; encabezado y criterio sticky\nSin operaciones públicas" as CSS [[../../../../docs/assets/comparison.css]]
+}
+component "Cabecera de referencia" {
+  rectangle "docs/skills.html\nCabecera y pie existentes" as ChromeEN [[../../../../docs/skills.html]]
+  rectangle "docs/es/skills.html\nCabecera y pie existentes" as ChromeES [[../../../../docs/es/skills.html]]
+}
+Render --> Data : load_data(): lee el contenido revisado
+Render --> ChromeEN : render_page(): lee cabecera y pie
+Render --> ChromeES : render_page(): lee cabecera y pie
+Render --> EN : main(): escribe render_page(data, en)
+Render --> ES : main(): escribe render_page(data, es)
+EN ..> CSS : dependencia stylesheet
+ES ..> CSS : dependencia stylesheet
+EN ..> SiteCSS : dependencia stylesheet
+ES ..> SiteCSS : dependencia stylesheet
+note bottom of EN
+  El navegador sirve HTML ya generado.
+  Python no se ejecuta al visitar o publicar.
+end note
+@enduml
+

@@ -137,6 +137,16 @@ La validación comprobará que el procedimiento puede ejecutarse y que las consu
 Incorporar en la cabecera de todas las páginas del sitio, tanto en inglés como en español, un botón de GitHub que enlace al repositorio oficial de Sencif: `https://github.com/Sencif/Sencif`. El botón mostrará dinámicamente el número de estrellas del repositorio para facilitar su descubrimiento y apoyar la participación de la comunidad.
 
 Integrar el botón con la identidad visual y la navegación existentes, adaptarlo a dispositivos móviles y cumplir los objetivos de accesibilidad establecidos en el apartado 4. Si el contador de estrellas no está disponible, el botón deberá seguir ofreciendo un enlace funcional al repositorio.
+
+<a id="req-013"></a>
+### REQ-013 — Comparación con otros frameworks de desarrollo con agentes de IA
+
+Incorporar una sección especializada que permita comparar Sencif con otros frameworks de desarrollo de software mediante agentes de IA. La comparación utilizará criterios explícitos y aplicados de forma coherente, distinguirá los datos verificables de las valoraciones y permitirá entender el alcance y las limitaciones de cada criterio.
+
+Para cada framework analizado, identificar las versiones evaluadas, la fecha de revisión y las fuentes oficiales que sustentan las afirmaciones y valoraciones. Mantener el contenido en inglés y español, conforme a REQ-007, y permitir acceder a la sección desde la navegación principal, conforme a REQ-008.
+
+Organizar el contenido de manera que se puedan actualizar las comparaciones e incorporar frameworks y criterios sin rehacer la sección. No presentar versiones, fuentes, resultados o valoraciones como actuales si no se han revisado; identificar la fecha de revisión para que el visitante pueda valorar la vigencia de la información.
+
 ## 3. Conceptos principales
 
 - **Sencif:** framework que gobierna el desarrollo de software mediante intenciones e iteraciones asistidas por agentes de IA.

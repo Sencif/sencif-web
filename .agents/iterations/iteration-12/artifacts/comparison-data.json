@@ -1,0 +1,5256 @@
+{
+  "reviewed": "2026-12-09",
+  "frameworks": [
+    {
+      "id": "sencif",
+      "name": "Sencif",
+      "version": "1.0.0",
+      "repo": "Sencif/Sencif",
+      "commit": "0b55ed9d039d7f3e22cc40b056372d04f78b74f5",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/Sencif/Sencif/releases/tag/v1.0.0"
+    },
+    {
+      "id": "spec-kit",
+      "name": "GitHub Spec Kit",
+      "version": "1.4.9",
+      "repo": "github/spec-kit",
+      "commit": "37ab63b4bd3040d66dbdabfe212007500bf34b9d",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/github/spec-kit/releases/tag/v1.4.9"
+    },
+    {
+      "id": "openspec",
+      "name": "OpenSpec",
+      "version": "2.3.0",
+      "repo": "Fission-AI/OpenSpec",
+      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0"
+    },
+    {
+      "id": "bmad",
+      "name": "BMAD Method",
+      "version": "7.2.1",
+      "repo": "bmad-code-org/BMAD-METHOD",
+      "commit": "5b9138e610fb5f9d16e302b4be3f5f031f440864",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1"
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "version": "7.0.2",
+      "repo": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/obra/superpowers/releases/tag/v7.0.2"
+    },
+    {
+      "id": "aiup",
+      "name": "AI Unified Process",
+      "version": "aiup-core 3.28.0",
+      "repo": "AI-Unified-Process/marketplace",
+      "commit": "adf0c044e889bbba8d361caa7bff36a88f92911c",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/plugin.json"
+    },
+    {
+      "id": "template",
+      "name": "Spec-Driven Template",
+      "version": "f4434fc (commit)",
+      "repo": "asad-haider/spec-driven-template",
+      "commit": "f4434fca9fa900a4c2e34d973f22b2066bcc47dc",
+      "reviewed": "2026-12-09",
+      "release": "https://github.com/asad-haider/spec-driven-template/commit/f4434fca9fa900a4c2e34d973f22b2066bcc47dc"
+    }
+  ],
+  "categories": [
+    {
+      "id": "method",
+      "es": "Metodología",
+      "en": "Methodology"
+    },
+    {
+      "id": "planning",
+      "es": "Requisitos y planificación",
+      "en": "Requirements and planning"
+    },
+    {
+      "id": "trace",
+      "es": "Trazabilidad y documentación",
+      "en": "Traceability and documentation"
+    },
+    {
+      "id": "modeling",
+      "es": "Modelado del software",
+      "en": "Software modeling"
+    },
+    {
+      "id": "quality",
+      "es": "Calidad y validación",
+      "en": "Quality and validation"
+    },
+    {
+      "id": "context",
+      "es": "Contexto y proyectos existentes",
+      "en": "Context and existing projects"
+    },
+    {
+      "id": "installation",
+      "es": "Instalación y automatización",
+      "en": "Installation and automation"
+    }
+  ],
+  "sources": {
+    "sencif:README.md": {
+      "framework": "sencif",
+      "path": "README.md",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/README.md",
+      "blob": "28f7543cdd10acee35f14d52b169d569d519e557",
+      "consulted": "2026-12-09"
+    },
+    "sencif:.agents/index.md": {
+      "framework": "sencif",
+      "path": ".agents/index.md",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/index.md",
+      "blob": "5cc2dea53278602638adefe70d08bde25717c79c",
+      "consulted": "2026-12-09"
+    },
+    "sencif:.agents/skills/documentation/SKILL.md": {
+      "framework": "sencif",
+      "path": ".agents/skills/documentation/SKILL.md",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/documentation/SKILL.md",
+      "blob": "1c069bd2e18294d77705c8df7dc763552dfbb2a7",
+      "consulted": "2026-12-09"
+    },
+    "sencif:.agents/skills/trace/SKILL.md": {
+      "framework": "sencif",
+      "path": ".agents/skills/trace/SKILL.md",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/trace/SKILL.md",
+      "blob": "4e81d5152019b828fe9fb878b03392aaf3376670",
+      "consulted": "2026-12-09"
+    },
+    "sencif:.agents/skills/environment/SKILL.md": {
+      "framework": "sencif",
+      "path": ".agents/skills/environment/SKILL.md",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/environment/SKILL.md",
+      "blob": "9176cbfac2f4b098398b45e75ffb8db96db1a087",
+      "consulted": "2026-12-09"
+    },
+    "sencif:.agents/skills/project-definition/SKILL.md": {
+      "framework": "sencif",
+      "path": ".agents/skills/project-definition/SKILL.md",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/.agents/skills/project-definition/SKILL.md",
+      "blob": "8106170741fdf119f00a1bc8d08f2e4fd33a8c20",
+      "consulted": "2026-12-09"
+    },
+    "sencif:LICENSE": {
+      "framework": "sencif",
+      "path": "LICENSE",
+      "url": "https://github.com/Sencif/Sencif/blob/0b55ed9d039d7f3e22cc40b056372d04f78b74f5/LICENSE",
+      "blob": "3ad515cd7e19a5ad5aaa549bde1a1fc1072fb536",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:README.md": {
+      "framework": "spec-kit",
+      "path": "README.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/README.md",
+      "blob": "a4ea4f520add603de250c59f96037f0eb7be46e5",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:templates/plan-template.md": {
+      "framework": "spec-kit",
+      "path": "templates/plan-template.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/plan-template.md",
+      "blob": "36f2eab16880bac670fe43cbe7ef2b9bc8c3aa2f",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:templates/spec-template.md": {
+      "framework": "spec-kit",
+      "path": "templates/spec-template.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/spec-template.md",
+      "blob": "ceb28776215a098e977650ac090c785dcbf53651",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:templates/tasks-template.md": {
+      "framework": "spec-kit",
+      "path": "templates/tasks-template.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/tasks-template.md",
+      "blob": "7fff087cc5a3c51a889d865fd9126607a032d233",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:templates/commands/implement.md": {
+      "framework": "spec-kit",
+      "path": "templates/commands/implement.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/implement.md",
+      "blob": "f98ba525de1bb29efdb520695a4fd3fa8499bbf6",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:templates/commands/analyze.md": {
+      "framework": "spec-kit",
+      "path": "templates/commands/analyze.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/analyze.md",
+      "blob": "5a70ce093b0b3af161dc1ad2443ade81e8cf60da",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:templates/commands/converge.md": {
+      "framework": "spec-kit",
+      "path": "templates/commands/converge.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/templates/commands/converge.md",
+      "blob": "f6a44c3e91b3c0100aa4553d498e758b1125b9a5",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:docs/how-to/existing-projects.md": {
+      "framework": "spec-kit",
+      "path": "docs/how-to/existing-projects.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/how-to/existing-projects.md",
+      "blob": "2da331aeb89b0be174914e3d4ea46b84d4354835",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:docs/workflows/overview.md": {
+      "framework": "spec-kit",
+      "path": "docs/workflows/overview.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/docs/workflows/overview.md",
+      "blob": "82677a94b266be80df70f933a99f0465bed91452",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:LICENSE": {
+      "framework": "spec-kit",
+      "path": "LICENSE",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/LICENSE",
+      "blob": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+      "consulted": "2026-12-09"
+    },
+    "openspec:README.md": {
+      "framework": "openspec",
+      "path": "README.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/README.md",
+      "blob": "2b0de6a451eada6930a01a7f2cf63d863e5759db",
+      "consulted": "2026-12-09"
+    },
+    "openspec:docs/workflows.md": {
+      "framework": "openspec",
+      "path": "docs/workflows.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/workflows.md",
+      "blob": "cbdc5d230b754b58b5f2cc5ba9f01389c18dbfda",
+      "consulted": "2026-12-09"
+    },
+    "openspec:docs/existing-projects.md": {
+      "framework": "openspec",
+      "path": "docs/existing-projects.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/docs/existing-projects.md",
+      "blob": "8e879d440792b3ef1a5e90076600490c56710929",
+      "consulted": "2026-12-09"
+    },
+    "openspec:skills/openspec-verify-change/SKILL.md": {
+      "framework": "openspec",
+      "path": "skills/openspec-verify-change/SKILL.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-verify-change/SKILL.md",
+      "blob": "ba8f8fdb82ff18adb0f0810407e5b0de799a3ec7",
+      "consulted": "2026-12-09"
+    },
+    "openspec:skills/openspec-apply-change/SKILL.md": {
+      "framework": "openspec",
+      "path": "skills/openspec-apply-change/SKILL.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/skills/openspec-apply-change/SKILL.md",
+      "blob": "c6d75523da33215d6651743dadd39d5db2fc8b4c",
+      "consulted": "2026-12-09"
+    },
+    "openspec:schemas/spec-driven/templates/design.md": {
+      "framework": "openspec",
+      "path": "schemas/spec-driven/templates/design.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/schemas/spec-driven/templates/design.md",
+      "blob": "dc6ca739e9d336a9c187d7ee773e53da48666175",
+      "consulted": "2026-12-09"
+    },
+    "openspec:schemas/spec-driven/templates/tasks.md": {
+      "framework": "openspec",
+      "path": "schemas/spec-driven/templates/tasks.md",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/schemas/spec-driven/templates/tasks.md",
+      "blob": "148874e6fb6261a61b37706a020a6c90847f204e",
+      "consulted": "2026-12-09"
+    },
+    "openspec:LICENSE": {
+      "framework": "openspec",
+      "path": "LICENSE",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e/LICENSE",
+      "blob": "e1ae484c4b14624a2f25987236434960fa29feb1",
+      "consulted": "2026-12-09"
+    },
+    "bmad:LICENSE": {
+      "framework": "bmad",
+      "path": "LICENSE",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/LICENSE",
+      "blob": "557212d307dbed13aa72e8f158c9e4a626a3243a",
+      "consulted": "2026-12-09"
+    },
+    "bmad:README.md": {
+      "framework": "bmad",
+      "path": "README.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md",
+      "blob": "a4a9ac0046e9c454c2e6786b7d6394472623b5c4",
+      "consulted": "2026-12-09"
+    },
+    "bmad:docs/reference/configuration.md": {
+      "framework": "bmad",
+      "path": "docs/reference/configuration.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/configuration.md",
+      "blob": "51b4877f92d7f0cc51acf70f493b706c12159f74",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-agent-dev/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-agent-dev/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-agent-dev/workflow.md",
+      "blob": "ee1fcb41075836f516325a32796f836d902415c4",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-agent-po/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-agent-po/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-agent-po/workflow.md",
+      "blob": "a15aba354e4a3f4f8cd87d7c84b79b5383144fee",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-build-auto/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-build-auto/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build-auto/workflow.md",
+      "blob": "86c6c187308af8c2289a1ec19c24ad28406a5616",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-build/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-build/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/workflow.md",
+      "blob": "e81ebb01bc3cbdfbcef3e77a5698f158a184fadd",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-code-review/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-code-review/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-code-review/workflow.md",
+      "blob": "64ad5885870628ed7f2b5841010e7161fd65ba5d",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-qa-generate-e2e-tests/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-qa-generate-e2e-tests/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-qa-generate-e2e-tests/workflow.md",
+      "blob": "6c6ce7ebc041e571f144e1b04a2762bbb3dafe38",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-retrospective/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-retrospective/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-retrospective/workflow.md",
+      "blob": "931b89bca6e8eac34d8585805a360c32ad937d87",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-walkthrough/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-walkthrough/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-walkthrough/workflow.md",
+      "blob": "fc6a6ffa1faccda616357beb73f5d32da397c7c7",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/toolsmith/bmad-toolsmith/shapes/rendered-agent/assets/workflow.md": {
+      "framework": "bmad",
+      "path": "skills/toolsmith/bmad-toolsmith/shapes/rendered-agent/assets/workflow.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/toolsmith/bmad-toolsmith/shapes/rendered-agent/assets/workflow.md",
+      "blob": "49954a018cc7286b25c61b205cae420f986f9afe",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:README.md": {
+      "framework": "superpowers",
+      "path": "README.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
+      "blob": "c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:skills/brainstorming/SKILL.md": {
+      "framework": "superpowers",
+      "path": "skills/brainstorming/SKILL.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md",
+      "blob": "9eb0edc7fedf26e1d3e2f3f223e5bcc5058aed6a",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:skills/writing-plans/SKILL.md": {
+      "framework": "superpowers",
+      "path": "skills/writing-plans/SKILL.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md",
+      "blob": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:skills/executing-plans/SKILL.md": {
+      "framework": "superpowers",
+      "path": "skills/executing-plans/SKILL.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md",
+      "blob": "ea23196d745043eefb0287387112825d2ca99f05",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:skills/subagent-driven-development/SKILL.md": {
+      "framework": "superpowers",
+      "path": "skills/subagent-driven-development/SKILL.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md",
+      "blob": "45195787cb3f5d141af203e2fdc12f158be14522",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:skills/test-driven-development/SKILL.md": {
+      "framework": "superpowers",
+      "path": "skills/test-driven-development/SKILL.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md",
+      "blob": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:skills/verification-before-completion/SKILL.md": {
+      "framework": "superpowers",
+      "path": "skills/verification-before-completion/SKILL.md",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md",
+      "blob": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+      "consulted": "2026-12-09"
+    },
+    "superpowers:LICENSE": {
+      "framework": "superpowers",
+      "path": "LICENSE",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+      "blob": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "consulted": "2026-12-09"
+    },
+    "aiup:README.md": {
+      "framework": "aiup",
+      "path": "README.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/README.md",
+      "blob": "f83fbfa5bd7eecb942bdad920bb3b6030a369675",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/plugin.json": {
+      "framework": "aiup",
+      "path": "aiup-core/plugin.json",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/plugin.json",
+      "blob": "e26f04cbb242ce74296bf708b5dd6faf5f616669",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/README.md": {
+      "framework": "aiup",
+      "path": "aiup-core/README.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/README.md",
+      "blob": "8263918067086078ccef85cde13178283b5c3fc4",
+      "consulted": "2026-12-09"
+    },
+    "aiup:docs/workflow.md": {
+      "framework": "aiup",
+      "path": "docs/workflow.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/workflow.md",
+      "blob": "d0edcd0df8583c22611e686ae7aaa78d024ca425",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/use-case-implement/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/use-case-implement/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-implement/SKILL.md",
+      "blob": "e487f4af2fd3ab2c1256adcf19cb7c8dae848c11",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/test-case-coverage/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/test-case-coverage/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/test-case-coverage/SKILL.md",
+      "blob": "6a4fe5fe70ebf5227b28f96289bf6088ba021727",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/architecture-decision/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/architecture-decision/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/architecture-decision/SKILL.md",
+      "blob": "a08914458500331644f9ea964dbcd8301daf65b0",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/entity-model/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/entity-model/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/entity-model/SKILL.md",
+      "blob": "ddf038ca165538bc30fc7b1dee0c1221e6bea91f",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/business-process/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/business-process/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/business-process/SKILL.md",
+      "blob": "a79b57b1fad75a6c6ccee9236373dbeb9c865fcb",
+      "consulted": "2026-12-09"
+    },
+    "aiup:LICENSE": {
+      "framework": "aiup",
+      "path": "LICENSE",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/LICENSE",
+      "blob": "1cdff8d1377b3c44501fef631e9d6067732f7209",
+      "consulted": "2026-12-09"
+    },
+    "template:README.md": {
+      "framework": "template",
+      "path": "README.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/README.md",
+      "blob": "a2b3c9e8e81d4959cf72eca5b0d8b51761cf326b",
+      "consulted": "2026-12-09"
+    },
+    "template:.agents/skills/implement-slice/SKILL.md": {
+      "framework": "template",
+      "path": ".agents/skills/implement-slice/SKILL.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/implement-slice/SKILL.md",
+      "blob": "b917e942d5b3813150bfcf3f5437d29503cf2ab7",
+      "consulted": "2026-12-09"
+    },
+    "template:.agents/skills/verify-slice/SKILL.md": {
+      "framework": "template",
+      "path": ".agents/skills/verify-slice/SKILL.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/verify-slice/SKILL.md",
+      "blob": "f65efbaa406f536dab5ea72f80d64a56e937b47f",
+      "consulted": "2026-12-09"
+    },
+    "template:.agents/skills/setup-best-practices/SKILL.md": {
+      "framework": "template",
+      "path": ".agents/skills/setup-best-practices/SKILL.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/setup-best-practices/SKILL.md",
+      "blob": "d895fadd6f265fe2333c7e72378b37883560d8f8",
+      "consulted": "2026-12-09"
+    },
+    "template:.agents/skills/adopt-existing-project/SKILL.md": {
+      "framework": "template",
+      "path": ".agents/skills/adopt-existing-project/SKILL.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/adopt-existing-project/SKILL.md",
+      "blob": "b2e75eee703d88f958a3c01b916c3d17098a3568",
+      "consulted": "2026-12-09"
+    },
+    "template:.agents/skills/write-spec/SKILL.md": {
+      "framework": "template",
+      "path": ".agents/skills/write-spec/SKILL.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-spec/SKILL.md",
+      "blob": "69891ec9d4ba90f313627fc78be608b07b02bdee",
+      "consulted": "2026-12-09"
+    },
+    "template:.agents/skills/write-adr/SKILL.md": {
+      "framework": "template",
+      "path": ".agents/skills/write-adr/SKILL.md",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/.agents/skills/write-adr/SKILL.md",
+      "blob": "de433f5da97eb9f7988cf8ffe9ff0ec832f9a617",
+      "consulted": "2026-12-09"
+    },
+    "template:LICENSE": {
+      "framework": "template",
+      "path": "LICENSE",
+      "url": "https://github.com/asad-haider/spec-driven-template/blob/f4434fca9fa900a4c2e34d973f22b2066bcc47dc/LICENSE",
+      "blob": "2f122ee8c40bb04407579438c38489e789c576d7",
+      "consulted": "2026-12-09"
+    },
+    "bmad:docs/start/how-bmad-works.md": {
+      "framework": "bmad",
+      "path": "docs/start/how-bmad-works.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/start/how-bmad-works.md",
+      "blob": "4cdbbcec0367b00c7f08beae67c9dc661ee6f0d5",
+      "consulted": "2026-12-09"
+    },
+    "bmad:docs/reference/ticket-tree.md": {
+      "framework": "bmad",
+      "path": "docs/reference/ticket-tree.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/reference/ticket-tree.md",
+      "blob": "5521d80933f7b1f922de79930dea7529eb22c98c",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-build/step-02-plan.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-build/step-02-plan.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-02-plan.md",
+      "blob": "923469af2b746aa4688460146fa5a348957a472e",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-build/step-03-implement.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-build/step-03-implement.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-03-implement.md",
+      "blob": "86fdf1ebcfc0e802bea3f9f881d235d91fbe43b1",
+      "consulted": "2026-12-09"
+    },
+    "bmad:skills/method/bmad-build/step-04-review.md": {
+      "framework": "bmad",
+      "path": "skills/method/bmad-build/step-04-review.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/skills/method/bmad-build/step-04-review.md",
+      "blob": "5df307502a1e4836653bf420f280565a9b905022",
+      "consulted": "2026-12-09"
+    },
+    "bmad:docs/existing-codebases/start-in-an-existing-codebase.md": {
+      "framework": "bmad",
+      "path": "docs/existing-codebases/start-in-an-existing-codebase.md",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/docs/existing-codebases/start-in-an-existing-codebase.md",
+      "blob": "e6669eab327292622461d7f077ea2c45c939a387",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/reverse-engineer/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/reverse-engineer/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/reverse-engineer/SKILL.md",
+      "blob": "a03869ae89c7e3f773056667c3d37b31be6c8662",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/use-case-diagram/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/use-case-diagram/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-diagram/SKILL.md",
+      "blob": "4e7179f6bc8eedc548aa85961bfb9804259ec9d2",
+      "consulted": "2026-12-09"
+    },
+    "aiup:aiup-core/skills/use-case-coverage/SKILL.md": {
+      "framework": "aiup",
+      "path": "aiup-core/skills/use-case-coverage/SKILL.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/skills/use-case-coverage/SKILL.md",
+      "blob": "4069728ea0689102e5badfa276cdc759fbcf6306",
+      "consulted": "2026-12-09"
+    },
+    "aiup:docs/werkstatt.md": {
+      "framework": "aiup",
+      "path": "docs/werkstatt.md",
+      "url": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/docs/werkstatt.md",
+      "blob": "05cbb3e502f28fbb5f248944767382eb6092401f",
+      "consulted": "2026-12-09"
+    },
+    "spec-kit:extensions/git/README.md": {
+      "framework": "spec-kit",
+      "path": "extensions/git/README.md",
+      "url": "https://github.com/github/spec-kit/blob/37ab63b4bd3040d66dbdabfe212007500bf34b9d/extensions/git/README.md",
+      "blob": "c0cb7b5d00d0a0c30d30a25d212b6bf018a7935f",
+      "consulted": "2026-12-09"
+    }
+  },
+  "criteria": [
+    {
+      "id": "focus",
+      "category": "method",
+      "name": {
+        "es": "Enfoque principal",
+        "en": "Primary focus"
+      },
+      "scope": {
+        "es": "Concepto que organiza el procedimiento documentado; clasificación editorial.",
+        "en": "Concept organizing the documented process; editorial classification."
+      },
+      "cells": {
+        "sencif": {
+          "result": "intentions",
+          "note": {
+            "es": "Intenciones",
+            "en": "Intentions"
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "specifications",
+          "note": {
+            "es": "Especificaciones (flujo SDD).",
+            "en": "Specifications (SDD flow)."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "changes",
+          "note": {
+            "es": "Cambios sobre especificaciones.",
+            "en": "Changes to specifications."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "stories",
+          "note": {
+            "es": "Historias, épicas e iniciativas.",
+            "en": "Stories, epics and initiatives."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md"
+          ]
+        },
+        "superpowers": {
+          "result": "skills-design",
+          "note": {
+            "es": "Skills y diseño.",
+            "en": "Skills and design."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "requirements-usecases",
+          "note": {
+            "es": "Requisitos y casos de uso.",
+            "en": "Requirements and use cases."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "specifications",
+          "note": {
+            "es": "Especificaciones por slice.",
+            "en": "Specifications per slice."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "unit",
+      "category": "method",
+      "name": {
+        "es": "Unidad de desarrollo",
+        "en": "Development unit"
+      },
+      "scope": {
+        "es": "Unidad habitual del flujo; no mide tamaño ni productividad.",
+        "en": "Usual workflow unit; measures neither size nor productivity."
+      },
+      "cells": {
+        "sencif": {
+          "result": "iteration",
+          "note": {
+            "es": "Iteración",
+            "en": "Iteration"
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "feature",
+          "note": {
+            "es": "Funcionalidad (flujo SDD).",
+            "en": "Feature (SDD flow)."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "change",
+          "note": {
+            "es": "Cambio.",
+            "en": "Change."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "story",
+          "note": {
+            "es": "Historia o cambio acotado.",
+            "en": "Story or bounded change."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md"
+          ]
+        },
+        "superpowers": {
+          "result": "task-feature",
+          "note": {
+            "es": "Tarea o funcionalidad.",
+            "en": "Task or feature."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "usecase",
+          "note": {
+            "es": "Caso de uso.",
+            "en": "Use case."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "slice",
+          "note": {
+            "es": "Slice.",
+            "en": "Slice."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "incremental",
+      "category": "method",
+      "name": {
+        "es": "Desarrollo iterativo e incremental",
+        "en": "Iterative, incremental development"
+      },
+      "scope": {
+        "es": "El flujo permite repetir incrementos sobre el mismo proyecto.",
+        "en": "The workflow supports repeated increments in the same project."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Iteraciones repetidas con validación.",
+            "en": "Repeated iterations with validation."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Repite implementar/converger por funcionalidad.",
+            "en": "Repeats implement/converge per feature."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Cambios, sincronización y archivo iterativos.",
+            "en": "Iterative changes, synchronization and archiving."
+          },
+          "sources": [
+            "openspec:docs/workflows.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Build se repite por historia; retrospectiva por épica.",
+            "en": "Build repeats per story; retrospective per epic."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Plan dividido en tareas y revisiones sucesivas.",
+            "en": "Plan split into tasks and successive reviews."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Cambios y casos de uso con estado propio.",
+            "en": "Changes and use cases with their own state."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Bucle especificar, implementar, verificar y commit.",
+            "en": "Specify, implement, verify and commit loop."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "technology",
+      "category": "method",
+      "name": {
+        "es": "Independencia tecnológica",
+        "en": "Technology independence"
+      },
+      "scope": {
+        "es": "La metodología puede adaptar el stack; distinguir núcleo y plugins específicos.",
+        "en": "The method can adapt the stack; distinguish core from stack plugins."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "No impone lenguaje ni arquitectura.",
+            "en": "No prescribed language or architecture."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "El plan declara el stack del proyecto.",
+            "en": "The plan declares the project's stack."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Contexto y esquema adaptables al proyecto.",
+            "en": "Project-adaptable context and schema."
+          },
+          "sources": [
+            "openspec:docs/existing-projects.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Build investiga código y convenciones del proyecto.",
+            "en": "Build investigates project code and conventions."
+          },
+          "sources": [
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "La planificación sigue convenciones del código existente.",
+            "en": "Planning follows existing codebase conventions."
+          },
+          "sources": [
+            "superpowers:skills/writing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Núcleo independiente; construcción mediante plugins de capa.",
+            "en": "Stack-independent core; construction through layer plugins."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Elige y registra un stack por proyecto.",
+            "en": "Chooses and records a stack per project."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "agents",
+      "category": "method",
+      "name": {
+        "es": "Distintos agentes",
+        "en": "Multiple agents"
+      },
+      "scope": {
+        "es": "Compatibilidad declarada con más de un agente, sin probar equivalencia.",
+        "en": "Declared support for multiple agents, without testing equivalence."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Independencia declarada, condicionada a capacidades.",
+            "en": "Declared independence, subject to capabilities."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Integraciones documentadas para distintos agentes.",
+            "en": "Documented integrations for multiple agents."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Compatibilidad declarada con más de 30 herramientas.",
+            "en": "Declared support for over 30 tools."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Instalación para distintas herramientas con skills.",
+            "en": "Installation for multiple skill-capable tools."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Instalación específica para múltiples agentes.",
+            "en": "Agent-specific installation for multiple agents."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Claude Code y otros agentes mediante skills.",
+            "en": "Claude Code and other agents through skills."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Compatibilidad declarada con Claude Code, Codex y OpenCode.",
+            "en": "Declared support for Claude Code, Codex and OpenCode."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "roles",
+      "category": "method",
+      "name": {
+        "es": "Roles predefinidos",
+        "en": "Predefined roles"
+      },
+      "scope": {
+        "es": "Personas o responsabilidades especializadas suministradas por el método.",
+        "en": "Specialist personas or responsibilities supplied by the method."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:README.md",
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:docs/workflows.md",
+            "openspec:docs/existing-projects.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Analista, PM, PO, UX, arquitecto y desarrollador.",
+            "en": "Analyst, PM, PO, UX, architect and developer."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Implementador y revisores en el flujo con subagentes.",
+            "en": "Implementer and reviewers in the subagent flow."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Expertos de dominio y arquitecto; auditores especializados.",
+            "en": "Domain experts and architect; specialist auditors."
+          },
+          "sources": [
+            "aiup:docs/werkstatt.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "up",
+      "category": "method",
+      "name": {
+        "es": "Fases del Proceso Unificado",
+        "en": "Unified Process phases"
+      },
+      "scope": {
+        "es": "Inception, Elaboration, Construction y Transition como fases explícitas.",
+        "en": "Inception, Elaboration, Construction and Transition as explicit phases."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:README.md",
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:docs/workflows.md",
+            "openspec:docs/existing-projects.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md",
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md",
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md",
+            "superpowers:skills/writing-plans/SKILL.md",
+            "superpowers:skills/subagent-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Inception, Elaboration, Construction y Transition.",
+            "en": "Inception, Elaboration, Construction and Transition."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "definition",
+      "category": "planning",
+      "name": {
+        "es": "Definición global del proyecto",
+        "en": "Project-wide definition"
+      },
+      "scope": {
+        "es": "Documento transversal de propósito, requisitos y directrices; una constitución tiene alcance distinto.",
+        "en": "Cross-cutting purpose, requirements and guidance; a constitution has a different scope."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Definición transversal normativa.",
+            "en": "Normative cross-cutting project definition."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "La constitución recoge principios transversales.",
+            "en": "The constitution records cross-cutting principles."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "config.yaml aporta contexto; alcance configurable.",
+            "en": "config.yaml provides context; configurable scope."
+          },
+          "sources": [
+            "openspec:docs/existing-projects.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "PRDs y contexto compartidos; sin documento global único equivalente.",
+            "en": "Shared PRDs and context; no equivalent single global document."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Diseño por proyecto; cambios pequeños se acuerdan en chat.",
+            "en": "Project designs; small changes agreed in chat."
+          },
+          "sources": [
+            "superpowers:skills/brainstorming/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Visión, requisitos y arquitectura persistentes.",
+            "en": "Persistent vision, requirements and architecture."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Visión y documentos base del proyecto.",
+            "en": "Project vision and baseline documents."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "requirements",
+      "category": "planning",
+      "name": {
+        "es": "Catálogo global de requisitos",
+        "en": "Global requirements catalog"
+      },
+      "scope": {
+        "es": "Requisitos persistentes del proyecto, diferenciados de los de una sola funcionalidad.",
+        "en": "Persistent project requirements, distinguished from a single feature's requirements."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Requisitos con ID y ancla únicos.",
+            "en": "Requirements with unique IDs and anchors."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Requisitos FR-* por funcionalidad.",
+            "en": "FR-* requirements per feature."
+          },
+          "sources": [
+            "spec-kit:templates/spec-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "specs/ conserva requisitos y escenarios.",
+            "en": "specs/ retains requirements and scenarios."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Requisitos por iniciativa y épica; alcance jerárquico.",
+            "en": "Per-initiative and per-epic requirements; hierarchical scope."
+          },
+          "sources": [
+            "bmad:docs/reference/ticket-tree.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Especificaciones y planes por trabajo.",
+            "en": "Specifications and plans per piece of work."
+          },
+          "sources": [
+            "superpowers:skills/writing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Catálogo docs/requirements.md con IDs.",
+            "en": "docs/requirements.md catalog with IDs."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Visión, backlog y especificaciones por slice.",
+            "en": "Vision, backlog and per-slice specifications."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "usecases",
+      "category": "planning",
+      "name": {
+        "es": "Casos de uso con identificadores",
+        "en": "Identified use cases"
+      },
+      "scope": {
+        "es": "Documentos o entradas explícitos de casos de uso con ID estable; no basta una historia.",
+        "en": "Explicit use-case documents or entries with stable IDs; a story alone does not qualify."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "El plan asigna identificadores UC-XXX.",
+            "en": "The plan assigns UC-XXX identifiers."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:README.md",
+            "spec-kit:templates/spec-template.md",
+            "spec-kit:templates/plan-template.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:docs/workflows/overview.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:docs/existing-projects.md",
+            "openspec:README.md",
+            "openspec:skills/openspec-apply-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md",
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-build/step-02-plan.md",
+            "bmad:skills/method/bmad-build/workflow.md",
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/brainstorming/SKILL.md",
+            "superpowers:skills/writing-plans/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "UC-XXX con reglas BR-YYY y especificación.",
+            "en": "UC-XXX with BR-YYY rules and specification."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/write-spec/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "intentions",
+      "category": "planning",
+      "name": {
+        "es": "Catálogo independiente de intenciones",
+        "en": "Separate intention catalog"
+      },
+      "scope": {
+        "es": "Colección de resultados deseados separada de planes y tareas.",
+        "en": "Collection of intended outcomes separate from plans and tasks."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Catálogo separado de las iteraciones.",
+            "en": "Catalog separate from iterations."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:README.md",
+            "spec-kit:templates/spec-template.md",
+            "spec-kit:templates/plan-template.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:docs/workflows/overview.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:docs/existing-projects.md",
+            "openspec:README.md",
+            "openspec:skills/openspec-apply-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md",
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-build/step-02-plan.md",
+            "bmad:skills/method/bmad-build/workflow.md",
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/brainstorming/SKILL.md",
+            "superpowers:skills/writing-plans/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:docs/workflow.md",
+            "aiup:aiup-core/README.md",
+            "aiup:docs/werkstatt.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/write-spec/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "plan",
+      "category": "planning",
+      "name": {
+        "es": "Plan persistente",
+        "en": "Persistent plan"
+      },
+      "scope": {
+        "es": "Un plan técnico guardado y recuperable, no solo una conversación.",
+        "en": "A saved, recoverable technical plan beyond the conversation."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Plan de iteración guardado en Markdown.",
+            "en": "Iteration plan saved in Markdown."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "plan.md y artefactos de investigación.",
+            "en": "plan.md and research artifacts."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Propuesta, especificaciones y diseño por cambio.",
+            "en": "Proposal, specifications and design per change."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Plan persistente con estado y trazas.",
+            "en": "Persistent plan with state and traces."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Planes persistidos en docs/superpowers/plans/.",
+            "en": "Plans persisted in docs/superpowers/plans/."
+          },
+          "sources": [
+            "superpowers:skills/writing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Especificación y stack guían construcción; alcance distinto.",
+            "en": "Specification and stack guide construction; different scope."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Plan de slice; persistencia según especificación.",
+            "en": "Slice plan; persistence depends on the specification."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tasks",
+      "category": "planning",
+      "name": {
+        "es": "Documento independiente de tareas",
+        "en": "Separate task document"
+      },
+      "scope": {
+        "es": "Lista de tareas en archivo propio; tareas dentro del plan cuentan como parciales.",
+        "en": "Task list in its own file; tasks within a plan count as partial."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Archivo *.tasks.md independiente.",
+            "en": "Separate *.tasks.md file."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "tasks.md con IDs y referencias a historias.",
+            "en": "tasks.md with IDs and story references."
+          },
+          "sources": [
+            "spec-kit:templates/tasks-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "tasks.md independiente en el esquema spec-driven.",
+            "en": "Separate tasks.md in the spec-driven schema."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Las tareas se guardan dentro del plan.",
+            "en": "Tasks are stored within the plan."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Tareas dentro del documento de plan.",
+            "en": "Tasks within the plan document."
+          },
+          "sources": [
+            "superpowers:skills/writing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Orquestación por casos y capas; sin tasks.md obligatorio.",
+            "en": "Use-case and layer orchestration; no required tasks.md established."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Checklist de slice; sin tasks.md independiente prescrito.",
+            "en": "Slice checklist; no prescribed separate tasks.md."
+          },
+          "sources": [
+            "template:.agents/skills/write-spec/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "approval",
+      "category": "planning",
+      "name": {
+        "es": "Aprobación humana previa",
+        "en": "Prior human approval"
+      },
+      "scope": {
+        "es": "El procedimiento prevé revisión humana antes de implementar; no implica un bloqueo automático.",
+        "en": "The process provides human review before implementation; this does not imply an automatic gate."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "first-work-plan=true exige aprobación del usuario.",
+            "en": "first-work-plan=true requires user approval."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Revisión de resultados entre comandos.",
+            "en": "Review results between commands."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Revisar el plan antes de escribir código.",
+            "en": "Review the plan before writing code."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Build ofrece aprobar y continuar o detenerse.",
+            "en": "Build offers approve-and-continue or stop."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Acuerdo de diseño antes del plan y código.",
+            "en": "Design agreement before planning and coding."
+          },
+          "sources": [
+            "superpowers:skills/brainstorming/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Approved es el gate de construcción.",
+            "en": "Approved is the construction gate."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Bootstrap, adopción y reglas tienen gates humanos.",
+            "en": "Bootstrap, adoption and rules have human gates."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "continuous",
+      "category": "planning",
+      "name": {
+        "es": "Ejecución sin revisión manual del plan",
+        "en": "Execution without manual plan review"
+      },
+      "scope": {
+        "es": "Un modo documentado omite la revisión manual del plan; no equivale a omitir toda aprobación.",
+        "en": "A documented mode omits manual plan review; it does not mean omitting all approval."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "first-work-plan=false permite ejecución continua.",
+            "en": "first-work-plan=false permits continuous execution."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Workflows componibles; el SDD incluido tiene gates.",
+            "en": "Composable workflows; bundled SDD has gates."
+          },
+          "sources": [
+            "spec-kit:docs/workflows/overview.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "Apply continúa tareas; las fuentes no confirman un modo que omita la revisión manual del plan.",
+            "en": "Apply continues tasks; sources do not establish a mode omitting manual plan review."
+          },
+          "sources": [
+            "openspec:skills/openspec-apply-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "bmad-build-auto funciona sin interacción humana.",
+            "en": "bmad-build-auto runs without human interaction."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Plan autorizado se ejecuta sin pausas entre tareas.",
+            "en": "An authorized plan runs without per-task pauses."
+          },
+          "sources": [
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Werkstatt construye casos ya Approved; no omite esa aprobación.",
+            "en": "Werkstatt builds already Approved cases; approval remains required."
+          },
+          "sources": [
+            "aiup:docs/werkstatt.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Implement-slice procede si no hay bloqueos.",
+            "en": "Implement-slice proceeds when unblocked."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "codeTrace",
+      "category": "trace",
+      "name": {
+        "es": "Requisitos → implementación",
+        "en": "Requirements → implementation"
+      },
+      "scope": {
+        "es": "Relaciones identificables entre requisitos y código; especificar si son convenciones o auditorías.",
+        "en": "Identifiable relationships between requirements and code; specify conventions or audits."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Árbol requisito → caso → tarea → código.",
+            "en": "Requirement → use case → task → code tree."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Converge contrasta código con spec, plan y tareas.",
+            "en": "Converge compares code with spec, plan and tasks."
+          },
+          "sources": [
+            "spec-kit:templates/commands/converge.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Verify mapea requisitos a implementación en perfil ampliado.",
+            "en": "Verify maps requirements to implementation in expanded profile."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Traces y Code Map del plan enlazan alcance y código.",
+            "en": "Plan Traces and Code Map relate scope and code."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Brief por tarea y revisión contra especificación.",
+            "en": "Per-task brief and specification review."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Marcadores UC-XXX BR-YYY enlazan reglas y código.",
+            "en": "UC-XXX BR-YYY markers relate rules and code."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-implement/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Spec y definición de terminado guían implementación.",
+            "en": "Spec and definition of done guide implementation."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "testTrace",
+      "category": "trace",
+      "name": {
+        "es": "Requisitos → pruebas",
+        "en": "Requirements → tests"
+      },
+      "scope": {
+        "es": "Pruebas vinculadas al comportamiento especificado; no es cobertura de líneas.",
+        "en": "Tests linked to specified behavior; this is not line coverage."
+      },
+      "cells": {
+        "sencif": {
+          "result": "P",
+          "note": {
+            "es": "La validación relaciona criterios y comprobaciones.",
+            "en": "Validation relates criteria and checks."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Escenarios comprobables; pruebas opcionales en plantilla.",
+            "en": "Testable scenarios; tests optional in template."
+          },
+          "sources": [
+            "spec-kit:templates/tasks-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Verify comprueba cobertura de escenarios.",
+            "en": "Verify checks scenario coverage."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Cada fila de matriz requiere prueba ejecutada y aprobada.",
+            "en": "Each matrix row requires an executed passing test."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-03-implement.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Prueba fallida por tarea; sin catálogo global de requisitos.",
+            "en": "Failing test per task; no global requirement catalog established."
+          },
+          "sources": [
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Auditorías de casos y journeys contra código y pruebas.",
+            "en": "Use-case and journey audits against code and tests."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Cada comportamiento nombrado debe tener una prueba.",
+            "en": "Each named behavior must have a test."
+          },
+          "sources": [
+            "template:.agents/skills/verify-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "codeMap",
+      "category": "trace",
+      "name": {
+        "es": "Mapa de código acumulativo global",
+        "en": "Global cumulative code map"
+      },
+      "scope": {
+        "es": "Mapa transversal actualizado entre incrementos; un mapa local del plan no es equivalente.",
+        "en": "Cross-cutting map updated across increments; a plan-local map is not equivalent."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "code-map.md acumulativo entre iteraciones.",
+            "en": "Cumulative code-map.md across iterations."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/commands/converge.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:templates/commands/analyze.md",
+            "spec-kit:docs/how-to/existing-projects.md",
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md",
+            "openspec:README.md",
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Code Map local de cada plan; no mapa global equivalente.",
+            "en": "Per-plan Code Map; not an equivalent global map."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md",
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-implement/SKILL.md",
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md",
+            "aiup:docs/workflow.md",
+            "aiup:aiup-core/skills/architecture-decision/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/verify-slice/SKILL.md",
+            "template:README.md",
+            "template:.agents/skills/write-adr/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "traceQuery",
+      "category": "trace",
+      "name": {
+        "es": "Consulta específica de trazabilidad",
+        "en": "Dedicated traceability query"
+      },
+      "scope": {
+        "es": "Procedimiento o herramienta que consulta relaciones de trazabilidad.",
+        "en": "A procedure or tool querying traceability relationships."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Skill trace de consulta de solo lectura.",
+            "en": "Read-only trace query skill."
+          },
+          "sources": [
+            "sencif:.agents/skills/trace/SKILL.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Analyze consulta relaciones entre artefactos, con alcance distinto.",
+            "en": "Analyze queries relationships between artifacts, with a different scope."
+          },
+          "sources": [
+            "spec-kit:templates/commands/analyze.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Verify inspecciona specs, tareas y diseño.",
+            "en": "Verify inspects specs, tasks and design."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "tickets.py trace comprueba cobertura de IDs declarados.",
+            "en": "tickets.py trace checks declared-ID coverage."
+          },
+          "sources": [
+            "bmad:docs/reference/ticket-tree.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md",
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Skills use-case-coverage y test-case-coverage.",
+            "en": "use-case-coverage and test-case-coverage skills."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/verify-slice/SKILL.md",
+            "template:README.md",
+            "template:.agents/skills/write-adr/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "history",
+      "category": "trace",
+      "name": {
+        "es": "Historial documental de incrementos",
+        "en": "Documented increment history"
+      },
+      "scope": {
+        "es": "Artefactos persistentes de incrementos anteriores; conservación efectiva depende del proyecto.",
+        "en": "Persistent artifacts from past increments; actual retention depends on the project."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Planes, tareas y validaciones versionados.",
+            "en": "Versioned plans, tasks and validations."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Política de persistencia elegida por el proyecto.",
+            "en": "Persistence policy chosen by the project."
+          },
+          "sources": [
+            "spec-kit:docs/how-to/existing-projects.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Archivo de cambios y sincronización de specs.",
+            "en": "Change archive and spec synchronization."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Árbol de tickets, planes y retrospectivas.",
+            "en": "Ticket tree, plans and retrospectives."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-retrospective/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Planes y ledger conservan decisiones y ejecución.",
+            "en": "Plans and ledger retain decisions and execution."
+          },
+          "sources": [
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Artefactos y notas de versión; estado mutable de casos.",
+            "en": "Artifacts and release notes; mutable use-case state."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Spec, sincronización documental y commit por slice.",
+            "en": "Spec, document synchronization and commit per slice."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "validation",
+      "category": "trace",
+      "name": {
+        "es": "Informe de validación por incremento",
+        "en": "Per-increment validation report"
+      },
+      "scope": {
+        "es": "Informe persistente que relaciona objetivos y verificaciones; un resumen en chat es parcial.",
+        "en": "Persistent report relating goals and checks; an in-chat summary is partial."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Informe *.validation.md por iteración.",
+            "en": "An iteration-specific *.validation.md report."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Implement/converge informan en la sesión.",
+            "en": "Implement/converge report in-session."
+          },
+          "sources": [
+            "spec-kit:templates/commands/converge.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Verify produce informe; no exige archivo propio.",
+            "en": "Verify produces a report; no separate file required."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Auto Run Result y retrospectivas; alcance variable.",
+            "en": "Auto Run Result and retrospectives; variable scope."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Evidencia de comandos y revisión; no informe por incremento fijo.",
+            "en": "Command evidence and review; no fixed per-increment report."
+          },
+          "sources": [
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Auditorías por caso; informe HTML opcional.",
+            "en": "Per-use-case audits; optional HTML report."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Verify comunica comandos y resultados; informe no impuesto.",
+            "en": "Verify reports commands and results; no mandated report file."
+          },
+          "sources": [
+            "template:.agents/skills/verify-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "participation",
+      "category": "trace",
+      "name": {
+        "es": "Registro de agentes y modelos",
+        "en": "Agent and model participation record"
+      },
+      "scope": {
+        "es": "Registro explícito de identidad, modelo y actividades; no basta un log técnico.",
+        "en": "Explicit identity, model and activity record; a technical log alone does not qualify."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Tablas de agente, proveedor, modelo y actividades.",
+            "en": "Tables of agent, provider, model and activities."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/commands/converge.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:templates/commands/analyze.md",
+            "spec-kit:docs/how-to/existing-projects.md",
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md",
+            "openspec:README.md",
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md",
+            "bmad:skills/method/bmad-build/step-03-implement.md",
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-retrospective/workflow.md",
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md",
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-implement/SKILL.md",
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md",
+            "aiup:docs/workflow.md",
+            "aiup:aiup-core/skills/architecture-decision/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/verify-slice/SKILL.md",
+            "template:README.md",
+            "template:.agents/skills/write-adr/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "export",
+      "category": "trace",
+      "name": {
+        "es": "Exportación CSV y PDF",
+        "en": "CSV and PDF export"
+      },
+      "scope": {
+        "es": "Exportación de trazabilidad en ambos formatos; HTML se identifica como alcance distinto.",
+        "en": "Traceability export in both formats; HTML is identified as a different scope."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Skill opcional: Markdown, CSV y PDF.",
+            "en": "Optional skill: Markdown, CSV and PDF."
+          },
+          "sources": [
+            "sencif:.agents/skills/documentation/SKILL.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/commands/converge.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:templates/commands/analyze.md",
+            "spec-kit:docs/how-to/existing-projects.md",
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md",
+            "openspec:README.md",
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md",
+            "bmad:skills/method/bmad-build/step-03-implement.md",
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-retrospective/workflow.md",
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md",
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Informe HTML; no se acredita equivalencia CSV/PDF.",
+            "en": "HTML report; CSV/PDF equivalence not established."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/verify-slice/SKILL.md",
+            "template:README.md",
+            "template:.agents/skills/write-adr/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "adr",
+      "category": "trace",
+      "name": {
+        "es": "Decisiones formales (ADR)",
+        "en": "Formal decisions (ADR)"
+      },
+      "scope": {
+        "es": "Registros ADR con estructura y ciclo propios; decisiones en un plan son parciales.",
+        "en": "Structured ADR records with their own lifecycle; plan decisions are partial."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md",
+            "sencif:.agents/skills/trace/SKILL.md",
+            "sencif:.agents/skills/documentation/SKILL.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "research.md registra decisiones; no formato ADR propio.",
+            "en": "research.md records decisions; no dedicated ADR format."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "design.md incluye decisiones y alternativas.",
+            "en": "design.md includes decisions and alternatives."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md",
+            "bmad:skills/method/bmad-build/step-03-implement.md",
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-retrospective/workflow.md",
+            "bmad:skills/method/bmad-build-auto/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md",
+            "superpowers:skills/executing-plans/SKILL.md",
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Skill architecture-decision y ciclo ADR.",
+            "en": "architecture-decision skill and ADR lifecycle."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/architecture-decision/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Skill write-adr y ADR-0001 de stack.",
+            "en": "write-adr skill and stack ADR-0001."
+          },
+          "sources": [
+            "template:.agents/skills/write-adr/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ucDiagram",
+      "category": "modeling",
+      "name": {
+        "es": "Diagramas de casos de uso",
+        "en": "Use-case diagrams"
+      },
+      "scope": {
+        "es": "Procedimiento explícito de modelado de actores y casos de uso.",
+        "en": "Explicit procedure for modeling actors and use cases."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Skill use-case-diagram genera PlantUML.",
+            "en": "use-case-diagram skill produces PlantUML."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-diagram/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "components",
+      "category": "modeling",
+      "name": {
+        "es": "Componentes por tarea",
+        "en": "Components per task"
+      },
+      "scope": {
+        "es": "Diagramas de componentes asociados sistemáticamente a cada tarea completada.",
+        "en": "Component diagrams systematically associated with each completed task."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Componentes reales por tarea completada.",
+            "en": "Actual components per completed task."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-diagram/SKILL.md",
+            "aiup:aiup-core/skills/entity-model/SKILL.md",
+            "aiup:aiup-core/skills/business-process/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sequence",
+      "category": "modeling",
+      "name": {
+        "es": "Secuencias por tarea",
+        "en": "Sequences per task"
+      },
+      "scope": {
+        "es": "Diagramas de secuencia asociados sistemáticamente a cada tarea completada.",
+        "en": "Sequence diagrams systematically associated with each completed task."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Interacciones reales por tarea completada.",
+            "en": "Actual interactions per completed task."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-diagram/SKILL.md",
+            "aiup:aiup-core/skills/entity-model/SKILL.md",
+            "aiup:aiup-core/skills/business-process/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "svg",
+      "category": "modeling",
+      "name": {
+        "es": "SVG sistemático con PlantUML",
+        "en": "Systematic PlantUML SVG"
+      },
+      "scope": {
+        "es": "Exigencia de generar y verificar SVG, no solo almacenar código PlantUML.",
+        "en": "Requirement to generate and verify SVG, beyond storing PlantUML sources."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Generación y comprobación real de SVG.",
+            "en": "Actual SVG generation and verification."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Se prescribe fuente PlantUML; SVG sistemático no confirmado.",
+            "en": "PlantUML source prescribed; systematic SVG not established."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-diagram/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "umlLinks",
+      "category": "modeling",
+      "name": {
+        "es": "Enlaces UML → código",
+        "en": "UML → code links"
+      },
+      "scope": {
+        "es": "Enlaces navegables desde los elementos UML hasta sus archivos fuente.",
+        "en": "Navigable links from UML elements to source files."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Enlaces relativos a fuentes desde UML/SVG.",
+            "en": "Relative source links from UML/SVG."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-diagram/SKILL.md",
+            "aiup:aiup-core/skills/entity-model/SKILL.md",
+            "aiup:aiup-core/skills/business-process/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dataModel",
+      "category": "modeling",
+      "name": {
+        "es": "Modelo de datos documentado",
+        "en": "Documented data model"
+      },
+      "scope": {
+        "es": "Artefacto de entidades o datos según el dominio; no exige base de datos.",
+        "en": "Entity or data artifact as appropriate to the domain; no database required."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "data-model.md como artefacto de planificación.",
+            "en": "data-model.md as a planning artifact."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Diseño opcional según necesidades del cambio.",
+            "en": "Design as needed for the change."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Mermaid ER y tablas de atributos.",
+            "en": "Mermaid ER and attribute tables."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/entity-model/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "DATA_MODEL.md cuando el proyecto contiene datos.",
+            "en": "DATA_MODEL.md for data-bearing projects."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bpmn",
+      "category": "modeling",
+      "name": {
+        "es": "Modelado BPMN",
+        "en": "BPMN modeling"
+      },
+      "scope": {
+        "es": "Producción explícita de modelos BPMN; un diagrama de flujo genérico no basta.",
+        "en": "Explicit production of BPMN models; a generic flowchart does not qualify."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/plan-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:schemas/spec-driven/templates/design.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Skill business-process produce BPMN 2.0.",
+            "en": "business-process skill produces BPMN 2.0."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/business-process/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "acceptance",
+      "category": "quality",
+      "name": {
+        "es": "Criterios de aceptación",
+        "en": "Acceptance criteria"
+      },
+      "scope": {
+        "es": "Condiciones observables para juzgar el resultado.",
+        "en": "Observable conditions for judging the outcome."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Criterios de éxito de la intención.",
+            "en": "Intention success criteria."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Escenarios y criterios de éxito por funcionalidad.",
+            "en": "Scenarios and success criteria per feature."
+          },
+          "sources": [
+            "spec-kit:templates/spec-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Requisitos SHALL y escenarios WHEN/THEN.",
+            "en": "SHALL requirements and WHEN/THEN scenarios."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "EARS atómicos y matriz de verificación.",
+            "en": "Atomic EARS and verification matrix."
+          },
+          "sources": [
+            "bmad:docs/reference/ticket-tree.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Verificación de requisitos mediante checklist.",
+            "en": "Requirements verification through a checklist."
+          },
+          "sources": [
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Acceptance protocol y condiciones de casos.",
+            "en": "Acceptance protocol and use-case conditions."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "AC por comportamiento y prueba correspondiente.",
+            "en": "AC per behavior and matching test."
+          },
+          "sources": [
+            "template:.agents/skills/write-spec/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tests",
+      "category": "quality",
+      "name": {
+        "es": "Ejecución de pruebas",
+        "en": "Test execution"
+      },
+      "scope": {
+        "es": "Instrucciones para ejecutar pruebas; separar extensiones y mera inspección.",
+        "en": "Instructions to run tests; distinguish extensions and inspection alone."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Ejecutar pruebas y comprobar mecanismos activos.",
+            "en": "Run tests and verify active mechanisms."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Implement valida pruebas; tasks las hace opcionales.",
+            "en": "Implement validates tests; tasks makes them optional."
+          },
+          "sources": [
+            "spec-kit:templates/commands/implement.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Verify inspecciona pruebas; ejecución según proyecto.",
+            "en": "Verify inspects tests; execution is project-specific."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Audita pruebas ejecutadas contra matriz del plan.",
+            "en": "Audits executed tests against the plan matrix."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-03-implement.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Ejecutar pruebas antes de afirmar éxito.",
+            "en": "Run tests before claiming success."
+          },
+          "sources": [
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Orquestadores del núcleo ejecutan skills de capa instaladas.",
+            "en": "Core orchestrators run installed layer skills."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Ejecuta lint, tipos y pruebas del stack.",
+            "en": "Runs stack lint, types and tests."
+          },
+          "sources": [
+            "template:.agents/skills/verify-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regression",
+      "category": "quality",
+      "name": {
+        "es": "Pruebas de regresión",
+        "en": "Regression testing"
+      },
+      "scope": {
+        "es": "Verificar comportamiento existente tras cambios; depende del alcance y las pruebas disponibles.",
+        "en": "Verify existing behavior after changes; depends on scope and available tests."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Exige pruebas de regresión necesarias.",
+            "en": "Requires necessary regression tests."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Adopción exige suites unitarias y de integración existentes.",
+            "en": "Adoption uses existing unit and integration suites."
+          },
+          "sources": [
+            "spec-kit:docs/how-to/existing-projects.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "QA añade pruebas para proteger comportamiento existente.",
+            "en": "QA adds tests to protect existing behavior."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-qa-generate-e2e-tests/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Verifica el ciclo rojo/verde de regresión.",
+            "en": "Verifies the regression red/green cycle."
+          },
+          "sources": [
+            "superpowers:skills/verification-before-completion/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Werkstatt ejecuta suites de build y tests del stack.",
+            "en": "Werkstatt runs stack build and test suites."
+          },
+          "sources": [
+            "aiup:docs/werkstatt.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Especifica invariantes y AC de regresión.",
+            "en": "Specifies invariants and regression ACs."
+          },
+          "sources": [
+            "template:.agents/skills/write-spec/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tdd",
+      "category": "quality",
+      "name": {
+        "es": "TDD como regla general",
+        "en": "TDD as a general rule"
+      },
+      "scope": {
+        "es": "Regla de prueba fallida antes del código; planear pruebas primero no basta.",
+        "en": "Failing-test-before-code rule; planning tests first alone does not qualify."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Pruebas antes del código cuando se solicitan.",
+            "en": "Tests before code when requested."
+          },
+          "sources": [
+            "spec-kit:templates/tasks-template.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-build/step-03-implement.md",
+            "bmad:skills/method/bmad-qa-generate-e2e-tests/workflow.md",
+            "bmad:skills/method/bmad-build/step-04-review.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Prueba fallida antes de código de producción.",
+            "en": "Failing test before production code."
+          },
+          "sources": [
+            "superpowers:skills/test-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:docs/workflow.md",
+            "aiup:aiup-core/README.md",
+            "aiup:docs/werkstatt.md",
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Escribe prueba, observa fallo y después implementa.",
+            "en": "Writes a test, observes failure, then implements."
+          },
+          "sources": [
+            "template:.agents/skills/implement-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "audit",
+      "category": "quality",
+      "name": {
+        "es": "Auditoría de cobertura de especificaciones",
+        "en": "Specification coverage audit"
+      },
+      "scope": {
+        "es": "Análisis explícito especificación/código/pruebas; no equivale a cobertura de líneas.",
+        "en": "Explicit specification/code/test analysis; distinct from line coverage."
+      },
+      "cells": {
+        "sencif": {
+          "result": "P",
+          "note": {
+            "es": "Criterios y trazabilidad; sin auditor especializado.",
+            "en": "Criteria and traceability; no dedicated auditor."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Converge detecta trabajo incumplido contra especificación.",
+            "en": "Converge detects unmet work against specification."
+          },
+          "sources": [
+            "spec-kit:templates/commands/converge.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Verificación de completitud, corrección y coherencia.",
+            "en": "Completeness, correctness and coherence verification."
+          },
+          "sources": [
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Auditoría de matriz exige pruebas realmente ejecutadas.",
+            "en": "Matrix audit requires actually executed tests."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-03-implement.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Revisión de especificación por tarea y rama.",
+            "en": "Per-task and branch specification review."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Auditoría de cobertura de especificación, no de líneas.",
+            "en": "Specification coverage audit, distinct from line coverage."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Gate comportamiento ↔ prueba y control de duplicación.",
+            "en": "Behavior ↔ test gate and duplication checks."
+          },
+          "sources": [
+            "template:.agents/skills/verify-slice/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lint",
+      "category": "quality",
+      "name": {
+        "es": "Generación de configuración de linters",
+        "en": "Linter configuration generation"
+      },
+      "scope": {
+        "es": "El método genera configuración ejecutable del linter, no solo recomienda lint.",
+        "en": "The method generates runnable linter configuration, beyond recommending lint."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/spec-template.md",
+            "spec-kit:templates/commands/implement.md",
+            "spec-kit:docs/how-to/existing-projects.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:templates/commands/converge.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:docs/reference/ticket-tree.md",
+            "bmad:skills/method/bmad-build/step-03-implement.md",
+            "bmad:skills/method/bmad-qa-generate-e2e-tests/workflow.md",
+            "bmad:skills/method/bmad-build/step-04-review.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/verification-before-completion/SKILL.md",
+            "superpowers:skills/test-driven-development/SKILL.md",
+            "superpowers:skills/subagent-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:docs/workflow.md",
+            "aiup:aiup-core/README.md",
+            "aiup:docs/werkstatt.md",
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Genera reglas y configuración ejecutable por stack.",
+            "en": "Generates per-stack rules and runnable configuration."
+          },
+          "sources": [
+            "template:.agents/skills/setup-best-practices/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "subagents",
+      "category": "quality",
+      "name": {
+        "es": "Revisión mediante subagentes",
+        "en": "Subagent review"
+      },
+      "scope": {
+        "es": "Revisión especializada con contexto separado cuando el anfitrión la soporta.",
+        "en": "Specialist review in a separate context when supported by the host."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:templates/spec-template.md",
+            "spec-kit:templates/commands/implement.md",
+            "spec-kit:docs/how-to/existing-projects.md",
+            "spec-kit:templates/tasks-template.md",
+            "spec-kit:templates/commands/converge.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:skills/openspec-verify-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Revisión por lentes según configuración y anfitrión.",
+            "en": "Lens-based review according to configuration and host."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-04-review.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Revisor por tarea y revisión global de rama.",
+            "en": "Per-task reviewer and whole-branch review."
+          },
+          "sources": [
+            "superpowers:skills/subagent-driven-development/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "uc-coverage-layered de solo lectura.",
+            "en": "Read-only uc-coverage-layered."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/use-case-coverage/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:.agents/skills/write-spec/SKILL.md",
+            "template:.agents/skills/verify-slice/SKILL.md",
+            "template:.agents/skills/implement-slice/SKILL.md",
+            "template:.agents/skills/setup-best-practices/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "state",
+      "category": "context",
+      "name": {
+        "es": "Estado persistente del procedimiento",
+        "en": "Persistent workflow state"
+      },
+      "scope": {
+        "es": "Estado recuperable de tareas o ejecución; no se confunde con guardar el historial de chat.",
+        "en": "Recoverable task or run state; distinct from retaining chat history."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "current.conf y documentos de iteración.",
+            "en": "current.conf and iteration documents."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Runs persistentes con status y resume.",
+            "en": "Persistent runs with status and resume."
+          },
+          "sources": [
+            "spec-kit:docs/workflows/overview.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "CLI obtiene estado y progreso de tareas.",
+            "en": "CLI obtains task state and progress."
+          },
+          "sources": [
+            "openspec:skills/openspec-apply-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Estado persistido en frontmatter de planes.",
+            "en": "State persisted in plan frontmatter."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/workflow.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Ledger y helpers conservan trabajo y decisiones.",
+            "en": "Ledger and helpers retain work and decisions."
+          },
+          "sources": [
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Estados Draft, Reviewed, Approved, Tested y Done.",
+            "en": "Draft, Reviewed, Approved, Tested and Done states."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Backlog y specs persistentes; todos del proyecto.",
+            "en": "Persistent backlog and specs, owned by the project."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sessions",
+      "category": "context",
+      "name": {
+        "es": "Continuación en nuevas sesiones",
+        "en": "Continuation in new sessions"
+      },
+      "scope": {
+        "es": "El flujo documenta recuperar trabajo desde artefactos; no es una prueba empírica entre modelos.",
+        "en": "The flow documents recovering work from artifacts; not an empirical cross-model test."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Continuidad documental declarada; no ensayo comparativo.",
+            "en": "Declared document-based continuity; no comparative experiment."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Resume continúa desde el estado persistido.",
+            "en": "Resume continues from persisted state."
+          },
+          "sources": [
+            "spec-kit:docs/workflows/overview.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Apply carga contexto y tareas persistentes.",
+            "en": "Apply loads persistent context and tasks."
+          },
+          "sources": [
+            "openspec:skills/openspec-apply-change/SKILL.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Aprobar y detener permite reanudar en otra sesión.",
+            "en": "Approve-and-stop allows resuming in a fresh session."
+          },
+          "sources": [
+            "bmad:skills/method/bmad-build/step-02-plan.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Recuperación desde plan y ledger; límites del anfitrión.",
+            "en": "Recovery from plan and ledger; host limitations."
+          },
+          "sources": [
+            "superpowers:skills/executing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Pasos leen documentos; se documentan sesiones nuevas.",
+            "en": "Steps read documents; fresh sessions are documented."
+          },
+          "sources": [
+            "aiup:docs/workflow.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Recomienda una sesión nueva por slice.",
+            "en": "Recommends a fresh session per slice."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "existing",
+      "category": "context",
+      "name": {
+        "es": "Adopción de proyectos existentes",
+        "en": "Existing-project adoption"
+      },
+      "scope": {
+        "es": "Incorporación documentada en un repositorio con código previo.",
+        "en": "Documented adoption in a repository with existing code."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Instalación conservando el repositorio existente.",
+            "en": "Installation preserving the existing repository."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Guía específica para repositorios existentes.",
+            "en": "Dedicated existing-repository guide."
+          },
+          "sources": [
+            "spec-kit:docs/how-to/existing-projects.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "Guía de adopción en proyectos existentes.",
+            "en": "Existing-project adoption guide."
+          },
+          "sources": [
+            "openspec:docs/existing-projects.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Adopción guiada en un código existente.",
+            "en": "Guided adoption in existing codebases."
+          },
+          "sources": [
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Planificación usa arquitectura y patrones existentes.",
+            "en": "Planning uses existing architecture and patterns."
+          },
+          "sources": [
+            "superpowers:skills/writing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Reverse-engineer deriva artefactos del código.",
+            "en": "Reverse-engineer derives artifacts from code."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/reverse-engineer/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Skill adopt-existing-project con encuesta y gates.",
+            "en": "adopt-existing-project skill with survey and gates."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "reverse",
+      "category": "context",
+      "name": {
+        "es": "Especificaciones desde código",
+        "en": "Specifications from code"
+      },
+      "scope": {
+        "es": "Procedimiento explícito de reconstrucción; investigar código para un cambio es parcial.",
+        "en": "Explicit reconstruction procedure; investigating code for a change is partial."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:.agents/index.md",
+            "sencif:README.md",
+            "sencif:.agents/skills/environment/SKILL.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Exploración del código para nuevas funcionalidades.",
+            "en": "Code investigation for new features."
+          },
+          "sources": [
+            "spec-kit:docs/how-to/existing-projects.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Exploración para deltas; no conversión íntegra de docs.",
+            "en": "Investigation for deltas; no wholesale doc conversion."
+          },
+          "sources": [
+            "openspec:docs/existing-projects.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Investiga código; documentación añadida cuando hace falta.",
+            "en": "Investigates code; documentation added when needed."
+          },
+          "sources": [
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:skills/executing-plans/SKILL.md",
+            "superpowers:skills/writing-plans/SKILL.md",
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Reconstruye casos, especificaciones y entidades.",
+            "en": "Reconstructs use cases, specifications and entities."
+          },
+          "sources": [
+            "aiup:aiup-core/skills/reverse-engineer/SKILL.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Deriva baseline; excluye retro-especificar comportamiento.",
+            "en": "Derives a baseline; excludes retro-specifying behavior."
+          },
+          "sources": [
+            "template:.agents/skills/adopt-existing-project/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "environment",
+      "category": "context",
+      "name": {
+        "es": "Diagnóstico del entorno",
+        "en": "Environment diagnosis"
+      },
+      "scope": {
+        "es": "Comprobaciones operativas de herramientas; detectar una instalación por sí solo es parcial.",
+        "en": "Functional tool checks; detecting an installation alone is partial."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "Skill con pruebas operativas de herramientas.",
+            "en": "Skill with functional tool checks."
+          },
+          "sources": [
+            "sencif:.agents/skills/environment/SKILL.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Prerequisitos y comprobaciones de artefactos.",
+            "en": "Prerequisites and artifact checks."
+          },
+          "sources": [
+            "spec-kit:templates/commands/implement.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Prerequisitos del CLI y configuración del proyecto.",
+            "en": "CLI prerequisites and project setup."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Setup y evaluación de preparación del repositorio.",
+            "en": "Setup and repository readiness assessment."
+          },
+          "sources": [
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Worktrees incluyen setup y baseline de pruebas.",
+            "en": "Worktrees include setup and test baseline."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Prerequisitos del núcleo y de plugins tecnológicos.",
+            "en": "Prerequisites for core and technology plugins."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Genera tooling y verifica que sus comandos funcionen.",
+            "en": "Generates tooling and verifies working commands."
+          },
+          "sources": [
+            "template:.agents/skills/setup-best-practices/SKILL.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cli",
+      "category": "installation",
+      "name": {
+        "es": "CLI propia",
+        "en": "Dedicated CLI"
+      },
+      "scope": {
+        "es": "Ejecutable propio del proyecto; distinguir comandos del agente y scripts auxiliares.",
+        "en": "Project-specific executable; distinguish agent commands and helper scripts."
+      },
+      "cells": {
+        "sencif": {
+          "result": "files-only",
+          "note": {
+            "es": "No incluye CLI; instrucciones y archivos.",
+            "en": "No CLI; instructions and files."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Specify CLI; comandos del agente aparte.",
+            "en": "Specify CLI; separate agent commands."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "CLI openspec.",
+            "en": "openspec CLI."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "CLI bmad-method; skills separadas.",
+            "en": "bmad-method CLI; separate skills."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "host-plugin",
+          "note": {
+            "es": "Plugin/skills; helpers, sin CLI autónoma equivalente.",
+            "en": "Plugin/skills; helpers, no equivalent standalone CLI."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "skills-plugins",
+          "note": {
+            "es": "Skills/plugins; sin CLI del núcleo equivalente.",
+            "en": "Skills/plugins; no equivalent core CLI established."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "template-skills",
+          "note": {
+            "es": "Plantilla y skills; sin CLI mantenida.",
+            "en": "Template and skills; no maintained CLI."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "install",
+      "category": "installation",
+      "name": {
+        "es": "Instalación",
+        "en": "Installation"
+      },
+      "scope": {
+        "es": "Mecanismo documentado de adopción; descripción sin recomendación global.",
+        "en": "Documented adoption mechanism; description without an overall recommendation."
+      },
+      "cells": {
+        "sencif": {
+          "result": "files",
+          "note": {
+            "es": "Copiar e integrar archivos.",
+            "en": "Copy and merge files."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "cli",
+          "note": {
+            "es": "CLI de Python con uv.",
+            "en": "Python CLI through uv."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "cli",
+          "note": {
+            "es": "CLI nativa o gestor de paquetes.",
+            "en": "Native CLI or package manager."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "installer",
+          "note": {
+            "es": "Instalador, Skills CLI o marketplace.",
+            "en": "Installer, Skills CLI or marketplace."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "plugin",
+          "note": {
+            "es": "Plugin o integración según agente.",
+            "en": "Plugin or integration by agent."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "plugins",
+          "note": {
+            "es": "aiup-core más plugins tecnológicos opcionales.",
+            "en": "aiup-core plus optional technology plugins."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "template",
+          "note": {
+            "es": "Plantilla GitHub o clonación.",
+            "en": "GitHub template or clone."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "update",
+      "category": "installation",
+      "name": {
+        "es": "Actualización asistida",
+        "en": "Assisted updates"
+      },
+      "scope": {
+        "es": "Ruta documentada de actualización por herramientas propias o gestor anfitrión.",
+        "en": "Documented update route through project tools or the host manager."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md",
+            "sencif:.agents/index.md",
+            "sencif:LICENSE"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Ruta de actualización documentada.",
+            "en": "Documented upgrade route."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "openspec update actualiza integración y perfil.",
+            "en": "openspec update refreshes integration and profile."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "bmad-method update y bmad setup.",
+            "en": "bmad-method update and bmad setup."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Actualización dependiente del gestor del agente.",
+            "en": "Updates depend on the agent's manager."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md",
+            "aiup:docs/werkstatt.md",
+            "aiup:README.md",
+            "aiup:LICENSE"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:LICENSE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "config",
+      "category": "installation",
+      "name": {
+        "es": "Configuración centralizada",
+        "en": "Central configuration"
+      },
+      "scope": {
+        "es": "Configuración compartida del procedimiento; indicar si solo cubre una parte.",
+        "en": "Shared process configuration; state when it covers only part of the method."
+      },
+      "cells": {
+        "sencif": {
+          "result": "P",
+          "note": {
+            "es": "current.conf configura la iteración.",
+            "en": "current.conf configures the iteration."
+          },
+          "sources": [
+            "sencif:.agents/index.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Catálogos, presets y workflows configurables.",
+            "en": "Configurable catalogs, presets and workflows."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "D",
+          "note": {
+            "es": "config.yaml y perfiles de workflows.",
+            "en": "config.yaml and workflow profiles."
+          },
+          "sources": [
+            "openspec:docs/workflows.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Capas TOML compartidas y personales.",
+            "en": "Shared and personal TOML layers."
+          },
+          "sources": [
+            "bmad:docs/reference/configuration.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Configuración dependiente de la integración anfitriona.",
+            "en": "Configuration depends on the host integration."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "stack.md compone plugins de capa.",
+            "en": "stack.md composes layer plugins."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:LICENSE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "style",
+      "category": "installation",
+      "name": {
+        "es": "Estilo y verbosidad separados",
+        "en": "Separate style and verbosity"
+      },
+      "scope": {
+        "es": "Dos opciones diferenciadas, no solo una instrucción libre de estilo.",
+        "en": "Two separate options, beyond a free-form style instruction."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md",
+            "sencif:.agents/index.md",
+            "sencif:LICENSE"
+          ]
+        },
+        "spec-kit": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "spec-kit:README.md",
+            "spec-kit:extensions/git/README.md",
+            "spec-kit:docs/workflows/overview.md",
+            "spec-kit:LICENSE"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:docs/workflows.md",
+            "openspec:LICENSE"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "bmad:README.md",
+            "bmad:docs/reference/configuration.md",
+            "bmad:docs/start/how-bmad-works.md",
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md",
+            "bmad:LICENSE"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md",
+            "superpowers:skills/writing-plans/SKILL.md",
+            "superpowers:LICENSE"
+          ]
+        },
+        "aiup": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md",
+            "aiup:docs/werkstatt.md",
+            "aiup:README.md",
+            "aiup:LICENSE"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:LICENSE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "git",
+      "category": "installation",
+      "name": {
+        "es": "Gestión automatizada de Git",
+        "en": "Automated Git management"
+      },
+      "scope": {
+        "es": "Flujo con operaciones Git explícitas; no significa permiso para publicar.",
+        "en": "Workflow with explicit Git operations; this does not grant publishing permission."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md",
+            "sencif:.agents/index.md",
+            "sencif:LICENSE"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Extensión Git con auto-commit configurable.",
+            "en": "Git extension with configurable auto-commit."
+          },
+          "sources": [
+            "spec-kit:extensions/git/README.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:docs/workflows.md",
+            "openspec:LICENSE"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Build entrega código revisado, probado y comprometido.",
+            "en": "Build delivers reviewed, tested and committed code."
+          },
+          "sources": [
+            "bmad:docs/start/how-bmad-works.md"
+          ]
+        },
+        "superpowers": {
+          "result": "D",
+          "note": {
+            "es": "Worktrees, commits y cierre de rama documentados.",
+            "en": "Documented worktrees, commits and branch completion."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Werkstatt abre PRs; capacidad externa al núcleo evaluado.",
+            "en": "Werkstatt opens PRs; external to the evaluated core."
+          },
+          "sources": [
+            "aiup:docs/werkstatt.md"
+          ]
+        },
+        "template": {
+          "result": "D",
+          "note": {
+            "es": "Bucle con commit después de verificar cada slice.",
+            "en": "Loop commits after verifying each slice."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ci",
+      "category": "installation",
+      "name": {
+        "es": "Automatización CI/CD específica",
+        "en": "Dedicated CI/CD automation"
+      },
+      "scope": {
+        "es": "Automatización de proyectos usuarios, no el CI interno del framework.",
+        "en": "Automation for adopting projects, distinct from the framework's own CI."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md",
+            "sencif:.agents/index.md",
+            "sencif:LICENSE"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "Workflows con prompts, shell y revisión.",
+            "en": "Workflows with prompts, shell and review."
+          },
+          "sources": [
+            "spec-kit:docs/workflows/overview.md"
+          ]
+        },
+        "openspec": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "openspec:README.md",
+            "openspec:docs/workflows.md",
+            "openspec:LICENSE"
+          ]
+        },
+        "bmad": {
+          "result": "U",
+          "note": {
+            "es": "El instalador headless y el módulo BMad Loop no acreditan por sí solos un workflow CI/CD para proyectos adoptantes.",
+            "en": "The headless installer and BMad Loop module alone do not establish an adopter-project CI/CD workflow."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "superpowers:README.md",
+            "superpowers:skills/writing-plans/SKILL.md",
+            "superpowers:LICENSE"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Werkstatt es integración separada con plugins y harness.",
+            "en": "Werkstatt is a separate integration with plugins and harness."
+          },
+          "sources": [
+            "aiup:docs/werkstatt.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:LICENSE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "extensions",
+      "category": "installation",
+      "name": {
+        "es": "Extensiones o plugins",
+        "en": "Extensions or plugins"
+      },
+      "scope": {
+        "es": "Mecanismo documentado de composición; distinguir extensiones de skills incluidas.",
+        "en": "Documented composition mechanism; distinguish extensions from bundled skills."
+      },
+      "cells": {
+        "sencif": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "sencif:README.md",
+            "sencif:.agents/index.md",
+            "sencif:LICENSE"
+          ]
+        },
+        "spec-kit": {
+          "result": "D",
+          "note": {
+            "es": "Extensiones, presets, bundles y workflows.",
+            "en": "Extensions, presets, bundles and workflows."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "Esquemas y perfiles configurables.",
+            "en": "Configurable schemas and profiles."
+          },
+          "sources": [
+            "openspec:docs/workflows.md"
+          ]
+        },
+        "bmad": {
+          "result": "D",
+          "note": {
+            "es": "Core Tools, Method y módulos opcionales.",
+            "en": "Core Tools, Method and optional modules."
+          },
+          "sources": [
+            "bmad:README.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Skills componibles e integraciones por anfitrión.",
+            "en": "Composable skills and host integrations."
+          },
+          "sources": [
+            "superpowers:README.md"
+          ]
+        },
+        "aiup": {
+          "result": "D",
+          "note": {
+            "es": "Plugins independientes por capa y stack.",
+            "en": "Independent layer and stack plugins."
+          },
+          "sources": [
+            "aiup:README.md"
+          ]
+        },
+        "template": {
+          "result": "U",
+          "note": {
+            "es": "La revisión de las fuentes indicadas no permite confirmar este mecanismo con el alcance definido.",
+            "en": "Review of the listed sources does not establish this mechanism within the defined scope."
+          },
+          "sources": [
+            "template:README.md",
+            "template:LICENSE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dependencies",
+      "category": "installation",
+      "name": {
+        "es": "Sin dependencias de aplicación por el núcleo",
+        "en": "No core application dependencies"
+      },
+      "scope": {
+        "es": "La adopción del método no obliga a enlazar una biblioteca en la aplicación; herramientas aparte.",
+        "en": "Adopting the method does not require linking a library into the application; tooling is separate."
+      },
+      "cells": {
+        "sencif": {
+          "result": "D",
+          "note": {
+            "es": "El núcleo no añade dependencias a la aplicación.",
+            "en": "Core adds no application dependencies."
+          },
+          "sources": [
+            "sencif:README.md"
+          ]
+        },
+        "spec-kit": {
+          "result": "P",
+          "note": {
+            "es": "CLI y artefactos de desarrollo; stack elegido aparte.",
+            "en": "Development CLI and artifacts; stack chosen separately."
+          },
+          "sources": [
+            "spec-kit:README.md"
+          ]
+        },
+        "openspec": {
+          "result": "P",
+          "note": {
+            "es": "CLI y documentos; stack de aplicación independiente.",
+            "en": "CLI and documents; independent application stack."
+          },
+          "sources": [
+            "openspec:README.md"
+          ]
+        },
+        "bmad": {
+          "result": "P",
+          "note": {
+            "es": "Herramientas y skills; convenciones del stack existente.",
+            "en": "Tools and skills; existing stack conventions."
+          },
+          "sources": [
+            "bmad:docs/existing-codebases/start-in-an-existing-codebase.md"
+          ]
+        },
+        "superpowers": {
+          "result": "P",
+          "note": {
+            "es": "Skills de desarrollo; stack adaptado al proyecto.",
+            "en": "Development skills; stack adapted to the project."
+          },
+          "sources": [
+            "superpowers:skills/writing-plans/SKILL.md"
+          ]
+        },
+        "aiup": {
+          "result": "P",
+          "note": {
+            "es": "Núcleo documental; dependencias según plugins elegidos.",
+            "en": "Document-based core; dependencies follow selected plugins."
+          },
+          "sources": [
+            "aiup:aiup-core/README.md"
+          ]
+        },
+        "template": {
+          "result": "P",
+          "note": {
+            "es": "Documentos y tooling generados según stack elegido.",
+            "en": "Documents and tooling generated for the chosen stack."
+          },
+          "sources": [
+            "template:README.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "license",
+      "category": "installation",
+      "name": {
+        "es": "Licencia",
+        "en": "License"
+      },
+      "scope": {
+        "es": "Licencia del código de la referencia evaluada; las marcas pueden tener reglas adicionales.",
+        "en": "Code license at the evaluated reference; trademarks can have additional rules."
+      },
+      "cells": {
+        "sencif": {
+          "result": "mit",
+          "note": {
+            "es": "MIT; política de marca separada.",
+            "en": "MIT; separate trademark policy."
+          },
+          "sources": [
+            "sencif:LICENSE"
+          ]
+        },
+        "spec-kit": {
+          "result": "mit",
+          "note": {
+            "es": "MIT.",
+            "en": "MIT."
+          },
+          "sources": [
+            "spec-kit:LICENSE"
+          ]
+        },
+        "openspec": {
+          "result": "mit",
+          "note": {
+            "es": "MIT.",
+            "en": "MIT."
+          },
+          "sources": [
+            "openspec:LICENSE"
+          ]
+        },
+        "bmad": {
+          "result": "mit",
+          "note": {
+            "es": "MIT; política de marca separada.",
+            "en": "MIT; separate trademark policy."
+          },
+          "sources": [
+            "bmad:LICENSE"
+          ]
+        },
+        "superpowers": {
+          "result": "mit",
+          "note": {
+            "es": "MIT.",
+            "en": "MIT."
+          },
+          "sources": [
+            "superpowers:LICENSE"
+          ]
+        },
+        "aiup": {
+          "result": "apache",
+          "note": {
+            "es": "Apache-2.0.",
+            "en": "Apache-2.0."
+          },
+          "sources": [
+            "aiup:LICENSE"
+          ]
+        },
+        "template": {
+          "result": "mit",
+          "note": {
+            "es": "MIT.",
+            "en": "MIT."
+          },
+          "sources": [
+            "template:LICENSE"
+          ]
+        }
+      }
+    }
+  ]
+}

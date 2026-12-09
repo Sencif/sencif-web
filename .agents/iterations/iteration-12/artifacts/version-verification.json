@@ -1,0 +1,97 @@
+[
+  {
+    "framework": "Sencif",
+    "version": "1.0.0",
+    "commit": "0b55ed9d039d7f3e22cc40b056372d04f78b74f5",
+    "queried": "2026-12-09",
+    "release": {
+      "url": "https://github.com/Sencif/Sencif/releases/tag/v1.0.0",
+      "id": 463986815,
+      "tag": "v1.0.0",
+      "published": "2026-11-30T21:47:42Z",
+      "draft": false,
+      "prerelease": false
+    },
+    "manifest": null
+  },
+  {
+    "framework": "GitHub Spec Kit",
+    "version": "1.4.9",
+    "commit": "37ab63b4bd3040d66dbdabfe212007500bf34b9d",
+    "queried": "2026-12-09",
+    "release": {
+      "url": "https://github.com/github/spec-kit/releases/tag/v1.4.9",
+      "id": 473914234,
+      "tag": "v1.4.9",
+      "published": "2026-12-08T15:10:06Z",
+      "draft": false,
+      "prerelease": false
+    },
+    "manifest": null
+  },
+  {
+    "framework": "OpenSpec",
+    "version": "2.3.0",
+    "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+    "queried": "2026-12-09",
+    "release": {
+      "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0",
+      "id": 467048967,
+      "tag": "v2.3.0",
+      "published": "2026-12-02T23:48:05Z",
+      "draft": false,
+      "prerelease": false
+    },
+    "manifest": null
+  },
+  {
+    "framework": "BMAD Method",
+    "version": "7.2.1",
+    "commit": "5b9138e610fb5f9d16e302b4be3f5f031f440864",
+    "queried": "2026-12-09",
+    "release": {
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1",
+      "id": 471742922,
+      "tag": "v7.2.1",
+      "published": "2026-12-07T02:39:26Z",
+      "draft": false,
+      "prerelease": false
+    },
+    "manifest": null
+  },
+  {
+    "framework": "Superpowers",
+    "version": "7.0.2",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "queried": "2026-12-09",
+    "release": {
+      "url": "https://github.com/obra/superpowers/releases/tag/v7.0.2",
+      "id": 433277732,
+      "tag": "v7.0.2",
+      "published": "2026-11-03T22:17:54Z",
+      "draft": false,
+      "prerelease": false
+    },
+    "manifest": null
+  },
+  {
+    "framework": "AI Unified Process",
+    "version": "aiup-core 3.28.0",
+    "commit": "adf0c044e889bbba8d361caa7bff36a88f92911c",
+    "queried": "2026-12-09",
+    "release": null,
+    "manifest": "https://github.com/AI-Unified-Process/marketplace/blob/adf0c044e889bbba8d361caa7bff36a88f92911c/aiup-core/plugin.json"
+  },
+  {
+    "framework": "Spec-Driven Template",
+    "version": "f4434fc (commit)",
+    "commit": "f4434fca9fa900a4c2e34d973f22b2066bcc47dc",
+    "queried": "2026-12-09",
+    "release": null,
+    "manifest": null,
+    "releaseList": {
+      "url": "https://api.github.com/repos/asad-haider/spec-driven-template/releases?per_page=100",
+      "count": 0
+    }
+  }
+]
